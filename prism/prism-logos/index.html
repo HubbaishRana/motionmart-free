@@ -1,0 +1,16 @@
+<!-- Prism Logos · Motionmart · Prism pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put prism-logos.js next to this file. Works in any page, no build step. -->
+<div id="prism-logos"></div>
+
+<script type="importmap">
+  { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/examples/jsm/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
+</script>
+
+<script type="module">
+  import { createPrismLogos } from './prism-logos.js';
+
+  const el = document.getElementById('prism-logos');
+  const api = createPrismLogos(el, { names: ['Northwind', 'Lumen', 'Arcway'] });
+  // api.destroy() removes it again.
+  // Recolor (default #b9a6ff): set --prism-accent and --prism-ink on any parent.
+</script>

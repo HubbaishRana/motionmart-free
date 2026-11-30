@@ -1,0 +1,12 @@
+<!-- Studio Work · Motionmart · Studio pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put studio-work.js next to this file. Works in any page, no build step. -->
+<div id="studio-work"></div>
+
+<script type="module">
+  import { createStudioWork } from './studio-work.js';
+
+  const el = document.getElementById('studio-work');
+  const api = createStudioWork(el, { onOpen: (item) => console.log(item.name) });
+  // api.destroy() removes it again.
+  // Recolor (default #ff4d2e): set --studio-accent and --studio-ink on any parent.
+</script>

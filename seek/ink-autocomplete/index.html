@@ -1,0 +1,12 @@
+<!-- Ink Autocomplete · Motionmart · Seek pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put ink-autocomplete.js next to this file. Works in any page, no build step. -->
+<div id="ink-autocomplete"></div>
+
+<script type="module">
+  import { createInkAutocomplete } from './ink-autocomplete.js';
+
+  const el = document.getElementById('ink-autocomplete');
+  const api = createInkAutocomplete(el, { source: (q) => api.places(q), onSelect: (v) => go(v) });
+  // api.destroy() removes it again.
+  // Recolor (default #ffd84a): set --seek-accent and --seek-ink on any parent.
+</script>

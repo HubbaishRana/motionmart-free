@@ -1,0 +1,16 @@
+<!-- Prism How · Motionmart · Prism pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put prism-how.js next to this file. Works in any page, no build step. -->
+<div id="prism-how"></div>
+
+<script type="importmap">
+  { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/examples/jsm/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
+</script>
+
+<script type="module">
+  import { createPrismHow } from './prism-how.js';
+
+  const el = document.getElementById('prism-how');
+  const api = createPrismHow(el, { steps: [{ title: 'Ask', text: 'One question.', rays: ['Your question'] }] });
+  // api.destroy() removes it again.
+  // Recolor (default #b9a6ff): set --prism-accent and --prism-ink on any parent.
+</script>

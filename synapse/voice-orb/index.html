@@ -1,0 +1,15 @@
+<!-- Voice Orb · Motionmart · Synapse pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put voice-orb.js next to this file. Works in any page, no build step. -->
+<div id="orb"></div>
+<button id="talk">Talk</button>
+
+<script type="module">
+  import { createVoiceOrb } from './voice-orb.js';
+
+  const orb = createVoiceOrb(document.getElementById('orb'), { size: 220 });
+  document.getElementById('talk').addEventListener('click', async () => {
+    if (await orb.startMic()) orb.setState('listening');
+  });
+  // orb.setState('thinking'); orb.setState('speaking'); orb.setLevel(0.6);
+  // Recolor (default iris violet #9d8cff): set --synapse-accent and --synapse-ink on any parent.
+</script>

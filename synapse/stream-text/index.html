@@ -1,0 +1,12 @@
+<!-- Stream Text · Motionmart · Synapse pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put stream-text.js next to this file. Works in any page, no build step. -->
+<div id="answer"></div>
+
+<script type="module">
+  import { createStreamText } from './stream-text.js';
+
+  const answer = createStreamText(document.getElementById('answer'));
+  answer.stream('Here is the short version. Revenue grew 18% this week.');
+  // live tokens: answer.append(chunk) … then answer.done()
+  // Recolor (default iris violet #9d8cff): set --synapse-accent and --synapse-ink on any parent.
+</script>

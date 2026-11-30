@@ -1,0 +1,12 @@
+<!-- Studio Case · Motionmart · Studio pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put studio-case.js next to this file. Works in any page, no build step. -->
+<div id="studio-case"></div>
+
+<script type="module">
+  import { createStudioCase } from './studio-case.js';
+
+  const el = document.getElementById('studio-case');
+  const api = createStudioCase(el, { title: 'A 25-year-old brand, rebuilt.', next: 'Lumen Health' });
+  // api.destroy() removes it again.
+  // Recolor (default #ff4d2e): set --studio-accent and --studio-ink on any parent.
+</script>

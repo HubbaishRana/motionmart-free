@@ -1,0 +1,12 @@
+<!-- Spotlight Expand · Motionmart · Seek pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put spotlight-expand.js next to this file. Works in any page, no build step. -->
+<div id="spotlight-expand"></div>
+
+<script type="module">
+  import { createSpotlightExpand } from './spotlight-expand.js';
+
+  const el = document.getElementById('spotlight-expand');
+  const api = createSpotlightExpand(el, { onSearch: (q) => go(q) });
+  // api.destroy() removes it again.
+  // Recolor (default #ffd84a): set --seek-accent and --seek-ink on any parent.
+</script>

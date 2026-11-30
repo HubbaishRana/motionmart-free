@@ -1,0 +1,12 @@
+<!-- Fortnight Settings · Motionmart · Fortnight pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put fortnight-settings.js next to this file. Works in any page, no build step. -->
+<div id="fortnight-settings"></div>
+
+<script type="module">
+  import { createFortnightSettings } from './fortnight-settings.js';
+
+  const el = document.getElementById('fortnight-settings');
+  const api = createFortnightSettings(el, {});
+  // api.destroy() removes it again.
+  // Recolor (default #cd3b1d): set --fortnight-accent and --fortnight-ink on any parent.
+</script>

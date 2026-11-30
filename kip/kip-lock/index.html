@@ -1,0 +1,12 @@
+<!-- Kip Lock · Motionmart · Kip pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put kip-lock.js next to this file. Works in any page, no build step. -->
+<div id="kip-lock"></div>
+
+<script type="module">
+  import { createKipLock } from './kip-lock.js';
+
+  const el = document.getElementById('kip-lock');
+  const api = createKipLock(el, {});
+  // api.destroy() removes it again.
+  // Recolor (default #e8a15a): set --kip-accent and --kip-ink on any parent.
+</script>

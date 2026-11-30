@@ -1,0 +1,12 @@
+<!-- Command Palette · Motionmart · Seek pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put command-palette.js next to this file. Works in any page, no build step. -->
+<div id="command-palette"></div>
+
+<script type="module">
+  import { createCommandPalette } from './command-palette.js';
+
+  const el = document.getElementById('command-palette');
+  const api = createCommandPalette(el, { commands, onRun: (c) => run(c.id) });
+  // api.destroy() removes it again.
+  // Recolor (default #ffd84a): set --seek-accent and --seek-ink on any parent.
+</script>

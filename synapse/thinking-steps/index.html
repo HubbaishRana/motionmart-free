@@ -1,0 +1,13 @@
+<!-- Thinking Steps · Motionmart · Synapse pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put thinking-steps.js next to this file. Works in any page, no build step. -->
+<div id="steps"></div>
+
+<script type="module">
+  import { createThinkingSteps } from './thinking-steps.js';
+
+  const steps = createThinkingSteps(document.getElementById('steps'), {
+    steps: ['Reading your files', 'Finding the numbers', 'Writing the summary'],
+  });
+  // steps.next(); steps.complete();
+  // Recolor (default iris violet #9d8cff): set --synapse-accent and --synapse-ink on any parent.
+</script>

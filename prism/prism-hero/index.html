@@ -1,0 +1,16 @@
+<!-- Prism Hero · Motionmart · Prism pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put prism-hero.js next to this file. Works in any page, no build step. -->
+<div id="prism-hero"></div>
+
+<script type="importmap">
+  { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/examples/jsm/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
+</script>
+
+<script type="module">
+  import { createPrismHero } from './prism-hero.js';
+
+  const el = document.getElementById('prism-hero');
+  const api = createPrismHero(el, { brand: 'Prism', title: 'Every idea, split into light.', cta: 'Start free' });
+  // api.destroy() removes it again.
+  // Recolor (default #b9a6ff): set --prism-accent and --prism-ink on any parent.
+</script>

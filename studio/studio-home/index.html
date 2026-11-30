@@ -1,0 +1,12 @@
+<!-- Studio Home · Motionmart · Studio pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put studio-home.js next to this file. Works in any page, no build step. -->
+<div id="studio-home"></div>
+
+<script type="module">
+  import { createStudioHome } from './studio-home.js';
+
+  const el = document.getElementById('studio-home');
+  const api = createStudioHome(el, { studio: 'Fold Studio', headline: 'We design brands people *remember.*' });
+  // api.destroy() removes it again.
+  // Recolor (default #ff4d2e): set --studio-accent and --studio-ink on any parent.
+</script>

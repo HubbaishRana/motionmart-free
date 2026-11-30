@@ -1,0 +1,12 @@
+<!-- Kip Night · Motionmart · Kip pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put kip-night.js next to this file. Works in any page, no build step. -->
+<div id="kip-night"></div>
+
+<script type="module">
+  import { createKipNight } from './kip-night.js';
+
+  const el = document.getElementById('kip-night');
+  const api = createKipNight(el, { onMinute: (m) => console.log(m) });
+  // api.destroy() removes it again.
+  // Recolor (default #e8a15a): set --kip-accent and --kip-ink on any parent.
+</script>

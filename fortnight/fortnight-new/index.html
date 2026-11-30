@@ -1,0 +1,12 @@
+<!-- Fortnight New · Motionmart · Fortnight pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put fortnight-new.js next to this file. Works in any page, no build step. -->
+<div id="fortnight-new"></div>
+
+<script type="module">
+  import { createFortnightNew } from './fortnight-new.js';
+
+  const el = document.getElementById('fortnight-new');
+  const api = createFortnightNew(el, { onAdd: (e) => console.log(e) });
+  // api.destroy() removes it again.
+  // Recolor (default #cd3b1d): set --fortnight-accent and --fortnight-ink on any parent.
+</script>

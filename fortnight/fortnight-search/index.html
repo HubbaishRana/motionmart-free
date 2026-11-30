@@ -1,0 +1,12 @@
+<!-- Fortnight Search · Motionmart · Fortnight pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put fortnight-search.js next to this file. Works in any page, no build step. -->
+<div id="fortnight-search"></div>
+
+<script type="module">
+  import { createFortnightSearch } from './fortnight-search.js';
+
+  const el = document.getElementById('fortnight-search');
+  const api = createFortnightSearch(el, { onEvent: (id) => console.log(id) });
+  // api.destroy() removes it again.
+  // Recolor (default #cd3b1d): set --fortnight-accent and --fortnight-ink on any parent.
+</script>

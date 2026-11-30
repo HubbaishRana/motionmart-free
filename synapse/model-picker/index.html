@@ -1,0 +1,18 @@
+<!-- Model Picker · Motionmart · Synapse pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put model-picker.js next to this file. Works in any page, no build step. -->
+<div id="model"></div>
+
+<script type="module">
+  import { createModelPicker } from './model-picker.js';
+
+  createModelPicker(document.getElementById('model'), {
+    label: 'Model',
+    models: [
+      { id: 'swift', name: 'Swift', hint: 'Fast answers' },
+      { id: 'balanced', name: 'Balanced', hint: 'Everyday work' },
+      { id: 'deep', name: 'Deep', hint: 'Careful reasoning' },
+    ],
+    onChange: (id) => console.log('model', id),
+  });
+  // Recolor (default iris violet #9d8cff): set --synapse-accent and --synapse-ink on any parent.
+</script>

@@ -1,0 +1,12 @@
+<!-- Fortnight Event · Motionmart · Fortnight pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put fortnight-event.js next to this file. Works in any page, no build step. -->
+<div id="fortnight-event"></div>
+
+<script type="module">
+  import { createFortnightEvent } from './fortnight-event.js';
+
+  const el = document.getElementById('fortnight-event');
+  const api = createFortnightEvent(el, { event: 'pt03' });
+  // api.destroy() removes it again.
+  // Recolor (default #cd3b1d): set --fortnight-accent and --fortnight-ink on any parent.
+</script>

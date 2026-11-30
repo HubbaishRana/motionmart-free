@@ -1,0 +1,12 @@
+<!-- Fold Chips · Motionmart · Seek pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put fold-chips.js next to this file. Works in any page, no build step. -->
+<div id="fold-chips"></div>
+
+<script type="module">
+  import { createFoldChips } from './fold-chips.js';
+
+  const el = document.getElementById('fold-chips');
+  const api = createFoldChips(el, { value: ['Jackets'], onChange: (c) => refetch(c) });
+  // api.destroy() removes it again.
+  // Recolor (default #ffd84a): set --seek-accent and --seek-ink on any parent.
+</script>

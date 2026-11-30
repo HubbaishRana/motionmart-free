@@ -1,0 +1,12 @@
+<!-- Studio Contact · Motionmart · Studio pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put studio-contact.js next to this file. Works in any page, no build step. -->
+<div id="studio-contact"></div>
+
+<script type="module">
+  import { createStudioContact } from './studio-contact.js';
+
+  const el = document.getElementById('studio-contact');
+  const api = createStudioContact(el, { email: 'hello@yourstudio.com', onSubmit: (brief) => console.log(brief) });
+  // api.destroy() removes it again.
+  // Recolor (default #ff4d2e): set --studio-accent and --studio-ink on any parent.
+</script>

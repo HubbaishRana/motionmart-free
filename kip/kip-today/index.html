@@ -1,0 +1,12 @@
+<!-- Kip Today · Motionmart · Kip pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put kip-today.js next to this file. Works in any page, no build step. -->
+<div id="kip-today"></div>
+
+<script type="module">
+  import { createKipToday } from './kip-today.js';
+
+  const el = document.getElementById('kip-today');
+  const api = createKipToday(el, { onOpen: (s) => console.log(s) });
+  // api.destroy() removes it again.
+  // Recolor (default #e8a15a): set --kip-accent and --kip-ink on any parent.
+</script>

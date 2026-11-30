@@ -1,0 +1,16 @@
+<!-- Prism Cta · Motionmart · Prism pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put prism-cta.js next to this file. Works in any page, no build step. -->
+<div id="prism-cta"></div>
+
+<script type="importmap">
+  { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/examples/jsm/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
+</script>
+
+<script type="module">
+  import { createPrismCta } from './prism-cta.js';
+
+  const el = document.getElementById('prism-cta');
+  const api = createPrismCta(el, { heading: 'See it in full color.', onSubmit: (email) => console.log(email) });
+  // api.destroy() removes it again.
+  // Recolor (default #b9a6ff): set --prism-accent and --prism-ink on any parent.
+</script>

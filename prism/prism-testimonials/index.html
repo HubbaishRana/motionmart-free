@@ -1,0 +1,16 @@
+<!-- Prism Testimonials · Motionmart · Prism pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put prism-testimonials.js next to this file. Works in any page, no build step. -->
+<div id="prism-testimonials"></div>
+
+<script type="importmap">
+  { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/examples/jsm/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
+</script>
+
+<script type="module">
+  import { createPrismTestimonials } from './prism-testimonials.js';
+
+  const el = document.getElementById('prism-testimonials');
+  const api = createPrismTestimonials(el, { quotes: [{ quote: 'Love it.', name: 'Maya', role: 'Ops' }] });
+  // api.destroy() removes it again.
+  // Recolor (default #b9a6ff): set --prism-accent and --prism-ink on any parent.
+</script>

@@ -1,0 +1,14 @@
+<!-- Prompt Box · Motionmart · Synapse pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put prompt-box.js next to this file. Works in any page, no build step. -->
+<div id="prompt"></div>
+
+<script type="module">
+  import { createPromptBox } from './prompt-box.js';
+
+  createPromptBox(document.getElementById('prompt'), {
+    placeholder: 'Ask anything',
+    // return a promise: the border breathes with light until it settles
+    onSubmit: (text) => fetch('/api/chat', { method: 'POST', body: text }),
+  });
+  // Recolor (default iris violet #9d8cff): set --synapse-accent and --synapse-ink on any parent.
+</script>

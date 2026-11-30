@@ -1,0 +1,12 @@
+<!-- Studio About · Motionmart · Studio pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put studio-about.js next to this file. Works in any page, no build step. -->
+<div id="studio-about"></div>
+
+<script type="module">
+  import { createStudioAbout } from './studio-about.js';
+
+  const el = document.getElementById('studio-about');
+  const api = createStudioAbout(el, { team: [{ name: 'Ana Ruiz', role: 'Founder' }] });
+  // api.destroy() removes it again.
+  // Recolor (default #ff4d2e): set --studio-accent and --studio-ink on any parent.
+</script>

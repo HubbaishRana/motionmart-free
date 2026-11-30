@@ -1,0 +1,16 @@
+<!-- Prism Features · Motionmart · Prism pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put prism-features.js next to this file. Works in any page, no build step. -->
+<div id="prism-features"></div>
+
+<script type="importmap">
+  { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/examples/jsm/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
+</script>
+
+<script type="module">
+  import { createPrismFeatures } from './prism-features.js';
+
+  const el = document.getElementById('prism-features');
+  const api = createPrismFeatures(el, { features: [{ title: 'Ask once', text: 'One question in.' }] });
+  // api.destroy() removes it again.
+  // Recolor (default #b9a6ff): set --prism-accent and --prism-ink on any parent.
+</script>

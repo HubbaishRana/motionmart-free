@@ -1,0 +1,12 @@
+<!-- Search States · Motionmart · Seek pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put search-states.js next to this file. Works in any page, no build step. -->
+<div id="search-states"></div>
+
+<script type="module">
+  import { createSearchStates } from './search-states.js';
+
+  const el = document.getElementById('search-states');
+  const api = createSearchStates(el, { search: (q) => api.search(q) });
+  // api.destroy() removes it again.
+  // Recolor (default #ffd84a): set --seek-accent and --seek-ink on any parent.
+</script>

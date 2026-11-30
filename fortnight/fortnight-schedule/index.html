@@ -1,0 +1,12 @@
+<!-- Fortnight Schedule · Motionmart · Fortnight pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Put fortnight-schedule.js next to this file. Works in any page, no build step. -->
+<div id="fortnight-schedule"></div>
+
+<script type="module">
+  import { createFortnightSchedule } from './fortnight-schedule.js';
+
+  const el = document.getElementById('fortnight-schedule');
+  const api = createFortnightSchedule(el, { onEvent: (id) => console.log(id) });
+  // api.destroy() removes it again.
+  // Recolor (default #cd3b1d): set --fortnight-accent and --fortnight-ink on any parent.
+</script>
