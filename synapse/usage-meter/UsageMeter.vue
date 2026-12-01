@@ -1,4 +1,4 @@
-<!-- Usage Meter · Motionmart · Synapse pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Usage Meter · Motionmart · Synapse pack · © 2026 Motionmart. MIT License. -->
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { accentStyle, createUsageMeter, type UsageMeter } from './usage-meter';

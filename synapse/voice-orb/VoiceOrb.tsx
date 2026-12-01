@@ -1,4 +1,4 @@
-/*! Voice Orb · Motionmart · Synapse pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Voice Orb · Motionmart · Synapse pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createVoiceOrb, type VoiceOrb as Api, type VoiceOrbOptions } from './voice-orb';
 

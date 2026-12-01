@@ -1,7 +1,7 @@
 /*!
  * Event · Motionmart · Fortnight app kit
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * One event in full: the time, the place, and when to leave, worked out from the travel time. The hour around it is
  * drawn by the day engine, so a leave-by time that falls inside another meeting shows as a clash, with the fix one

@@ -1,4 +1,4 @@
-/*! Kip Ring · Motionmart · Kip pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Kip Ring · Motionmart · Kip pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createKipRing, type KipRing as Api, type KipRingOptions } from './kip-ring';
 

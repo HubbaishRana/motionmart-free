@@ -1,4 +1,4 @@
-/*! Prism Faq · Motionmart · Prism pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Prism Faq · Motionmart · Prism pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createPrismFaq, type PrismFaq as Api, type PrismFaqOptions } from './prism-faq';
 

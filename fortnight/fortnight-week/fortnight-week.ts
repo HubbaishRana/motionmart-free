@@ -1,7 +1,7 @@
 /*!
  * Week · Motionmart · Fortnight app kit
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * The week on the same elastic grid as the day: the ISO week number set as the big numeral, three or seven days,
  * one now line across the week (strong in today's column). Drag an event to another day or time: it lifts, snaps

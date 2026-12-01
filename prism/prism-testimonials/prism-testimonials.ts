@@ -1,7 +1,7 @@
 /*!
  * Prism Testimonials · Motionmart · Prism pack
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * A wall of quotes in two rows drifting in opposite directions. Hover a card and the wall slows
  * to a stop while a spectrum edge lights the card from wherever your cursor is. No dependencies.

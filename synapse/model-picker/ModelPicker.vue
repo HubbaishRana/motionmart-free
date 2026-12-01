@@ -1,4 +1,4 @@
-<!-- Model Picker · Motionmart · Synapse pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Model Picker · Motionmart · Synapse pack · © 2026 Motionmart. MIT License. -->
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { accentStyle, createModelPicker, type ModelPicker, type ModelOption } from './model-picker';

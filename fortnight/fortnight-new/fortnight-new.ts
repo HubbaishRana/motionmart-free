@@ -1,7 +1,7 @@
 /*!
  * New event · Motionmart · Fortnight app kit
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * Make an event by typing it the way you would say it: "lunch with Hira fri 1pm" fills the title, the day, the time,
  * the guest and the calendar as you type, and each part of your sentence is marked with what it became. The day it

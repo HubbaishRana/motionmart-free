@@ -1,7 +1,7 @@
 /*!
  * Last night · Motionmart · Kip app kit
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * The night ribbon: sleep stages with heart rate, HRV and skin temperature stacked on one time axis. Drag anywhere
  * across them and every chart and the readout show that minute ("03:38, deep, 46 bpm, 71 ms"). Below, the sleep

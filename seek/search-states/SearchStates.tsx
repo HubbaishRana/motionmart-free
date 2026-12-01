@@ -1,4 +1,4 @@
-/*! Search States · Motionmart · Seek pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Search States · Motionmart · Seek pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createSearchStates, type SearchStates as Api, type SearchStatesOptions } from './search-states';
 

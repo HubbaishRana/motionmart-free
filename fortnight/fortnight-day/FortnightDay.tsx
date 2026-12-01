@@ -1,4 +1,4 @@
-/*! Fortnight Day · Motionmart · Fortnight pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Fortnight Day · Motionmart · Fortnight pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createFortnightDay, type FortnightDay as Api, type FortnightDayOptions } from './fortnight-day';
 

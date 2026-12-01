@@ -1,7 +1,7 @@
 /*!
  * Wind down · Motionmart · Kip app kit
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * The last half hour before bed: a countdown to lights out that keeps time, four small steps to tick off (each with
  * the reason it helps, from your own nights), and Do Not Disturb. It runs as a Live Activity on the lock screen too.

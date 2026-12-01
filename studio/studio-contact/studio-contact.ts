@@ -1,7 +1,7 @@
 /*!
  * Studio Contact · Motionmart · Studio website kit
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * The contact page: a project brief form with chip pickers whose highlight springs between
  * options, inline validation, an email you can copy in one click, and a success state where the

@@ -1,4 +1,4 @@
-/*! Fold Chips · Motionmart · Seek pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Fold Chips · Motionmart · Seek pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createFoldChips, type FoldChips as Api, type FoldChipsOptions } from './fold-chips';
 

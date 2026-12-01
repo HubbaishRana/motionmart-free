@@ -1,4 +1,4 @@
-/*! Studio Home · Motionmart · Studio pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Studio Home · Motionmart · Studio pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createStudioHome, type StudioHome as Api, type StudioHomeOptions } from './studio-home';
 

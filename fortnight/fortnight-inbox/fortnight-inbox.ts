@@ -1,7 +1,7 @@
 /*!
  * Inbox · Motionmart · Fortnight app kit
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * Invitations to answer, each with your own day drawn underneath by the day engine and the proposed time outlined
  * on it, so a clash is visible before you reply (and named in words). Accept, maybe or decline inline; the reply

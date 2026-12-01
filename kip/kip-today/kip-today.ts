@@ -1,7 +1,7 @@
 /*!
  * Today · Motionmart · Kip app kit
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * The morning read: readiness on an instrument scale, why (the contributor that moved most), last night as a ribbon
  * of sleep stages, the three numbers that matter, and tonight's bedtime window. Every figure is worked out from the

@@ -1,7 +1,7 @@
 /*!
  * Prism How It Works · Motionmart · Prism pack
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * The "how it works" section: three steps beside a live diagram. One beam of light enters a
  * prism and, step by step, splits into the angles of your question, then folds back into one

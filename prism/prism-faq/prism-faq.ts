@@ -1,7 +1,7 @@
 /*!
  * Prism FAQ · Motionmart · Prism pack
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * FAQ where opening a question splits a thin white rule into the spectrum, the plus turns into a
  * minus, and the answer slides open with its lines rising in one after another. Native buttons

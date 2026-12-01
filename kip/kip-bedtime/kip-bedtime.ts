@@ -1,7 +1,7 @@
 /*!
  * Bedtime · Motionmart · Kip app kit
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * Plan tonight on a 24-hour dial: drag the bed and wake handles round the clock (5-minute detents) and the time in
  * bed, the sleep you will likely get (from your usual efficiency), what is left of your sleep debt and when wind-down

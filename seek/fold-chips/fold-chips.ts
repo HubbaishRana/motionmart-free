@@ -1,7 +1,7 @@
 /*!
  * Fold Chips · Motionmart · Seek pack
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * Active search filters as chips that never overflow. When there are more than fit on one line,
  * the extras slide behind each other and fold into a "+3" counter; open it and they fan back

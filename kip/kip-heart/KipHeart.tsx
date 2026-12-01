@@ -1,4 +1,4 @@
-/*! Kip Heart · Motionmart · Kip pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Kip Heart · Motionmart · Kip pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createKipHeart, type KipHeart as Api, type KipHeartOptions } from './kip-heart';
 

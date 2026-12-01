@@ -1,7 +1,7 @@
 /*!
  * Month · Motionmart · Fortnight app kit
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * The month with every day drawn as a small strip of its busy hours (07:00 to 22:00, in calendar colours), so a
  * heavy week shows at a glance; trips and holidays run as bars across the days. Pick a day for its agenda below;

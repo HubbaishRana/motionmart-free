@@ -1,4 +1,4 @@
-/*! Fortnight Lock · Motionmart · Fortnight pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Fortnight Lock · Motionmart · Fortnight pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createFortnightLock, type FortnightLock as Api, type FortnightLockOptions } from './fortnight-lock';
 

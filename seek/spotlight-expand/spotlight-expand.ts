@@ -1,7 +1,7 @@
 /*!
  * Spotlight Expand · Motionmart · Seek pack
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * A search icon in the nav bar that becomes the nav. Press it and the button stretches into a
  * full-width field on one spring (width, radius and position), the nav links slide out of its way

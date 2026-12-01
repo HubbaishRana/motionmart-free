@@ -1,4 +1,4 @@
-/*! Studio Work · Motionmart · Studio pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Studio Work · Motionmart · Studio pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createStudioWork, type StudioWork as Api, type StudioWorkOptions } from './studio-work';
 

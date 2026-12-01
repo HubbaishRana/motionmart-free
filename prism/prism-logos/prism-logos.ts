@@ -1,7 +1,7 @@
 /*!
  * Prism Logos · Motionmart · Prism pack
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * The social-proof strip: customer wordmarks sit in quiet grey until a band of spectrum light
  * passes over them, following the cursor (or sweeping by itself). Plain text logos, so you swap

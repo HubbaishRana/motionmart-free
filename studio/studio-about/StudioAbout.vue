@@ -1,4 +1,4 @@
-<!-- Studio About · Motionmart · Studio pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Studio About · Motionmart · Studio pack · © 2026 Motionmart. MIT License. -->
 <!-- Usage: <StudioAbout v-bind="options" />  ·  ref.value.api() returns the component API -->
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted, ref, watch } from 'vue';

@@ -1,7 +1,7 @@
 /*!
  * Ink Autocomplete · Motionmart · Seek pack
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * An autocomplete that shows its working. As you type, suggestions rise in and the letters that
  * matched get inked with a sweep; the best match appears as a ghost completion right in the

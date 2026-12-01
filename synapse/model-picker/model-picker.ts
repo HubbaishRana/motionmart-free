@@ -1,7 +1,7 @@
 /*!
  * Model Picker · Motionmart · Synapse pack
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * A model switcher: the menu unfolds option by option and a soft highlight glides between them
  * on a spring, following the pointer or the arrow keys. Accessible listbox, Esc to close.

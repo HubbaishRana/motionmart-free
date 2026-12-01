@@ -1,4 +1,4 @@
-/*! Studio About · Motionmart · Studio pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Studio About · Motionmart · Studio pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createStudioAbout, type StudioAbout as Api, type StudioAboutOptions } from './studio-about';
 

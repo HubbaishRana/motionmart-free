@@ -1,7 +1,7 @@
 /*!
  * Lock screen · Motionmart · Kip app kit
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * Kip outside the app, at 22:47: wind-down as a Live Activity counting to lights out, a widget with tonight's window
  * and sleep debt, and last night's readiness as a small widget. The lock screen dims to amber so nothing blue reaches

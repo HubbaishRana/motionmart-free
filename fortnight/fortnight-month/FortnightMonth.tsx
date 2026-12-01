@@ -1,4 +1,4 @@
-/*! Fortnight Month · Motionmart · Fortnight pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Fortnight Month · Motionmart · Fortnight pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createFortnightMonth, type FortnightMonth as Api, type FortnightMonthOptions } from './fortnight-month';
 

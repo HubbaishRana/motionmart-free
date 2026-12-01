@@ -1,4 +1,4 @@
-/*! Kip Trends · Motionmart · Kip pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Kip Trends · Motionmart · Kip pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createKipTrends, type KipTrends as Api, type KipTrendsOptions } from './kip-trends';
 

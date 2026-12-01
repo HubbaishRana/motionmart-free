@@ -1,4 +1,4 @@
-/*! Fortnight Settings · Motionmart · Fortnight pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Fortnight Settings · Motionmart · Fortnight pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createFortnightSettings, type FortnightSettings as Api, type FortnightSettingsOptions } from './fortnight-settings';
 

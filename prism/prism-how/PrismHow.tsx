@@ -1,4 +1,4 @@
-/*! Prism How · Motionmart · Prism pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Prism How · Motionmart · Prism pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createPrismHow, type PrismHow as Api, type PrismHowOptions } from './prism-how';
 

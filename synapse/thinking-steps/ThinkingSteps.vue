@@ -1,4 +1,4 @@
-<!-- Thinking Steps · Motionmart · Synapse pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Thinking Steps · Motionmart · Synapse pack · © 2026 Motionmart. MIT License. -->
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { accentStyle, createThinkingSteps, type ThinkingSteps } from './thinking-steps';

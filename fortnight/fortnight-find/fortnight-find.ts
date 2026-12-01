@@ -1,7 +1,7 @@
 /*!
  * Find a time · Motionmart · Fortnight app kit
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * Three people in Lahore, Dubai and London, each as a band of their day: night and off hours shaded, working hours
  * open, busy time filled. Drag the meeting window across the bands (it tracks your finger and settles on 15-minute

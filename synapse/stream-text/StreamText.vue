@@ -1,4 +1,4 @@
-<!-- Stream Text · Motionmart · Synapse pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Stream Text · Motionmart · Synapse pack · © 2026 Motionmart. MIT License. -->
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted, ref } from 'vue';
 import { accentStyle, createStreamText, type StreamText } from './stream-text';

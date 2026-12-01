@@ -1,7 +1,7 @@
 /*!
  * Studio About · Motionmart · Studio website kit
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * The about page: a statement whose words light up one by one as it scrolls into view, a team
  * grid where portraits tilt toward the cursor, and a services strip that speeds up and leans

@@ -1,4 +1,4 @@
-/*! Ink Autocomplete · Motionmart · Seek pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Ink Autocomplete · Motionmart · Seek pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createInkAutocomplete, type InkAutocomplete as Api, type InkAutocompleteOptions } from './ink-autocomplete';
 

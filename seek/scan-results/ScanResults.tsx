@@ -1,4 +1,4 @@
-/*! Scan Results · Motionmart · Seek pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Scan Results · Motionmart · Seek pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createScanResults, type ScanResults as Api, type ScanResultsOptions } from './scan-results';
 

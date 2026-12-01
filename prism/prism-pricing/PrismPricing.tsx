@@ -1,4 +1,4 @@
-/*! Prism Pricing · Motionmart · Prism pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Prism Pricing · Motionmart · Prism pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createPrismPricing, type PrismPricing as Api, type PrismPricingOptions } from './prism-pricing';
 

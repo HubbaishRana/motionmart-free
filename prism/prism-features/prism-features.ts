@@ -1,7 +1,7 @@
 /*!
  * Prism Features · Motionmart · Prism pack
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * The features section for the Prism landing page: three cards whose top edge carries a thin
  * band of light. Hover a card and the band splits into its spectrum and slides across.

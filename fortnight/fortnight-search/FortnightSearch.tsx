@@ -1,4 +1,4 @@
-/*! Fortnight Search · Motionmart · Fortnight pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Fortnight Search · Motionmart · Fortnight pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createFortnightSearch, type FortnightSearch as Api, type FortnightSearchOptions } from './fortnight-search';
 

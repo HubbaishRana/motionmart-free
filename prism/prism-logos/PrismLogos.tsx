@@ -1,4 +1,4 @@
-/*! Prism Logos · Motionmart · Prism pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Prism Logos · Motionmart · Prism pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createPrismLogos, type PrismLogos as Api, type PrismLogosOptions } from './prism-logos';
 

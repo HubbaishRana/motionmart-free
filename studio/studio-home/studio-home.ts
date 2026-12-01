@@ -1,7 +1,7 @@
 /*!
  * Studio Home · Motionmart · Studio website kit
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * The home page of a design studio site: a headline that rises word by word, and a project
  * index where a preview card follows the cursor on a spring, leaning into the direction it moves.

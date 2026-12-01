@@ -1,7 +1,7 @@
 /*!
  * Time zones · Motionmart · Fortnight app kit
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * Four cities on one 24-hour axis (Lahore's day), each drawn as its own day and night: night, twilight and daylight
  * from that city's sunrise and sunset on 3 December, working hours underlined, and where its date changes. The red

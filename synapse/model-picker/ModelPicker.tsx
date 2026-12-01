@@ -1,4 +1,4 @@
-/*! Model Picker · Motionmart · Synapse pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Model Picker · Motionmart · Synapse pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createModelPicker, type ModelPicker as Api, type ModelPickerOptions } from './model-picker';
 

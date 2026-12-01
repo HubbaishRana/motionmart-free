@@ -1,4 +1,4 @@
-/*! Prism Features · Motionmart · Prism pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Prism Features · Motionmart · Prism pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createPrismFeatures, type PrismFeatures as Api, type PrismFeaturesOptions } from './prism-features';
 

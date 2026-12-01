@@ -1,4 +1,4 @@
-/*! Prompt Box · Motionmart · Synapse pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Prompt Box · Motionmart · Synapse pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createPromptBox, type PromptBox as Api, type PromptBoxOptions } from './prompt-box';
 

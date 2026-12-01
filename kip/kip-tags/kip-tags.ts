@@ -1,7 +1,7 @@
 /*!
  * Tags · Motionmart · Kip app kit
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * Tag the evening (caffeine after 14:00, a late meal, alcohol, an evening workout, a screen in bed) and see what each
  * really did over your last 14 nights: the change in HRV, sleep and resting heart rate against nights without it, on a

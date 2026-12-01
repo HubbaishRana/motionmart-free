@@ -1,7 +1,7 @@
 /*!
  * Settings · Motionmart · Fortnight app kit
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * Settings as a grouped list: your account; the six calendars with their colours (show or hide each, and pick a
  * colour from the kit's colour-blind-checked palette in a sheet); week start, working hours, default length and

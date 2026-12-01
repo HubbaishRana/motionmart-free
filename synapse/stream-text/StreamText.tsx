@@ -1,4 +1,4 @@
-/*! Stream Text · Motionmart · Synapse pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Stream Text · Motionmart · Synapse pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createStreamText, type StreamText as Api, type StreamTextOptions } from './stream-text';
 

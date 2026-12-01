@@ -1,7 +1,7 @@
 /*!
  * Scan Results · Motionmart · Seek pack
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * Search results that visibly re-rank. Change the query and every result slides to its new rank
  * (FLIP on springs), new ones fade in, dropped ones fold away, and a scanning light passes down the

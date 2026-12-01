@@ -1,7 +1,7 @@
 /*!
  * Stream Text · Motionmart · Synapse pack
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * Streams an answer word by word: each word resolves out of a soft blur while a glowing caret
  * leads the line. Works with real token streams (append) or a full string (stream).

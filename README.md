@@ -124,4 +124,4 @@ Motionmart has more component packs, website kits, app UI kits and 3D landing pa
 
 ## Licence
 
-Free for unlimited personal and commercial projects. Redistribution or resale as components, templates or UI kits is not permitted. Full terms: https://motionmart.store/license
+MIT License: use, change and share these packs in any project, including commercial ones, keeping the copyright notice. Full text in [LICENSE.md](LICENSE.md) and at https://motionmart.store/license#free

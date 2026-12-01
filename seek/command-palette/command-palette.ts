@@ -1,7 +1,7 @@
 /*!
  * Command Palette · Motionmart · Seek pack
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * A ⌘K command menu. It opens with a short drop, results are fuzzy-matched with the exact letters
  * inked, the highlight glides between rows on a spring, and commands with a › open a second page

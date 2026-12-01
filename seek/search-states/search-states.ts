@@ -1,7 +1,7 @@
 /*!
  * Search States · Motionmart · Seek pack
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * Every state a search box goes through, designed and connected: the skeleton shimmers while it
  * loads and each placeholder morphs into its real result; no results offers "Did you mean" with a

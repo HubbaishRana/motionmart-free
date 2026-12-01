@@ -1,7 +1,7 @@
 /*!
  * Ring · Motionmart · Kip app kit
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * The ring itself: battery with the days it will last at your use, last sync, the finger it is on, size and firmware.
  * Sync now shows its progress; Find my ring makes it vibrate. Real photo of a ring, no maker's marks. No

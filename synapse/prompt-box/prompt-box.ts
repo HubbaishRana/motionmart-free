@@ -1,7 +1,7 @@
 /*!
  * Prompt Box · Motionmart · Synapse pack
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * A chat input whose border breathes with light while the assistant is thinking. The send
  * button morphs into stop, the textarea grows with the text, Enter sends, Shift+Enter adds a line.

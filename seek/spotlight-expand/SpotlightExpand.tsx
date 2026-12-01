@@ -1,4 +1,4 @@
-/*! Spotlight Expand · Motionmart · Seek pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Spotlight Expand · Motionmart · Seek pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createSpotlightExpand, type SpotlightExpand as Api, type SpotlightExpandOptions } from './spotlight-expand';
 

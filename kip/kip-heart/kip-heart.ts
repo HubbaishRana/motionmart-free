@@ -1,7 +1,7 @@
 /*!
  * Heart · Motionmart · Kip app kit
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * The overnight heart: resting heart rate with its lowest point and when it came, HRV with its peak, and the last 14
  * nights against your average, so a high night stands out. Breathing rate and skin temperature underneath. No

@@ -1,7 +1,7 @@
 /*!
  * Voice Orb · Motionmart · Synapse pack
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * A living orb of light for voice assistants. It breathes when idle, ripples with the
  * microphone's real loudness while listening, swirls while thinking and pulses while speaking.

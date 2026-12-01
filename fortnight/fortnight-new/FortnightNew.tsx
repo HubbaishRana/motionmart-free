@@ -1,4 +1,4 @@
-/*! Fortnight New · Motionmart · Fortnight pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Fortnight New · Motionmart · Fortnight pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createFortnightNew, type FortnightNew as Api, type FortnightNewOptions } from './fortnight-new';
 

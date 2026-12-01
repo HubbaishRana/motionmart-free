@@ -1,4 +1,4 @@
-/*! Kip Readiness · Motionmart · Kip pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Kip Readiness · Motionmart · Kip pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createKipReadiness, type KipReadiness as Api, type KipReadinessOptions } from './kip-readiness';
 

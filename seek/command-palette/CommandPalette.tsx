@@ -1,4 +1,4 @@
-/*! Command Palette · Motionmart · Seek pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Command Palette · Motionmart · Seek pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createCommandPalette, type CommandPalette as Api, type CommandPaletteOptions } from './command-palette';
 

@@ -1,7 +1,7 @@
 /*!
  * Studio Case Study · Motionmart · Studio website kit
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * A case study page: project header and facts, a before/after comparison you drag (or use the
  * arrow keys) with a springy handle, results that count up, and a next-project link whose art

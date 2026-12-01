@@ -1,4 +1,4 @@
-/*! Kip Night · Motionmart · Kip pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Kip Night · Motionmart · Kip pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createKipNight, type KipNight as Api, type KipNightOptions } from './kip-night';
 

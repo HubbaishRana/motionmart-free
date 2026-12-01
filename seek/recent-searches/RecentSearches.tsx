@@ -1,4 +1,4 @@
-/*! Recent Searches · Motionmart · Seek pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Recent Searches · Motionmart · Seek pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createRecentSearches, type RecentSearches as Api, type RecentSearchesOptions } from './recent-searches';
 

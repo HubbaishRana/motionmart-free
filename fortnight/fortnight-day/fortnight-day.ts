@@ -1,7 +1,7 @@
 /*!
  * Day · Motionmart · Fortnight app kit
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * The elastic day. A big thin day numeral and the week strip on top (each day drawn as a strip of its busy hours),
  * then one timeline you pinch to zoom (two fingers, ctrl and scroll, or the + and - keys): the hour height runs from

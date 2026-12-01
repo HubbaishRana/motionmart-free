@@ -1,7 +1,7 @@
 /*!
  * Schedule · Motionmart · Fortnight app kit
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * The days ahead as one list, set like an almanac: each day's numeral sits in the margin and stays pinned while its
  * events scroll past, free time of an hour or more gets its own row, and now is a red rule in today. The next week

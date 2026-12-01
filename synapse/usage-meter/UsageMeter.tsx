@@ -1,4 +1,4 @@
-/*! Usage Meter · Motionmart · Synapse pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Usage Meter · Motionmart · Synapse pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createUsageMeter, type UsageMeter as Api, type UsageMeterOptions } from './usage-meter';
 

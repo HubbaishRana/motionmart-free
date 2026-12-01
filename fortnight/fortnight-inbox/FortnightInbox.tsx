@@ -1,4 +1,4 @@
-/*! Fortnight Inbox · Motionmart · Fortnight pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Fortnight Inbox · Motionmart · Fortnight pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createFortnightInbox, type FortnightInbox as Api, type FortnightInboxOptions } from './fortnight-inbox';
 

@@ -1,4 +1,4 @@
-<!-- Spotlight Expand · Motionmart · Seek pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Spotlight Expand · Motionmart · Seek pack · © 2026 Motionmart. MIT License. -->
 <!-- Usage: <SpotlightExpand v-bind="options" />  ·  ref.value.api() returns the component API -->
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted, ref, watch } from 'vue';

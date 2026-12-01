@@ -1,7 +1,7 @@
 /*!
  * Insights · Motionmart · Kip app kit
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * What Kip noticed, newest first: each insight is worked out from your nights (HRV above average, bedtime drifting,
  * a tag that cost you sleep, the ring's battery), with when it was found. Swipe to dismiss with Undo; unread ones are

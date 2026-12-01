@@ -1,4 +1,4 @@
-/*! Kip Tags · Motionmart · Kip pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Kip Tags · Motionmart · Kip pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createKipTags, type KipTags as Api, type KipTagsOptions } from './kip-tags';
 

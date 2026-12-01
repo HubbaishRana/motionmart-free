@@ -1,7 +1,7 @@
 /*!
  * Studio Work · Motionmart · Studio website kit
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * The work index page: filter the projects and every card glides to its new place on a spring
  * (FLIP layout animation) while the filter pill slides under the active label.

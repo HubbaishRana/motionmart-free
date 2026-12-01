@@ -1,4 +1,4 @@
-/*! Thinking Steps · Motionmart · Synapse pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Thinking Steps · Motionmart · Synapse pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createThinkingSteps, type ThinkingSteps as Api, type ThinkingStepsOptions } from './thinking-steps';
 

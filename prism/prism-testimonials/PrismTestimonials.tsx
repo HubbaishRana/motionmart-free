@@ -1,4 +1,4 @@
-/*! Prism Testimonials · Motionmart · Prism pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Prism Testimonials · Motionmart · Prism pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createPrismTestimonials, type PrismTestimonials as Api, type PrismTestimonialsOptions } from './prism-testimonials';
 

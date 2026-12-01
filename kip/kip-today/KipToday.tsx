@@ -1,4 +1,4 @@
-/*! Kip Today · Motionmart · Kip pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Kip Today · Motionmart · Kip pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createKipToday, type KipToday as Api, type KipTodayOptions } from './kip-today';
 

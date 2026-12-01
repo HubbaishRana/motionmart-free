@@ -1,4 +1,4 @@
-/*! Facet Filters · Motionmart · Seek pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Facet Filters · Motionmart · Seek pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createFacetFilters, type FacetFilters as Api, type FacetFiltersOptions } from './facet-filters';
 

@@ -1,4 +1,4 @@
-/*! Fortnight Schedule · Motionmart · Fortnight pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Fortnight Schedule · Motionmart · Fortnight pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createFortnightSchedule, type FortnightSchedule as Api, type FortnightScheduleOptions } from './fortnight-schedule';
 

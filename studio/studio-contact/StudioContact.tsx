@@ -1,4 +1,4 @@
-/*! Studio Contact · Motionmart · Studio pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Studio Contact · Motionmart · Studio pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createStudioContact, type StudioContact as Api, type StudioContactOptions } from './studio-contact';
 

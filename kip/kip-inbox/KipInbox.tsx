@@ -1,4 +1,4 @@
-/*! Kip Inbox · Motionmart · Kip pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Kip Inbox · Motionmart · Kip pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createKipInbox, type KipInbox as Api, type KipInboxOptions } from './kip-inbox';
 

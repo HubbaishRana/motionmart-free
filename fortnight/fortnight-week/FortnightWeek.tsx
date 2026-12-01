@@ -1,4 +1,4 @@
-/*! Fortnight Week · Motionmart · Fortnight pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Fortnight Week · Motionmart · Fortnight pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createFortnightWeek, type FortnightWeek as Api, type FortnightWeekOptions } from './fortnight-week';
 

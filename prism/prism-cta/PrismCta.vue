@@ -1,4 +1,4 @@
-<!-- Prism Cta · Motionmart · Prism pack · © 2026 Motionmart. No resale or redistribution. -->
+<!-- Prism Cta · Motionmart · Prism pack · © 2026 Motionmart. MIT License. -->
 <!-- Usage: <PrismCta v-bind="options" />  ·  ref.value.api() returns the component API -->
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted, ref, watch } from 'vue';

@@ -1,7 +1,7 @@
 /*!
  * Readiness · Motionmart · Kip app kit
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * What readiness is made of: seven contributors from last night and yesterday, each with its value, its score and
  * how it compares with your two-week average. Tap one to see the reason under it. Readiness is the mean of these, so

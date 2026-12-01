@@ -1,4 +1,4 @@
-/*! Prism Hero · Motionmart · Prism pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Prism Hero · Motionmart · Prism pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createPrismHero, type PrismHero as Api, type PrismHeroOptions } from './prism-hero';
 
