@@ -6,6 +6,8 @@ Try every item live before you copy it: each one below links to its interactive 
 
 ## Seek · Component pack
 
+[![Seek component pack preview](https://motionmart.store/og/seek.jpg)](https://motionmart.store/p/seek)
+
 Search and command palette components that show exactly what matched.
 
 Live: https://motionmart.store/p/seek
@@ -23,6 +25,8 @@ Live: https://motionmart.store/p/seek
 
 ## Synapse · Component pack
 
+[![Synapse component pack preview](https://motionmart.store/og/synapse.jpg)](https://motionmart.store/p/synapse)
+
 The interface pieces every AI product needs.
 
 Live: https://motionmart.store/p/synapse
@@ -37,6 +41,8 @@ Live: https://motionmart.store/p/synapse
 | [Thinking Steps](synapse/thinking-steps) | The current step shimmers; when it finishes, its check draws and light runs down to the next. | [Open](https://motionmart.store/p/synapse/thinking-steps) | `npx shadcn@latest add https://motionmart.store/r/thinking-steps.json` |
 
 ## Prism · 3D landing page
+
+[![Prism 3d landing page preview](https://motionmart.store/og/prism.jpg)](https://motionmart.store/p/prism)
 
 A 3D landing page where light splits through real glass.
 
@@ -55,6 +61,8 @@ Live: https://motionmart.store/p/prism
 
 ## Studio · Website kit
 
+[![Studio website kit preview](https://motionmart.store/og/studio.jpg)](https://motionmart.store/p/studio)
+
 A complete five-page studio website, with motion on every page.
 
 Live: https://motionmart.store/p/studio
@@ -68,6 +76,8 @@ Live: https://motionmart.store/p/studio
 | [Contact](studio/studio-contact) | The budget highlight stretches as it springs between chips, and sending folds the form away into a self-drawing check. | [Open](https://motionmart.store/p/studio/studio-contact) | `npx shadcn@latest add https://motionmart.store/r/studio-contact.json` |
 
 ## Fortnight · App UI kit
+
+[![Fortnight app ui kit preview](https://motionmart.store/og/fortnight.jpg)](https://motionmart.store/p/fortnight)
 
 A calendar you pinch like paper: the day stretches to quarter hours, free time labels itself, and a clash shows before you make it.
 
@@ -89,6 +99,8 @@ Live: https://motionmart.store/p/fortnight
 | [Settings](fortnight/fortnight-settings) | Calendars and their colours, week start, working hours, alerts, travel time and time zone, as a settings list. | [Open](https://motionmart.store/p/fortnight/fortnight-settings) | `npx shadcn@latest add https://motionmart.store/r/fortnight-settings.json` |
 
 ## Kip · App UI kit
+
+[![Kip app ui kit preview](https://motionmart.store/og/kip.jpg)](https://motionmart.store/p/kip)
 
 A sleep and recovery app for a smart ring, where every number comes from one real night.
 
