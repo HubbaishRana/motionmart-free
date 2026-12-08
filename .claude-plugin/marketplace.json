@@ -1,0 +1,26 @@
+{
+  "name": "motionmart",
+  "owner": {
+    "name": "Motionmart",
+    "url": "https://motionmart.store"
+  },
+  "metadata": {
+    "description": "Animated UI components, landing pages, website kits and app UI kits from Motionmart for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "motionmart",
+      "source": "./plugins/motionmart",
+      "description": "Find animated UI components, landing pages, website kits and app UI kits on Motionmart and add the free ones to your project with the shadcn CLI.",
+      "category": "frontend",
+      "keywords": ["ui", "components", "animation", "react", "nextjs", "vue", "tailwind", "shadcn", "ui-kit", "landing-page"]
+    },
+    {
+      "name": "motionmart-connect",
+      "source": "./plugins/motionmart-connect",
+      "description": "Connect Claude Code to the Motionmart MCP server: search every pack and write any item's code into your project in React, Next.js, Vue, HTML, Tailwind or Motion. Needs a Motionmart All-access account.",
+      "category": "frontend",
+      "keywords": ["mcp", "ui", "components", "animation", "react", "vue", "ui-kit"]
+    }
+  ]
+}

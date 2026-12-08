@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "motionmart": {
+      "type": "http",
+      "url": "https://motionmart.store/mcp"
+    }
+  }
+}

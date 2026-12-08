@@ -4,6 +4,17 @@ Six free packs from [Motionmart](https://motionmart.store): animated components,
 
 Try every item live before you copy it: each one below links to its interactive page.
 
+## Use in Claude Code
+
+This repository is also a Claude Code plugin marketplace. Add it once:
+
+```
+/plugin marketplace add HubbaishRana/motionmart-free
+/plugin install motionmart@motionmart
+```
+
+The `motionmart` plugin teaches Claude Code to find items in the Motionmart catalogue and add the free ones with the shadcn CLI. With a Motionmart All-access account, `/plugin install motionmart-connect@motionmart` connects the Motionmart MCP server (`https://motionmart.store/mcp`, sign in once in the browser), so Claude Code can search every pack and write any item into your project in React, Next.js, Vue, HTML, Tailwind or Motion. Guide: https://motionmart.store/guides/claude-code-cursor-codex
+
 ## Seek · Component pack
 
 [![Seek component pack preview](https://motionmart.store/og/seek.jpg)](https://motionmart.store/p/seek)

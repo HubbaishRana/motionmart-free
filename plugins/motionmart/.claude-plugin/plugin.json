@@ -1,0 +1,10 @@
+{
+  "name": "motionmart",
+  "version": "1.0.0",
+  "description": "Find animated UI components, landing pages, website kits and app UI kits on Motionmart and add the free ones to your project with the shadcn CLI.",
+  "author": { "name": "Motionmart", "url": "https://motionmart.store" },
+  "homepage": "https://motionmart.store/guides/claude-code-cursor-codex",
+  "repository": "https://github.com/HubbaishRana/motionmart-free",
+  "license": "MIT",
+  "keywords": ["ui", "components", "animation", "react", "nextjs", "vue", "tailwind", "shadcn", "ui-kit"]
+}
