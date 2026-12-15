@@ -13,7 +13,7 @@ This repository is also a Claude Code plugin marketplace. Add it once:
 /plugin install motionmart@motionmart
 ```
 
-The `motionmart` plugin teaches Claude Code to find items in the Motionmart catalogue and add the free ones with the shadcn CLI. With a Motionmart All-access account, `/plugin install motionmart-connect@motionmart` connects the Motionmart MCP server (`https://motionmart.store/mcp`, sign in once in the browser), so Claude Code can search every pack and write any item into your project in React, Next.js, Vue, HTML, Tailwind or Motion. Guide: https://motionmart.store/guides/claude-code-cursor-codex
+The `motionmart` plugin teaches Claude Code to find items in the Motionmart catalogue and add the free ones with the shadcn CLI. `/plugin install motionmart-connect@motionmart` connects the Motionmart MCP server (`https://motionmart.store/mcp`, sign in once in the browser with any Motionmart account), so Claude Code can search every pack and write items into your project in React, Next.js, Vue, HTML, Tailwind or Motion: the free packs and packs you bought with any account, every pack with All-access. Guide: https://motionmart.store/guides/claude-code-cursor-codex
 
 ## Seek · Component pack
 

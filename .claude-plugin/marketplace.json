@@ -18,7 +18,7 @@
     {
       "name": "motionmart-connect",
       "source": "./plugins/motionmart-connect",
-      "description": "Connect Claude Code to the Motionmart MCP server: search every pack and write any item's code into your project in React, Next.js, Vue, HTML, Tailwind or Motion. Needs a Motionmart All-access account.",
+      "description": "Connect Claude Code to the Motionmart MCP server: search every pack and write any item's code into your project in React, Next.js, Vue, HTML, Tailwind or Motion. Free packs and packs you bought with any Motionmart account, every pack with All-access.",
       "category": "frontend",
       "keywords": ["mcp", "ui", "components", "animation", "react", "vue", "ui-kit"]
     }

@@ -1,7 +1,7 @@
 {
   "name": "motionmart-connect",
   "version": "1.0.0",
-  "description": "Connect Claude Code to the Motionmart MCP server: search every pack and write any item's code into your project. Needs a Motionmart All-access account; you sign in in the browser the first time.",
+  "description": "Connect Claude Code to the Motionmart MCP server: search every pack and write items into your project: free packs and packs you bought with any Motionmart account, every pack with All-access. You sign in in the browser the first time.",
   "author": { "name": "Motionmart", "url": "https://motionmart.store" },
   "homepage": "https://motionmart.store/guides/claude-code-cursor-codex",
   "repository": "https://github.com/HubbaishRana/motionmart-free",
