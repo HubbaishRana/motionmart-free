@@ -34,10 +34,10 @@ check registry.json for the exact list.
 
 ## Any other pack
 
-The other packs are unlocked on the website, one pack at a time or every pack with All-access. With All-access the
-user can install the `motionmart-connect` plugin from this marketplace (or run
+The other packs are unlocked on the website, one pack at a time or every pack with All-access. With any Motionmart
+account the user can install the `motionmart-connect` plugin from this marketplace (or run
 `claude mcp add --transport http motionmart https://motionmart.store/mcp`), sign in once in the browser, and then
-ask for any item: the MCP server's `search_packs`, `get_pack` and `get_item_code` tools return the real code in the
+ask for items (free packs and packs the account bought; every pack with All-access): the MCP server's `search_packs`, `get_pack` and `get_item_code` tools return the real code in the
 framework and colour they need. Never invent code for a Motionmart item; fetch it or link to its page.
 
 ## Wiring it in
