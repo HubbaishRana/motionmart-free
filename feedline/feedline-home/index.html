@@ -1,0 +1,12 @@
+<!-- Feedline Home · Motionmart · Feedline pack · © 2026 Motionmart. MIT License. -->
+<!-- Put feedline-home.js next to this file. Works in any page, no build step. -->
+<div id="feedline-home"></div>
+
+<script type="module">
+  import { createFeedlineHome } from './feedline-home.js';
+
+  const el = document.getElementById('feedline-home');
+  const api = createFeedlineHome(el, { onNavigate: (p) => console.log(p) });
+  // api.destroy() removes it again.
+  // Recolor (default #e60aa8): set --feedline-accent and --feedline-ink on any parent.
+</script>

@@ -1,0 +1,12 @@
+<!-- Seal Poke Button · Motionmart · Boba pack · © 2026 Motionmart. MIT License. -->
+<!-- Put seal-poke-button.js next to this file. Works in any page, no build step. -->
+<div id="seal-poke-button"></div>
+
+<script type="module">
+  import { createSealPokeButton } from './seal-poke-button.js';
+
+  const el = document.getElementById('seal-poke-button');
+  const api = createSealPokeButton(el, { label: "Order now" });
+  // api.destroy() removes it again.
+  // Recolor (default #9000ff): set --boba-accent and --boba-ink on any parent.
+</script>

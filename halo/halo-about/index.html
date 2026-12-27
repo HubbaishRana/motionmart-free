@@ -1,0 +1,12 @@
+<!-- Halo About · Motionmart · Halo pack · © 2026 Motionmart. MIT License. -->
+<!-- Put halo-about.js next to this file. Works in any page, no build step. -->
+<div id="halo-about"></div>
+
+<script type="module">
+  import { createHaloAbout } from './halo-about.js';
+
+  const el = document.getElementById('halo-about');
+  const api = createHaloAbout(el, {});
+  // api.destroy() removes it again.
+  // Recolor (default #ff7a1a): set --halo-accent and --halo-ink on any parent.
+</script>

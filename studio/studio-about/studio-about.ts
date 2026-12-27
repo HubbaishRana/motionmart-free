@@ -31,7 +31,7 @@ export interface StudioAbout {
 
 const CSS = `
 .mmsa,.mmsa *,.mmsa *::before,.mmsa *::after{box-sizing:border-box}
-.mmsa{--mmsa-accent:var(--studio-accent,#ff4d2e);--mmsa-ink:var(--studio-ink,#ffffff);width:100%;padding:48px 0 0;border-radius:20px;overflow:hidden;background:#f3f0e8;color:#15130f;
+.mmsa{--mmsa-accent:var(--studio-accent,#ff4d2e);--mmsa-ink:var(--studio-ink,#ffffff);width:100%;padding:48px 0 0;border-radius:20px;overflow:hidden;background:#f1f0ee;color:#15130f;
 font:16px/1.55 var(--mm-font-body,system-ui,sans-serif)}
 .mmsa__k{margin:0 5%;font-size:14px;font-weight:600;color:var(--mmsa-accent)}
 .mmsa__st{margin:0 5%;max-width:24ch;font:500 clamp(28px,4.2vw,54px)/1.06 var(--mm-font-display,system-ui,sans-serif);letter-spacing:-.045em}
@@ -51,8 +51,8 @@ font:16px/1.55 var(--mm-font-body,system-ui,sans-serif)}
 @media (max-width:760px){.mmsa__team{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .mmsa__h{margin:72px 5% 20px;font:500 clamp(26px,3.2vw,40px)/1.05 var(--mm-font-display,system-ui,sans-serif);letter-spacing:-.04em}
 .mmsa__proc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:0 5%;padding:0;list-style:none;counter-reset:p}
-.mmsa__proc li{padding:20px;border-radius:16px;background:#e9e4d8;transition:transform .5s cubic-bezier(.3,1.5,.5,1),background .3s,color .3s}
-.mmsa__proc li:hover{transform:translateY(-6px);background:#15130f;color:#f3f0e8}
+.mmsa__proc li{padding:20px;border-radius:16px;background:#e5e4e2;transition:transform .5s cubic-bezier(.3,1.5,.5,1),background .3s,color .3s}
+.mmsa__proc li:hover{transform:translateY(-6px);background:#15130f;color:#f1f0ee}
 .mmsa__proc li::before{counter-increment:p;content:"0" counter(p);display:block;margin-bottom:22px;font-weight:600;color:var(--mmsa-accent)}
 .mmsa__proc b{display:block;font:600 19px/1.2 var(--mm-font-display,system-ui,sans-serif)}
 .mmsa__proc span{display:block;margin-top:6px;font-size:14px;opacity:.7}
@@ -74,7 +74,7 @@ function injectCss() {
 /** A generated portrait: an illustrated face and shoulders, no stock photos. */
 function portrait(i: number, accent: string): string {
   // the same illustrated faces as the avatars, cropped to a 3:4 portrait on the studio palette
-  const bg = ['#e7e1d3', '#2f5d50', '#f2c14e', accent][i % 4]!;
+  const bg = ['#e2e1df', '#2f5d50', '#f2c14e', accent][i % 4]!;
   return paAvatar(i * 4 + 2, bg)
     .replace('viewBox="0 0 100 100"', 'viewBox="13 2 74 98" preserveAspectRatio="xMidYMid slice"')
     .replace(/<circle cx="50" cy="50" r="50" fill="[^"]+"\/>/, `<rect x="0" y="0" width="100" height="110" fill="${bg}"/>`);
@@ -91,7 +91,7 @@ const TEAM: StudioPerson[] = [
 export type StudioPage = 'home' | 'work' | 'case' | 'about' | 'contact';
 
 const CHROME_CSS = `
-.mmsx{--mmsx-accent:var(--studio-accent,#ff4d2e);--mmsx-ink:var(--studio-ink,#ffffff);width:100%;background:#f3f0e8;color:#15130f;font:16px/1.5 var(--mm-font-body,system-ui,sans-serif)}
+.mmsx{--mmsx-accent:var(--studio-accent,#ff4d2e);--mmsx-ink:var(--studio-ink,#ffffff);width:100%;background:#f1f0ee;color:#15130f;font:16px/1.5 var(--mm-font-body,system-ui,sans-serif)}
 .mmsx > *{border-radius:0!important}
 .mmsx ::selection{background:var(--mmsx-accent);color:#fff}
 .mmsx__nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 5%;background:rgb(243 240 232/.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
@@ -102,17 +102,17 @@ const CHROME_CSS = `
 .mmsx__links button::after{content:"";position:absolute;left:12px;right:12px;bottom:6px;height:1.5px;background:currentColor;transform:scaleX(0);transform-origin:100% 50%;transition:transform .45s cubic-bezier(.16,1,.3,1)}
 .mmsx__links button:hover::after,.mmsx__links button[aria-current=page]::after{transform:scaleX(1);transform-origin:0 50%}
 .mmsx__links button[aria-current=page]{color:var(--mmsx-accent)}
-.mmsx__cta{height:40px;padding:0 16px;border:0;border-radius:99px;background:#15130f;color:#f3f0e8;font:600 14px/1 inherit;font-family:inherit;cursor:pointer;transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+.mmsx__cta{height:40px;padding:0 16px;border:0;border-radius:99px;background:#15130f;color:#f1f0ee;font:600 14px/1 inherit;font-family:inherit;cursor:pointer;transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
 .mmsx__cta:hover{transform:scale(1.05)}
 .mmsx button:focus-visible{outline:2px solid var(--mmsx-accent);outline-offset:3px}
-.mmsx__foot{background:#15130f;color:#f3f0e8;padding:56px 5% 26px}
+.mmsx__foot{background:#15130f;color:#f1f0ee;padding:56px 5% 26px}
 .mmsx__big{display:block;width:100%;border:0;padding:0;background:none;color:inherit;text-align:left;cursor:pointer;font:500 clamp(40px,8vw,112px)/.92 var(--mm-font-display,system-ui,sans-serif);letter-spacing:-.04em}
 .mmsx__big span{display:inline-block;transition:transform .6s cubic-bezier(.16,1,.3,1),color .3s}
 .mmsx__big:hover span{transform:translateX(18px);color:var(--mmsx-accent)}
 .mmsx__fcols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px;margin-top:44px;padding-top:24px;border-top:1px solid rgb(243 240 232/.16);font-size:14px;color:rgb(243 240 232/.6)}
-.mmsx__fcols b{display:block;margin-bottom:8px;color:#f3f0e8;font-weight:600}
+.mmsx__fcols b{display:block;margin-bottom:8px;color:#f1f0ee;font-weight:600}
 .mmsx__fcols a{display:block;color:inherit;text-decoration:none;padding:2px 0}
-.mmsx__fcols a:hover{color:#f3f0e8}
+.mmsx__fcols a:hover{color:#f1f0ee}
 .mmsx__base{display:flex;justify-content:space-between;gap:16px;margin-top:34px;font-size:13px;color:rgb(243 240 232/.45)}
 @media (max-width:720px){.mmsx__links{display:none}.mmsx__fcols{grid-template-columns:1fr 1fr}}
 @media (prefers-reduced-motion:reduce){.mmsx *{transition:none!important}}
@@ -153,10 +153,10 @@ function studioPage(body: HTMLElement, active: StudioPage, studio: string, onNav
   const foot = document.createElement('footer');
   foot.className = 'mmsx__foot';
   foot.innerHTML = `<button class="mmsx__big" type="button"><span>Have an idea?</span><br><span>Let’s talk →</span></button>
-    <div class="mmsx__fcols"><div><b></b>Independent design studio.<br>Lisbon · Toronto · remote</div>
+    <div class="mmsx__fcols"><div><b></b>Independent design studio.<br>Lisbon, Toronto, remote</div>
     <div><b>Studio</b><a href="#">Work</a><a href="#">About</a><a href="#">Careers</a></div>
     <div><b>Follow</b><a href="#">Newsletter</a><a href="#">Journal</a><a href="#">Dribbble</a></div>
-    <div><b>Say hello</b><a href="#">hello@foldstudio.co</a><a href="#">+351 210 000 000</a></div></div>
+    <div><b>Say hello</b><a href="#">hello@foldstudio.example</a><a href="#">+351 210 000 000</a></div></div>
     <div class="mmsx__base"><span></span><span>Made with care, not templates.</span></div>`;
   foot.querySelector('.mmsx__fcols b')!.textContent = studio;
   foot.querySelector('.mmsx__base span')!.textContent = `© ${new Date().getFullYear()} ${studio}`;
@@ -365,8 +365,8 @@ export function paHills(seed: number, w: number, h: number, top: number, amp: nu
 /** Shared moving backdrop CSS for Pulse screens: two soft light pools drifting slowly. */
 const PA_CSS = `
 .pa-host{isolation:isolate}
-.pa-bg{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:-1}
-.pa-bg i{position:absolute;border-radius:50%;filter:blur(40px);opacity:.55;will-change:transform}
+.pa-bg{display:none}
+.pa-bg i{position:absolute;border-radius:50%;opacity:.55;will-change:transform}
 .pa-bg i:nth-child(1){width:260px;height:260px;left:-80px;top:-60px;background:var(--pa-c1,#ff4f6d);animation:pa-d1 14s ease-in-out infinite alternate}
 .pa-bg i:nth-child(2){width:300px;height:300px;right:-120px;top:240px;background:var(--pa-c2,#6a4cff);animation:pa-d2 18s ease-in-out infinite alternate}
 .pa-bg i:nth-child(3){width:220px;height:220px;left:40px;bottom:-110px;background:var(--pa-c3,#ffb547);opacity:.3;animation:pa-d1 16s ease-in-out infinite alternate-reverse}
@@ -402,7 +402,7 @@ export function createStudioAbout(host: HTMLElement, opts: StudioAboutOptions = 
   const reduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const root = document.createElement('section');
   root.className = 'mmsa';
-  root.innerHTML = '<p class="mmsa__st"></p><div class="mmsa__team"></div><h2 class="mmsa__h">How we work</h2><ol class="mmsa__proc"><li><b>Listen</b><span>Two weeks with your team and your customers.</span></li><li><b>Frame</b><span>One clear idea, written down before anything is drawn.</span></li><li><b>Make</b><span>Weekly reviews, real files, no big reveal.</span></li><li><b>Hand over</b><span>Guidelines and source files your team can run with.</span></li></ol><h2 class="mmsa__h">Recognition</h2><ul class="mmsa__aw"><li><b>2026</b><span>Type Directors Club · Certificate</span><span>Harbor &amp; Pine</span></li><li><b>2025</b><span>Brand Impact Awards · Gold</span><span>Northwind Atlas</span></li><li><b>2025</b><span>Awwwards · Site of the Day</span><span>Lumen Health</span></li><li><b>2024</b><span>European Design Awards · Silver</span><span>Field Notes Radio</span></li></ul><div class="mmsa__strip" aria-hidden="true"><div class="mmsa__track"></div></div>';
+  root.innerHTML = '<p class="mmsa__st"></p><div class="mmsa__team"></div><h2 class="mmsa__h">How we work</h2><ol class="mmsa__proc"><li><b>Listen</b><span>Two weeks with your team and your customers.</span></li><li><b>Frame</b><span>One clear idea, written down before anything is drawn.</span></li><li><b>Make</b><span>Weekly reviews of the working files, no big reveal.</span></li><li><b>Hand over</b><span>Guidelines and source files your team can run with.</span></li></ol><h2 class="mmsa__h">Recognition</h2><ul class="mmsa__aw"><li><b>2026</b><span>Type Directors Club, Certificate</span><span>Harbor &amp; Pine</span></li><li><b>2025</b><span>Brand Impact Awards, Gold</span><span>Northwind Atlas</span></li><li><b>2025</b><span>Awwwards, Site of the Day</span><span>Lumen Health</span></li><li><b>2024</b><span>European Design Awards, Silver</span><span>Field Notes Radio</span></li></ul><div class="mmsa__strip" aria-hidden="true"><div class="mmsa__track"></div></div>';
   const st = root.querySelector('.mmsa__st') as HTMLElement;
   const text = opts.statement ?? 'We are twelve people who think good design should be calm, honest and a little bit surprising.';
   st.setAttribute('aria-label', text);

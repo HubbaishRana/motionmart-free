@@ -1,0 +1,12 @@
+<!-- Flare Toggle · Motionmart · Betta pack · © 2026 Motionmart. MIT License. -->
+<!-- Put flare-toggle.js next to this file. Works in any page, no build step. -->
+<div id="flare-toggle"></div>
+
+<script type="module">
+  import { createFlareToggle } from './flare-toggle.js';
+
+  const el = document.getElementById('flare-toggle');
+  const api = createFlareToggle(el, { checked: false });
+  // api.destroy() removes it again.
+  // Recolor (default #1159d6): set --betta-accent and --betta-ink on any parent.
+</script>

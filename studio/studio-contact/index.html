@@ -6,7 +6,7 @@
   import { createStudioContact } from './studio-contact.js';
 
   const el = document.getElementById('studio-contact');
-  const api = createStudioContact(el, { email: 'hello@yourstudio.com', onSubmit: (brief) => console.log(brief) });
+  const api = createStudioContact(el, { email: 'hello@example.com', onSubmit: (brief) => console.log(brief) });
   // api.destroy() removes it again.
   // Recolor (default #ff4d2e): set --studio-accent and --studio-ink on any parent.
 </script>

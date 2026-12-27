@@ -1,0 +1,12 @@
+<!-- Feed Button · Motionmart · Betta pack · © 2026 Motionmart. MIT License. -->
+<!-- Put feed-button.js next to this file. Works in any page, no build step. -->
+<div id="feed-button"></div>
+
+<script type="module">
+  import { createFeedButton } from './feed-button.js';
+
+  const el = document.getElementById('feed-button');
+  const api = createFeedButton(el, { label: "Send a little thanks" });
+  // api.destroy() removes it again.
+  // Recolor (default #1159d6): set --betta-accent and --betta-ink on any parent.
+</script>

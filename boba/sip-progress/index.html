@@ -1,0 +1,12 @@
+<!-- Sip Progress · Motionmart · Boba pack · © 2026 Motionmart. MIT License. -->
+<!-- Put sip-progress.js next to this file. Works in any page, no build step. -->
+<div id="sip-progress"></div>
+
+<script type="module">
+  import { createSipProgress } from './sip-progress.js';
+
+  const el = document.getElementById('sip-progress');
+  const api = createSipProgress(el, { value: 40 });
+  // api.destroy() removes it again.
+  // Recolor (default #9000ff): set --boba-accent and --boba-ink on any parent.
+</script>

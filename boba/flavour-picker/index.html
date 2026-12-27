@@ -1,0 +1,12 @@
+<!-- Flavour Picker · Motionmart · Boba pack · © 2026 Motionmart. MIT License. -->
+<!-- Put flavour-picker.js next to this file. Works in any page, no build step. -->
+<div id="flavour-picker"></div>
+
+<script type="module">
+  import { createFlavourPicker } from './flavour-picker.js';
+
+  const el = document.getElementById('flavour-picker');
+  const api = createFlavourPicker(el, { value: "#9000ff" });
+  // api.destroy() removes it again.
+  // Recolor (default #9000ff): set --boba-accent and --boba-ink on any parent.
+</script>

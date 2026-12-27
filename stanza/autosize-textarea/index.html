@@ -1,0 +1,12 @@
+<!-- Autosize Textarea · Motionmart · Stanza pack · © 2026 Motionmart. MIT License. -->
+<!-- Put autosize-textarea.js next to this file. Works in any page, no build step. -->
+<div id="autosize-textarea"></div>
+
+<script type="module">
+  import { createAutosizeTextarea } from './autosize-textarea.js';
+
+  const el = document.getElementById('autosize-textarea');
+  const api = createAutosizeTextarea(el, { maxLength: 280 });
+  // api.destroy() removes it again.
+  // Recolor (default #f0a0f0): set --stanza-accent and --stanza-ink on any parent.
+</script>

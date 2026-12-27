@@ -1,0 +1,12 @@
+<!-- Halo Contact · Motionmart · Halo pack · © 2026 Motionmart. MIT License. -->
+<!-- Put halo-contact.js next to this file. Works in any page, no build step. -->
+<div id="halo-contact"></div>
+
+<script type="module">
+  import { createHaloContact } from './halo-contact.js';
+
+  const el = document.getElementById('halo-contact');
+  const api = createHaloContact(el, { onSend: (b) => console.log(b) });
+  // api.destroy() removes it again.
+  // Recolor (default #ff7a1a): set --halo-accent and --halo-ink on any parent.
+</script>

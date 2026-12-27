@@ -1,0 +1,12 @@
+<!-- Pearl Stepper · Motionmart · Boba pack · © 2026 Motionmart. MIT License. -->
+<!-- Put pearl-stepper.js next to this file. Works in any page, no build step. -->
+<div id="pearl-stepper"></div>
+
+<script type="module">
+  import { createPearlStepper } from './pearl-stepper.js';
+
+  const el = document.getElementById('pearl-stepper');
+  const api = createPearlStepper(el, { value: 4 });
+  // api.destroy() removes it again.
+  // Recolor (default #9000ff): set --boba-accent and --boba-ink on any parent.
+</script>

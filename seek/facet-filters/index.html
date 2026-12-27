@@ -5,8 +5,18 @@
 <script type="module">
   import { createFacetFilters } from './facet-filters.js';
 
+  // Your products: name, price, brand and color (Black, Sand, Olive, Blue or Red).
+  const products = [
+    { name: 'Trail jacket', price: 120, brand: 'Northpeak', color: 'Olive' },
+    { name: 'Rain shell', price: 95, brand: 'Fieldwork', color: 'Blue' },
+    { name: 'Fleece', price: 60, brand: 'Halden', color: 'Sand' },
+    { name: 'Down vest', price: 140, brand: 'Northpeak', color: 'Black' },
+    { name: 'Wind jacket', price: 80, brand: 'Fieldwork', color: 'Red' },
+    { name: 'Fleece', price: 55, brand: 'Northpeak', color: 'Blue' },
+  ];
+
   const el = document.getElementById('facet-filters');
-  const api = createFacetFilters(el, { items: products, onChange: (r) => show(r) });
+  const api = createFacetFilters(el, { items: products, onChange: (results) => console.log(results.length, 'results') });
   // api.destroy() removes it again.
   // Recolor (default #ffd84a): set --seek-accent and --seek-ink on any parent.
 </script>

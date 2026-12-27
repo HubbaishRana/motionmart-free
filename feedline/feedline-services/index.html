@@ -1,0 +1,12 @@
+<!-- Feedline Services · Motionmart · Feedline pack · © 2026 Motionmart. MIT License. -->
+<!-- Put feedline-services.js next to this file. Works in any page, no build step. -->
+<div id="feedline-services"></div>
+
+<script type="module">
+  import { createFeedlineServices } from './feedline-services.js';
+
+  const el = document.getElementById('feedline-services');
+  const api = createFeedlineServices(el, { onNavigate: (p) => console.log(p) });
+  // api.destroy() removes it again.
+  // Recolor (default #e60aa8): set --feedline-accent and --feedline-ink on any parent.
+</script>

@@ -5,8 +5,16 @@
 <script type="module">
   import { createCommandPalette } from './command-palette.js';
 
+  // Your commands: id and label are required; group, hint (keys) and children (a second page) are optional.
+  const commands = [
+    { id: 'new', label: 'New project', group: 'Actions', hint: 'N' },
+    { id: 'theme', label: 'Change theme', group: 'Actions', children: [{ id: 'dark', label: 'Dark' }, { id: 'light', label: 'Light' }] },
+    { id: 'dash', label: 'Go to dashboard', group: 'Navigate', hint: 'G D' },
+    { id: 'billing', label: 'Go to billing', group: 'Navigate', hint: 'G B' },
+  ];
+
   const el = document.getElementById('command-palette');
-  const api = createCommandPalette(el, { commands, onRun: (c) => run(c.id) });
+  const api = createCommandPalette(el, { commands, onRun: (c) => console.log('run', c.id) });
   // api.destroy() removes it again.
   // Recolor (default #ffd84a): set --seek-accent and --seek-ink on any parent.
 </script>

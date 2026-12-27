@@ -64,7 +64,7 @@ export function createPrismCta(host: HTMLElement, opts: PrismCtaOptions = {}): P
   root.innerHTML = `
     <div class="mmpc__band"><div class="mmpc__glow" aria-hidden="true"></div><h2></h2><p></p>
       <form novalidate><label class="mmpc__sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)" for="mmpc-e">Work email</label>
-        <input id="mmpc-e" type="email" placeholder="you@company.com" autocomplete="email"/><button type="submit"></button></form>
+        <input id="mmpc-e" type="email" placeholder="you@example.com" autocomplete="email"/><button type="submit"></button></form>
       <div class="mmpc__msg" role="status" aria-live="polite"></div></div>
     <footer><span></span><nav aria-label="Footer"></nav></footer>`;
   root.querySelector('h2')!.textContent = opts.heading ?? 'See your next question in full color.';
@@ -86,7 +86,7 @@ export function createPrismCta(host: HTMLElement, opts: PrismCtaOptions = {}): P
     const ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.value.trim());
     input.setAttribute('aria-invalid', String(!ok));
     if (!ok) {
-      msg.textContent = 'Enter an email like you@company.com.';
+      msg.textContent = 'Enter an email like you@example.com.';
       input.focus();
       return;
     }

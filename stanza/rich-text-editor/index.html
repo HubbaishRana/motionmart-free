@@ -1,0 +1,12 @@
+<!-- Rich Text Editor · Motionmart · Stanza pack · © 2026 Motionmart. MIT License. -->
+<!-- Put rich-text-editor.js next to this file. Works in any page, no build step. -->
+<div id="rich-text-editor"></div>
+
+<script type="module">
+  import { createRichTextEditor } from './rich-text-editor.js';
+
+  const el = document.getElementById('rich-text-editor');
+  const api = createRichTextEditor(el, { onChange: (html) => console.log(html) });
+  // api.destroy() removes it again.
+  // Recolor (default #f0a0f0): set --stanza-accent and --stanza-ink on any parent.
+</script>

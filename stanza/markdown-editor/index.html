@@ -1,0 +1,12 @@
+<!-- Markdown Editor · Motionmart · Stanza pack · © 2026 Motionmart. MIT License. -->
+<!-- Put markdown-editor.js next to this file. Works in any page, no build step. -->
+<div id="markdown-editor"></div>
+
+<script type="module">
+  import { createMarkdownEditor } from './markdown-editor.js';
+
+  const el = document.getElementById('markdown-editor');
+  const api = createMarkdownEditor(el, { mode: "split" });
+  // api.destroy() removes it again.
+  // Recolor (default #f0a0f0): set --stanza-accent and --stanza-ink on any parent.
+</script>

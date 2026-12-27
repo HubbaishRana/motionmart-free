@@ -1,0 +1,12 @@
+<!-- Sweetness Slider · Motionmart · Boba pack · © 2026 Motionmart. MIT License. -->
+<!-- Put sweetness-slider.js next to this file. Works in any page, no build step. -->
+<div id="sweetness-slider"></div>
+
+<script type="module">
+  import { createSweetnessSlider } from './sweetness-slider.js';
+
+  const el = document.getElementById('sweetness-slider');
+  const api = createSweetnessSlider(el, { value: 50 });
+  // api.destroy() removes it again.
+  // Recolor (default #9000ff): set --boba-accent and --boba-ink on any parent.
+</script>

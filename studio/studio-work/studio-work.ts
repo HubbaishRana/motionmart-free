@@ -35,14 +35,14 @@ export interface StudioWork {
 
 const CSS = `
 .mmsw,.mmsw *,.mmsw *::before,.mmsw *::after{box-sizing:border-box}
-.mmsw{--mmsw-accent:var(--studio-accent,#ff4d2e);--mmsw-ink:var(--studio-ink,#ffffff);width:100%;padding:44px 5% 52px;border-radius:20px;background:#f3f0e8;color:#15130f;
+.mmsw{--mmsw-accent:var(--studio-accent,#ff4d2e);--mmsw-ink:var(--studio-ink,#ffffff);width:100%;padding:44px 5% 52px;border-radius:20px;background:#f1f0ee;color:#15130f;
 font:16px/1.5 var(--mm-font-body,system-ui,sans-serif)}
 .mmsw__top{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px}
 .mmsw h2{margin:0;font:500 clamp(36px,5.4vw,72px)/.95 var(--mm-font-display,system-ui,sans-serif);letter-spacing:-.04em}
 .mmsw h2 sup{font-size:.32em;vertical-align:top;margin-left:6px;color:var(--mmsw-accent);letter-spacing:0}
-.mmsw__f{position:relative;display:flex;gap:2px;padding:4px;border-radius:99px;background:#e6e1d5}
+.mmsw__f{position:relative;display:flex;gap:2px;padding:4px;border-radius:99px;background:#e2e1df}
 .mmsw__f button{position:relative;z-index:1;height:36px;padding:0 15px;border:0;border-radius:99px;background:none;color:#5d574d;font:500 14px/1 inherit;font-family:inherit;cursor:pointer;transition:color .3s}
-.mmsw__f button[aria-pressed=true]{color:#f3f0e8}
+.mmsw__f button[aria-pressed=true]{color:#f1f0ee}
 .mmsw__f button:focus-visible{outline:2px solid var(--mmsw-accent);outline-offset:2px}
 .mmsw__pill{position:absolute;left:0;top:4px;height:36px;border-radius:99px;background:#15130f;will-change:transform,width}
 .mmsw__g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
@@ -77,7 +77,7 @@ function injectCss() {
 export function studioPoster(seed: number, accent: string): string {
   let s = seed * 9301 + 49297;
   const r = () => ((s = (s * 9301 + 49297) % 233280) / 233280);
-  const pal = ['#15130f', '#e7e1d3', accent, '#2f5d50', '#f2c14e', '#c9c1b0'];
+  const pal = ['#15130f', '#e2e1df', accent, '#2f5d50', '#f2c14e', '#c9c1b0'];
   const bg = pal[Math.floor(r() * pal.length)]!;
   const pick = () => {
     let c = bg;
@@ -108,7 +108,7 @@ const DEFAULT: StudioWorkItem[] = [
 export type StudioPage = 'home' | 'work' | 'case' | 'about' | 'contact';
 
 const CHROME_CSS = `
-.mmsx{--mmsx-accent:var(--studio-accent,#ff4d2e);--mmsx-ink:var(--studio-ink,#ffffff);width:100%;background:#f3f0e8;color:#15130f;font:16px/1.5 var(--mm-font-body,system-ui,sans-serif)}
+.mmsx{--mmsx-accent:var(--studio-accent,#ff4d2e);--mmsx-ink:var(--studio-ink,#ffffff);width:100%;background:#f1f0ee;color:#15130f;font:16px/1.5 var(--mm-font-body,system-ui,sans-serif)}
 .mmsx > *{border-radius:0!important}
 .mmsx ::selection{background:var(--mmsx-accent);color:#fff}
 .mmsx__nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 5%;background:rgb(243 240 232/.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
@@ -119,17 +119,17 @@ const CHROME_CSS = `
 .mmsx__links button::after{content:"";position:absolute;left:12px;right:12px;bottom:6px;height:1.5px;background:currentColor;transform:scaleX(0);transform-origin:100% 50%;transition:transform .45s cubic-bezier(.16,1,.3,1)}
 .mmsx__links button:hover::after,.mmsx__links button[aria-current=page]::after{transform:scaleX(1);transform-origin:0 50%}
 .mmsx__links button[aria-current=page]{color:var(--mmsx-accent)}
-.mmsx__cta{height:40px;padding:0 16px;border:0;border-radius:99px;background:#15130f;color:#f3f0e8;font:600 14px/1 inherit;font-family:inherit;cursor:pointer;transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+.mmsx__cta{height:40px;padding:0 16px;border:0;border-radius:99px;background:#15130f;color:#f1f0ee;font:600 14px/1 inherit;font-family:inherit;cursor:pointer;transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
 .mmsx__cta:hover{transform:scale(1.05)}
 .mmsx button:focus-visible{outline:2px solid var(--mmsx-accent);outline-offset:3px}
-.mmsx__foot{background:#15130f;color:#f3f0e8;padding:56px 5% 26px}
+.mmsx__foot{background:#15130f;color:#f1f0ee;padding:56px 5% 26px}
 .mmsx__big{display:block;width:100%;border:0;padding:0;background:none;color:inherit;text-align:left;cursor:pointer;font:500 clamp(40px,8vw,112px)/.92 var(--mm-font-display,system-ui,sans-serif);letter-spacing:-.04em}
 .mmsx__big span{display:inline-block;transition:transform .6s cubic-bezier(.16,1,.3,1),color .3s}
 .mmsx__big:hover span{transform:translateX(18px);color:var(--mmsx-accent)}
 .mmsx__fcols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px;margin-top:44px;padding-top:24px;border-top:1px solid rgb(243 240 232/.16);font-size:14px;color:rgb(243 240 232/.6)}
-.mmsx__fcols b{display:block;margin-bottom:8px;color:#f3f0e8;font-weight:600}
+.mmsx__fcols b{display:block;margin-bottom:8px;color:#f1f0ee;font-weight:600}
 .mmsx__fcols a{display:block;color:inherit;text-decoration:none;padding:2px 0}
-.mmsx__fcols a:hover{color:#f3f0e8}
+.mmsx__fcols a:hover{color:#f1f0ee}
 .mmsx__base{display:flex;justify-content:space-between;gap:16px;margin-top:34px;font-size:13px;color:rgb(243 240 232/.45)}
 @media (max-width:720px){.mmsx__links{display:none}.mmsx__fcols{grid-template-columns:1fr 1fr}}
 @media (prefers-reduced-motion:reduce){.mmsx *{transition:none!important}}
@@ -170,10 +170,10 @@ function studioPage(body: HTMLElement, active: StudioPage, studio: string, onNav
   const foot = document.createElement('footer');
   foot.className = 'mmsx__foot';
   foot.innerHTML = `<button class="mmsx__big" type="button"><span>Have an idea?</span><br><span>Let’s talk →</span></button>
-    <div class="mmsx__fcols"><div><b></b>Independent design studio.<br>Lisbon · Toronto · remote</div>
+    <div class="mmsx__fcols"><div><b></b>Independent design studio.<br>Lisbon, Toronto, remote</div>
     <div><b>Studio</b><a href="#">Work</a><a href="#">About</a><a href="#">Careers</a></div>
     <div><b>Follow</b><a href="#">Newsletter</a><a href="#">Journal</a><a href="#">Dribbble</a></div>
-    <div><b>Say hello</b><a href="#">hello@foldstudio.co</a><a href="#">+351 210 000 000</a></div></div>
+    <div><b>Say hello</b><a href="#">hello@foldstudio.example</a><a href="#">+351 210 000 000</a></div></div>
     <div class="mmsx__base"><span></span><span>Made with care, not templates.</span></div>`;
   foot.querySelector('.mmsx__fcols b')!.textContent = studio;
   foot.querySelector('.mmsx__base span')!.textContent = `© ${new Date().getFullYear()} ${studio}`;

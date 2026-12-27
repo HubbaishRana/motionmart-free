@@ -36,11 +36,11 @@ export interface StudioContact {
 const CSS = `
 .mmsck,.mmsck *,.mmsck *::before,.mmsck *::after{box-sizing:border-box}
 .mmsck{--mmsck-accent:var(--studio-accent,#ff4d2e);--mmsck-ink:var(--studio-ink,#ffffff);width:100%;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;
-padding:48px 5%;border-radius:20px;background:#f3f0e8;color:#15130f;font:16px/1.5 var(--mm-font-body,system-ui,sans-serif)}
+padding:48px 5%;border-radius:20px;background:#f1f0ee;color:#15130f;font:16px/1.5 var(--mm-font-body,system-ui,sans-serif)}
 .mmsck h2{margin:0;font:500 clamp(36px,5vw,68px)/.95 var(--mm-font-display,system-ui,sans-serif);letter-spacing:-.04em}
 .mmsck h2 em{font-style:normal;color:var(--mmsck-accent)}
 .mmsck__side p{margin:18px 0 0;color:#5d574d;max-width:34ch}
-.mmsck__mail{display:inline-flex;align-items:center;gap:10px;margin-top:26px;height:48px;padding:0 18px;border:0;border-radius:99px;background:#15130f;color:#f3f0e8;
+.mmsck__mail{display:inline-flex;align-items:center;gap:10px;margin-top:26px;height:48px;padding:0 18px;border:0;border-radius:99px;background:#15130f;color:#f1f0ee;
 font:600 15px/1 inherit;font-family:inherit;cursor:pointer;overflow:hidden}
 .mmsck__mail span{display:inline-block;transition:transform .45s cubic-bezier(.3,1.5,.5,1),opacity .3s}
 .mmsck__mail[data-done] .a{transform:translateY(-140%);opacity:0}
@@ -63,7 +63,7 @@ background:none;color:inherit;font:inherit;font-size:18px;outline:none;border-ra
 font-weight:500;box-shadow:inset 0 0 0 1.5px rgb(21 19 15/.2);transition:color .3s,box-shadow .3s}
 .mmsck__chips input:checked+label{color:var(--mmsck-ink);box-shadow:inset 0 0 0 1.5px transparent}
 .mmsck__chips input:focus-visible+label{outline:2px solid var(--mmsck-accent);outline-offset:3px}
-.mmsck__multi input:checked+label{background:#15130f;color:#f3f0e8}
+.mmsck__multi input:checked+label{background:#15130f;color:#f1f0ee}
 .mmsck__hl{position:absolute;left:0;top:0;height:40px;border-radius:99px;background:var(--mmsck-accent);will-change:transform,width;pointer-events:none}
 .mmsck__send{justify-self:start;height:52px;padding:0 26px;border:0;border-radius:99px;background:var(--mmsck-accent);color:var(--mmsck-ink);font:600 16px/1 inherit;font-family:inherit;cursor:pointer;
 transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
@@ -83,8 +83,8 @@ transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
 .mmsck__ok button{margin-top:8px;border:0;background:none;color:inherit;text-decoration:underline;text-underline-offset:4px;font:inherit;cursor:pointer}
 @media (max-width:760px){.mmsck{grid-template-columns:1fr}.mmsck__two{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.mmsck *{transition:none!important}}
-.mmsk2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:0 5% 56px;background:#f3f0e8;color:#15130f;font:15px/1.5 var(--mm-font-body,system-ui,sans-serif)}
-.mmsk2 article{padding:22px;border-radius:16px;background:#e9e4d8}
+.mmsk2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:0 5% 56px;background:#f1f0ee;color:#15130f;font:15px/1.5 var(--mm-font-body,system-ui,sans-serif)}
+.mmsk2 article{padding:22px;border-radius:16px;background:#e5e4e2}
 .mmsk2 small{font-weight:600;color:var(--studio-accent,#ff4d2e)}
 .mmsk2 b{display:block;margin-top:6px;font:500 24px/1.1 var(--mm-font-display,system-ui,sans-serif);letter-spacing:-.03em}
 .mmsk2 time{display:block;margin-top:14px;font:500 34px/1 var(--mm-font-display,system-ui,sans-serif);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
@@ -109,7 +109,7 @@ let uid = 0;
 export type StudioPage = 'home' | 'work' | 'case' | 'about' | 'contact';
 
 const CHROME_CSS = `
-.mmsx{--mmsx-accent:var(--studio-accent,#ff4d2e);--mmsx-ink:var(--studio-ink,#ffffff);width:100%;background:#f3f0e8;color:#15130f;font:16px/1.5 var(--mm-font-body,system-ui,sans-serif)}
+.mmsx{--mmsx-accent:var(--studio-accent,#ff4d2e);--mmsx-ink:var(--studio-ink,#ffffff);width:100%;background:#f1f0ee;color:#15130f;font:16px/1.5 var(--mm-font-body,system-ui,sans-serif)}
 .mmsx > *{border-radius:0!important}
 .mmsx ::selection{background:var(--mmsx-accent);color:#fff}
 .mmsx__nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 5%;background:rgb(243 240 232/.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
@@ -120,17 +120,17 @@ const CHROME_CSS = `
 .mmsx__links button::after{content:"";position:absolute;left:12px;right:12px;bottom:6px;height:1.5px;background:currentColor;transform:scaleX(0);transform-origin:100% 50%;transition:transform .45s cubic-bezier(.16,1,.3,1)}
 .mmsx__links button:hover::after,.mmsx__links button[aria-current=page]::after{transform:scaleX(1);transform-origin:0 50%}
 .mmsx__links button[aria-current=page]{color:var(--mmsx-accent)}
-.mmsx__cta{height:40px;padding:0 16px;border:0;border-radius:99px;background:#15130f;color:#f3f0e8;font:600 14px/1 inherit;font-family:inherit;cursor:pointer;transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+.mmsx__cta{height:40px;padding:0 16px;border:0;border-radius:99px;background:#15130f;color:#f1f0ee;font:600 14px/1 inherit;font-family:inherit;cursor:pointer;transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
 .mmsx__cta:hover{transform:scale(1.05)}
 .mmsx button:focus-visible{outline:2px solid var(--mmsx-accent);outline-offset:3px}
-.mmsx__foot{background:#15130f;color:#f3f0e8;padding:56px 5% 26px}
+.mmsx__foot{background:#15130f;color:#f1f0ee;padding:56px 5% 26px}
 .mmsx__big{display:block;width:100%;border:0;padding:0;background:none;color:inherit;text-align:left;cursor:pointer;font:500 clamp(40px,8vw,112px)/.92 var(--mm-font-display,system-ui,sans-serif);letter-spacing:-.04em}
 .mmsx__big span{display:inline-block;transition:transform .6s cubic-bezier(.16,1,.3,1),color .3s}
 .mmsx__big:hover span{transform:translateX(18px);color:var(--mmsx-accent)}
 .mmsx__fcols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px;margin-top:44px;padding-top:24px;border-top:1px solid rgb(243 240 232/.16);font-size:14px;color:rgb(243 240 232/.6)}
-.mmsx__fcols b{display:block;margin-bottom:8px;color:#f3f0e8;font-weight:600}
+.mmsx__fcols b{display:block;margin-bottom:8px;color:#f1f0ee;font-weight:600}
 .mmsx__fcols a{display:block;color:inherit;text-decoration:none;padding:2px 0}
-.mmsx__fcols a:hover{color:#f3f0e8}
+.mmsx__fcols a:hover{color:#f1f0ee}
 .mmsx__base{display:flex;justify-content:space-between;gap:16px;margin-top:34px;font-size:13px;color:rgb(243 240 232/.45)}
 @media (max-width:720px){.mmsx__links{display:none}.mmsx__fcols{grid-template-columns:1fr 1fr}}
 @media (prefers-reduced-motion:reduce){.mmsx *{transition:none!important}}
@@ -171,10 +171,10 @@ function studioPage(body: HTMLElement, active: StudioPage, studio: string, onNav
   const foot = document.createElement('footer');
   foot.className = 'mmsx__foot';
   foot.innerHTML = `<button class="mmsx__big" type="button"><span>Have an idea?</span><br><span>Let’s talk →</span></button>
-    <div class="mmsx__fcols"><div><b></b>Independent design studio.<br>Lisbon · Toronto · remote</div>
+    <div class="mmsx__fcols"><div><b></b>Independent design studio.<br>Lisbon, Toronto, remote</div>
     <div><b>Studio</b><a href="#">Work</a><a href="#">About</a><a href="#">Careers</a></div>
     <div><b>Follow</b><a href="#">Newsletter</a><a href="#">Journal</a><a href="#">Dribbble</a></div>
-    <div><b>Say hello</b><a href="#">hello@foldstudio.co</a><a href="#">+351 210 000 000</a></div></div>
+    <div><b>Say hello</b><a href="#">hello@foldstudio.example</a><a href="#">+351 210 000 000</a></div></div>
     <div class="mmsx__base"><span></span><span>Made with care, not templates.</span></div>`;
   foot.querySelector('.mmsx__fcols b')!.textContent = studio;
   foot.querySelector('.mmsx__base span')!.textContent = `© ${new Date().getFullYear()} ${studio}`;
@@ -191,7 +191,7 @@ export function createStudioContact(host: HTMLElement, opts: StudioContactOption
   injectCss();
   const reduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const id = `mmsck${++uid}`;
-  const email = opts.email ?? 'hello@foldstudio.co';
+  const email = opts.email ?? 'hello@foldstudio.example';
   const services = opts.services ?? ['Brand identity', 'Website', 'Product', 'Motion'];
   const budgets = opts.budgets ?? ['Under $20k', '$20–50k', '$50–100k', '$100k+'];
   const root = document.createElement('section');
@@ -232,8 +232,8 @@ export function createStudioContact(host: HTMLElement, opts: StudioContactOption
   offices.className = 'mmsk2';
   offices.setAttribute('aria-label', 'Studios');
   const OFFICES = [
-    { city: 'Lisbon', tz: 'Europe/Lisbon', addr: 'Rua da Boavista 84, 1200-066' },
-    { city: 'Toronto', tz: 'America/Toronto', addr: '401 Richmond St W, M5V 3A8' },
+    { city: 'Lisbon', tz: 'Europe/Lisbon', addr: 'Rua da Corvelha 84, 1200-066' },
+    { city: 'Toronto', tz: 'America/Toronto', addr: '401 Quillmore St W, M5V 3A8' },
     { city: 'Remote', tz: 'UTC', addr: 'Six people across four time zones' },
   ];
   const clocks = OFFICES.map((o) => {

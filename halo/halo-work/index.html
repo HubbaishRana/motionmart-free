@@ -1,0 +1,12 @@
+<!-- Halo Work · Motionmart · Halo pack · © 2026 Motionmart. MIT License. -->
+<!-- Put halo-work.js next to this file. Works in any page, no build step. -->
+<div id="halo-work"></div>
+
+<script type="module">
+  import { createHaloWork } from './halo-work.js';
+
+  const el = document.getElementById('halo-work');
+  const api = createHaloWork(el, {});
+  // api.destroy() removes it again.
+  // Recolor (default #ff7a1a): set --halo-accent and --halo-ink on any parent.
+</script>

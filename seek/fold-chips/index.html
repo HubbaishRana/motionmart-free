@@ -6,7 +6,8 @@
   import { createFoldChips } from './fold-chips.js';
 
   const el = document.getElementById('fold-chips');
-  const api = createFoldChips(el, { value: ['Jackets'], onChange: (c) => refetch(c) });
+  const api = createFoldChips(el, { value: ['Jackets'], onChange: (chips) => console.log('filters', chips) });
+  // In your app, fetch new results in onChange.
   // api.destroy() removes it again.
   // Recolor (default #ffd84a): set --seek-accent and --seek-ink on any parent.
 </script>

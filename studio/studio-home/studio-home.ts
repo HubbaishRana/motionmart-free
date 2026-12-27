@@ -32,14 +32,14 @@ export interface StudioHome {
 const CSS = `
 .mmsh,.mmsh *,.mmsh *::before,.mmsh *::after{box-sizing:border-box}
 .mmsh{--mmsh-accent:var(--studio-accent,#ff4d2e);--mmsh-ink:var(--studio-ink,#ffffff);position:relative;width:100%;overflow:hidden;border-radius:20px;
-background:#f3f0e8;color:#15130f;font:16px/1.5 var(--mm-font-body,system-ui,sans-serif)}
+background:#f1f0ee;color:#15130f;font:16px/1.5 var(--mm-font-body,system-ui,sans-serif)}
 .mmsh nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 5%}
 .mmsh__logo{font:700 19px/1 var(--mm-font-display,system-ui,sans-serif);letter-spacing:-.03em}
 .mmsh__logo i{display:inline-block;width:9px;height:9px;margin-left:3px;border-radius:50%;background:var(--mmsh-accent)}
 .mmsh nav ul{display:flex;gap:26px;margin:0;padding:0;list-style:none}
 .mmsh nav a{color:inherit;text-decoration:none;font-size:15px}
 .mmsh nav a:hover{text-decoration:underline;text-underline-offset:4px}
-.mmsh__cta{height:40px;padding:0 16px;border:0;border-radius:99px;background:#15130f;color:#f3f0e8;font:600 14px/1 inherit;font-family:inherit;cursor:pointer}
+.mmsh__cta{height:40px;padding:0 16px;border:0;border-radius:99px;background:#15130f;color:#f1f0ee;font:600 14px/1 inherit;font-family:inherit;cursor:pointer}
 .mmsh__cta:focus-visible,.mmsh a:focus-visible{outline:2px solid var(--mmsh-accent);outline-offset:3px}
 .mmsh h1{margin:34px 5% 0;max-width:15ch;font:500 clamp(40px,7vw,96px)/.95 var(--mm-font-display,system-ui,sans-serif);letter-spacing:-.04em}
 .mmsh h1 span{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.06em}
@@ -59,7 +59,7 @@ background:#f3f0e8;color:#15130f;font:16px/1.5 var(--mm-font-body,system-ui,sans
 .mmsh__prev{position:absolute;left:0;top:0;width:260px;height:180px;border-radius:14px;overflow:hidden;pointer-events:none;opacity:0;z-index:2;
 box-shadow:0 30px 60px -24px rgb(21 19 15/.45);will-change:transform,opacity;transition:opacity .25s}
 .mmsh__prev svg{width:100%;height:100%;display:block}
-.mmsh__marq{contain:inline-size;margin-top:52px;padding:18px 0;background:#15130f;color:#f3f0e8;overflow:hidden;white-space:nowrap}
+.mmsh__marq{contain:inline-size;margin-top:52px;padding:18px 0;background:#15130f;color:#f1f0ee;overflow:hidden;white-space:nowrap}
 .mmsh__marq div{display:inline-flex;gap:48px;padding-right:48px;animation:mmsh-m 26s linear infinite;font:500 20px/1 var(--mm-font-display,system-ui,sans-serif);letter-spacing:-.02em}
 .mmsh__marq i{align-self:center;width:10px;height:10px;border-radius:50%;background:var(--mmsh-accent)}
 @keyframes mmsh-m{to{transform:translateX(-100%)}}
@@ -71,7 +71,7 @@ box-shadow:0 30px 60px -24px rgb(21 19 15/.45);will-change:transform,opacity;tra
 .mmsh__svc ol{margin:0;padding:0;list-style:none;border-top:1px solid #15130f}
 .mmsh__svc li{position:relative;display:grid;grid-template-columns:1fr 1fr 30px;align-items:center;gap:12px;padding:22px 14px;border-bottom:1px solid rgb(21 19 15/.18);overflow:hidden;isolation:isolate;transition:color .4s}
 .mmsh__svc li::before{content:"";position:absolute;inset:0;z-index:-1;background:#15130f;transform:scaleY(0);transform-origin:50% 100%;transition:transform .5s cubic-bezier(.16,1,.3,1)}
-.mmsh__svc li:hover{color:#f3f0e8}
+.mmsh__svc li:hover{color:#f1f0ee}
 .mmsh__svc li:hover::before{transform:none}
 .mmsh__svc li b{font:500 clamp(22px,3vw,34px)/1.1 var(--mm-font-display,system-ui,sans-serif);letter-spacing:-.03em}
 .mmsh__svc li span{font-size:15px;opacity:.7}
@@ -96,7 +96,7 @@ function injectCss() {
 export function studioPoster(seed: number, accent: string): string {
   let s = seed * 9301 + 49297;
   const r = () => ((s = (s * 9301 + 49297) % 233280) / 233280);
-  const pal = ['#15130f', '#e7e1d3', accent, '#2f5d50', '#f2c14e', '#c9c1b0'];
+  const pal = ['#15130f', '#e2e1df', accent, '#2f5d50', '#f2c14e', '#c9c1b0'];
   const bg = pal[Math.floor(r() * pal.length)]!;
   const pick = () => {
     let c = bg;
@@ -125,7 +125,7 @@ const DEFAULT: StudioProject[] = [
 export type StudioPage = 'home' | 'work' | 'case' | 'about' | 'contact';
 
 const CHROME_CSS = `
-.mmsx{--mmsx-accent:var(--studio-accent,#ff4d2e);--mmsx-ink:var(--studio-ink,#ffffff);width:100%;background:#f3f0e8;color:#15130f;font:16px/1.5 var(--mm-font-body,system-ui,sans-serif)}
+.mmsx{--mmsx-accent:var(--studio-accent,#ff4d2e);--mmsx-ink:var(--studio-ink,#ffffff);width:100%;background:#f1f0ee;color:#15130f;font:16px/1.5 var(--mm-font-body,system-ui,sans-serif)}
 .mmsx > *{border-radius:0!important}
 .mmsx ::selection{background:var(--mmsx-accent);color:#fff}
 .mmsx__nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 5%;background:rgb(243 240 232/.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
@@ -136,17 +136,17 @@ const CHROME_CSS = `
 .mmsx__links button::after{content:"";position:absolute;left:12px;right:12px;bottom:6px;height:1.5px;background:currentColor;transform:scaleX(0);transform-origin:100% 50%;transition:transform .45s cubic-bezier(.16,1,.3,1)}
 .mmsx__links button:hover::after,.mmsx__links button[aria-current=page]::after{transform:scaleX(1);transform-origin:0 50%}
 .mmsx__links button[aria-current=page]{color:var(--mmsx-accent)}
-.mmsx__cta{height:40px;padding:0 16px;border:0;border-radius:99px;background:#15130f;color:#f3f0e8;font:600 14px/1 inherit;font-family:inherit;cursor:pointer;transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+.mmsx__cta{height:40px;padding:0 16px;border:0;border-radius:99px;background:#15130f;color:#f1f0ee;font:600 14px/1 inherit;font-family:inherit;cursor:pointer;transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
 .mmsx__cta:hover{transform:scale(1.05)}
 .mmsx button:focus-visible{outline:2px solid var(--mmsx-accent);outline-offset:3px}
-.mmsx__foot{background:#15130f;color:#f3f0e8;padding:56px 5% 26px}
+.mmsx__foot{background:#15130f;color:#f1f0ee;padding:56px 5% 26px}
 .mmsx__big{display:block;width:100%;border:0;padding:0;background:none;color:inherit;text-align:left;cursor:pointer;font:500 clamp(40px,8vw,112px)/.92 var(--mm-font-display,system-ui,sans-serif);letter-spacing:-.04em}
 .mmsx__big span{display:inline-block;transition:transform .6s cubic-bezier(.16,1,.3,1),color .3s}
 .mmsx__big:hover span{transform:translateX(18px);color:var(--mmsx-accent)}
 .mmsx__fcols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px;margin-top:44px;padding-top:24px;border-top:1px solid rgb(243 240 232/.16);font-size:14px;color:rgb(243 240 232/.6)}
-.mmsx__fcols b{display:block;margin-bottom:8px;color:#f3f0e8;font-weight:600}
+.mmsx__fcols b{display:block;margin-bottom:8px;color:#f1f0ee;font-weight:600}
 .mmsx__fcols a{display:block;color:inherit;text-decoration:none;padding:2px 0}
-.mmsx__fcols a:hover{color:#f3f0e8}
+.mmsx__fcols a:hover{color:#f1f0ee}
 .mmsx__base{display:flex;justify-content:space-between;gap:16px;margin-top:34px;font-size:13px;color:rgb(243 240 232/.45)}
 @media (max-width:720px){.mmsx__links{display:none}.mmsx__fcols{grid-template-columns:1fr 1fr}}
 @media (prefers-reduced-motion:reduce){.mmsx *{transition:none!important}}
@@ -187,10 +187,10 @@ function studioPage(body: HTMLElement, active: StudioPage, studio: string, onNav
   const foot = document.createElement('footer');
   foot.className = 'mmsx__foot';
   foot.innerHTML = `<button class="mmsx__big" type="button"><span>Have an idea?</span><br><span>Let’s talk →</span></button>
-    <div class="mmsx__fcols"><div><b></b>Independent design studio.<br>Lisbon · Toronto · remote</div>
+    <div class="mmsx__fcols"><div><b></b>Independent design studio.<br>Lisbon, Toronto, remote</div>
     <div><b>Studio</b><a href="#">Work</a><a href="#">About</a><a href="#">Careers</a></div>
     <div><b>Follow</b><a href="#">Newsletter</a><a href="#">Journal</a><a href="#">Dribbble</a></div>
-    <div><b>Say hello</b><a href="#">hello@foldstudio.co</a><a href="#">+351 210 000 000</a></div></div>
+    <div><b>Say hello</b><a href="#">hello@foldstudio.example</a><a href="#">+351 210 000 000</a></div></div>
     <div class="mmsx__base"><span></span><span>Made with care, not templates.</span></div>`;
   foot.querySelector('.mmsx__fcols b')!.textContent = studio;
   foot.querySelector('.mmsx__base span')!.textContent = `© ${new Date().getFullYear()} ${studio}`;
@@ -212,11 +212,11 @@ export function createStudioHome(host: HTMLElement, opts: StudioHomeOptions = {}
   root.innerHTML = `<h1></h1><div class="mmsh__intro"><p></p><span>Selected work, 2024–2026</span></div>
     <ul class="mmsh__list"></ul><div class="mmsh__prev" aria-hidden="true"></div>
     <section class="mmsh__svc"><h2>What we do</h2><ol>
-      <li><b>Brand identity</b><span>Names, logos, type, voice and the system that holds them.</span><i aria-hidden="true">→</i></li>
-      <li><b>Digital products</b><span>Apps and platforms people understand on the first try.</span><i aria-hidden="true">→</i></li>
-      <li><b>Websites</b><span>Fast, accessible sites your team can update themselves.</span><i aria-hidden="true">→</i></li>
-      <li><b>Motion</b><span>Launch films, product animation and living logos.</span><i aria-hidden="true">→</i></li></ol></section>
-    <blockquote class="mmsh__q"><p>“They didn’t give us a logo. They gave us a way of <em>talking about ourselves.</em>”</p><cite>Maya Okafor · Founder, Harbor &amp; Pine</cite></blockquote>
+      <li><b>Brand identity</b><span>Names, logos, type, voice and the system that holds them.</span></li>
+      <li><b>Digital products</b><span>Apps and platforms people understand on the first try.</span></li>
+      <li><b>Websites</b><span>Fast, accessible sites your team can update themselves.</span></li>
+      <li><b>Motion</b><span>Launch films, product animation and living logos.</span></li></ol></section>
+    <blockquote class="mmsh__q"><p>“They didn’t give us a logo. They gave us a way of <em>talking about ourselves.</em>”</p><cite>Maya Okafor, Founder, Harbor &amp; Pine</cite></blockquote>
     <div class="mmsh__marq" aria-hidden="true"></div>`;
   // headline: each word in a mask; *word* marks the accent word
   const h1 = root.querySelector('h1')!;

@@ -5,6 +5,14 @@
 <script type="module">
   import { createScanResults } from './scan-results.js';
 
+  // Your pages: title and text are searched; path is the small line above each result.
+  const articles = [
+    { title: 'Refund policy', text: 'How refunds work for annual and monthly plans.', path: 'Help · Billing' },
+    { title: 'Invite your team', text: 'Send invites, set roles and remove members.', path: 'Guides · Teams' },
+    { title: 'Export your data', text: 'Export projects to CSV or JSON at any time.', path: 'Guides · Data' },
+    { title: 'API keys', text: 'Create and rotate keys for the REST API.', path: 'Developers' },
+  ];
+
   const el = document.getElementById('scan-results');
   const api = createScanResults(el, { docs: articles });
   // api.destroy() removes it again.

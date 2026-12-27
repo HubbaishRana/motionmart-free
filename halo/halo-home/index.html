@@ -1,0 +1,12 @@
+<!-- Halo Home · Motionmart · Halo pack · © 2026 Motionmart. MIT License. -->
+<!-- Put halo-home.js next to this file. Works in any page, no build step. -->
+<div id="halo-home"></div>
+
+<script type="module">
+  import { createHaloHome } from './halo-home.js';
+
+  const el = document.getElementById('halo-home');
+  const api = createHaloHome(el, { name: ['Leo', 'Marín'], onNavigate: (p) => console.log(p) });
+  // api.destroy() removes it again.
+  // Recolor (default #ff7a1a): set --halo-accent and --halo-ink on any parent.
+</script>

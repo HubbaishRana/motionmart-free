@@ -1,0 +1,12 @@
+<!-- Feedline Work · Motionmart · Feedline pack · © 2026 Motionmart. MIT License. -->
+<!-- Put feedline-work.js next to this file. Works in any page, no build step. -->
+<div id="feedline-work"></div>
+
+<script type="module">
+  import { createFeedlineWork } from './feedline-work.js';
+
+  const el = document.getElementById('feedline-work');
+  const api = createFeedlineWork(el, { client: 'marlow' });
+  // api.destroy() removes it again.
+  // Recolor (default #e60aa8): set --feedline-accent and --feedline-ink on any parent.
+</script>

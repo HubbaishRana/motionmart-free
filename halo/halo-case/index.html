@@ -1,0 +1,12 @@
+<!-- Halo Case · Motionmart · Halo pack · © 2026 Motionmart. MIT License. -->
+<!-- Put halo-case.js next to this file. Works in any page, no build step. -->
+<div id="halo-case"></div>
+
+<script type="module">
+  import { createHaloCase } from './halo-case.js';
+
+  const el = document.getElementById('halo-case');
+  const api = createHaloCase(el, { project: 'tide' });
+  // api.destroy() removes it again.
+  // Recolor (default #ff7a1a): set --halo-accent and --halo-ink on any parent.
+</script>

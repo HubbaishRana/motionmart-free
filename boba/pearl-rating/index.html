@@ -1,0 +1,12 @@
+<!-- Pearl Rating · Motionmart · Boba pack · © 2026 Motionmart. MIT License. -->
+<!-- Put pearl-rating.js next to this file. Works in any page, no build step. -->
+<div id="pearl-rating"></div>
+
+<script type="module">
+  import { createPearlRating } from './pearl-rating.js';
+
+  const el = document.getElementById('pearl-rating');
+  const api = createPearlRating(el, { value: 4 });
+  // api.destroy() removes it again.
+  // Recolor (default #9000ff): set --boba-accent and --boba-ink on any parent.
+</script>

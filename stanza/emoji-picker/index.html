@@ -1,0 +1,12 @@
+<!-- Emoji Picker · Motionmart · Stanza pack · © 2026 Motionmart. MIT License. -->
+<!-- Put emoji-picker.js next to this file. Works in any page, no build step. -->
+<div id="emoji-picker"></div>
+
+<script type="module">
+  import { createEmojiPicker } from './emoji-picker.js';
+
+  const el = document.getElementById('emoji-picker');
+  const api = createEmojiPicker(el, { onSelect: (p) => console.log(p.emoji) });
+  // api.destroy() removes it again.
+  // Recolor (default #f0a0f0): set --stanza-accent and --stanza-ink on any parent.
+</script>

@@ -1,0 +1,12 @@
+<!-- Bubble Badge · Motionmart · Betta pack · © 2026 Motionmart. MIT License. -->
+<!-- Put bubble-badge.js next to this file. Works in any page, no build step. -->
+<div id="bubble-badge"></div>
+
+<script type="module">
+  import { createBubbleBadge } from './bubble-badge.js';
+
+  const el = document.getElementById('bubble-badge');
+  const api = createBubbleBadge(el, { count: 3 });
+  // api.destroy() removes it again.
+  // Recolor (default #1159d6): set --betta-accent and --betta-ink on any parent.
+</script>

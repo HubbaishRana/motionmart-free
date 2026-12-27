@@ -1,0 +1,12 @@
+<!-- Feedline Contact · Motionmart · Feedline pack · © 2026 Motionmart. MIT License. -->
+<!-- Put feedline-contact.js next to this file. Works in any page, no build step. -->
+<div id="feedline-contact"></div>
+
+<script type="module">
+  import { createFeedlineContact } from './feedline-contact.js';
+
+  const el = document.getElementById('feedline-contact');
+  const api = createFeedlineContact(el, { onSend: (m) => console.log(m) });
+  // api.destroy() removes it again.
+  // Recolor (default #e60aa8): set --feedline-accent and --feedline-ink on any parent.
+</script>

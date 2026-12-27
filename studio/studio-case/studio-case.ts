@@ -30,7 +30,7 @@ export interface StudioCase {
 
 const CSS = `
 .mmsc,.mmsc *,.mmsc *::before,.mmsc *::after{box-sizing:border-box}
-.mmsc{--mmsc-accent:var(--studio-accent,#ff4d2e);--mmsc-ink:var(--studio-ink,#ffffff);width:100%;padding:44px 5% 0;border-radius:20px;overflow:hidden;background:#f3f0e8;color:#15130f;
+.mmsc{--mmsc-accent:var(--studio-accent,#ff4d2e);--mmsc-ink:var(--studio-ink,#ffffff);width:100%;padding:44px 5% 0;border-radius:20px;overflow:hidden;background:#f1f0ee;color:#15130f;
 font:16px/1.55 var(--mm-font-body,system-ui,sans-serif)}
 .mmsc__k{font-size:14px;color:var(--mmsc-accent);font-weight:600}
 .mmsc h2{margin:0;max-width:18ch;font:500 clamp(34px,5vw,64px)/.98 var(--mm-font-display,system-ui,sans-serif);letter-spacing:-.04em}
@@ -46,12 +46,12 @@ font:16px/1.55 var(--mm-font-body,system-ui,sans-serif)}
 .mmsc__h{position:absolute;top:0;bottom:0;left:0;width:0;will-change:transform}
 .mmsc__h::before{content:"";position:absolute;top:0;bottom:0;left:-1px;width:2px;background:#fff}
 .mmsc__h span{position:absolute;top:50%;left:-24px;width:48px;height:48px;margin-top:-24px;border-radius:50%;background:#fff;display:grid;place-items:center;
-box-shadow:0 10px 30px -10px rgb(0 0 0/.5);color:#15130f;font-weight:700;letter-spacing:-.1em}
+box-shadow:0 10px 30px -10px rgb(0 0 0/.5);color:#15130f;font-weight:500;letter-spacing:-.1em}
 .mmsc__cmp:focus-visible{outline:3px solid var(--mmsc-accent);outline-offset:4px}
 .mmsc__res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px;padding-top:26px;border-top:1px solid rgb(21 19 15/.18)}
 .mmsc__res b{display:block;font:500 clamp(34px,4.4vw,56px)/1 var(--mm-font-display,system-ui,sans-serif);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
 .mmsc__res span{color:#5d574d;font-size:14px}
-.mmsc__next{position:relative;display:flex;justify-content:space-between;align-items:center;margin:48px -5.3% 0;padding:34px 5%;background:#15130f;color:#f3f0e8;text-decoration:none;overflow:hidden;isolation:isolate}
+.mmsc__next{position:relative;display:flex;justify-content:space-between;align-items:center;margin:48px -5.3% 0;padding:34px 5%;background:#15130f;color:#f1f0ee;text-decoration:none;overflow:hidden;isolation:isolate}
 .mmsc__next small{display:block;color:rgb(243 240 232/.55);font-size:13px}
 .mmsc__next b{font:500 clamp(24px,3vw,38px)/1.1 var(--mm-font-display,system-ui,sans-serif);letter-spacing:-.03em}
 .mmsc__next i{font-style:normal;font-size:28px;transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
@@ -65,7 +65,7 @@ box-shadow:0 10px 30px -10px rgb(0 0 0/.5);color:#15130f;font-weight:700;letter-
 .mmsc__gal > div{border-radius:16px;overflow:hidden;aspect-ratio:4/3}
 .mmsc__gal svg{width:100%;height:100%;display:block;transition:transform 1.2s cubic-bezier(.16,1,.3,1)}
 .mmsc__gal > div:hover svg{transform:scale(1.06)}
-.mmsc__q{margin:48px 0 0;padding:0 0 0 22px;border-left:3px solid var(--mmsc-accent)}
+.mmsc__q{margin:48px 0 0;padding:22px 0 0;border-top:1px solid rgb(21 19 15/.16)}
 .mmsc__q p{margin:0;max-width:34ch;font:500 clamp(22px,2.8vw,34px)/1.2 var(--mm-font-display,system-ui,sans-serif);letter-spacing:-.03em}
 .mmsc__q cite{display:block;margin-top:12px;font-style:normal;font-size:14px;color:#8a8478}
 @media (max-width:720px){.mmsc__gal{grid-template-columns:1fr}}
@@ -89,8 +89,8 @@ function before(): string {
 function after(accent: string): string {
   return `<svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="800" height="400" fill="#15130f"/>
   <circle cx="230" cy="200" r="120" fill="${accent}"/><rect x="110" y="260" width="240" height="26" fill="#15130f"/><rect x="110" y="300" width="240" height="14" fill="#15130f"/>
-  <text x="470" y="190" font-family="system-ui,sans-serif" font-weight="700" font-size="60" letter-spacing="-3" fill="#f3f0e8">Harbor</text>
-  <text x="470" y="250" font-family="system-ui,sans-serif" font-weight="700" font-size="60" letter-spacing="-3" fill="#f3f0e8">&amp; Pine</text>
+  <text x="470" y="190" font-family="system-ui,sans-serif" font-weight="700" font-size="60" letter-spacing="-3" fill="#f1f0ee">Harbor</text>
+  <text x="470" y="250" font-family="system-ui,sans-serif" font-weight="700" font-size="60" letter-spacing="-3" fill="#f1f0ee">&amp; Pine</text>
   <rect x="470" y="282" width="70" height="8" fill="${accent}"/></svg>`;
 }
 function nextArt(accent: string): string {
@@ -102,7 +102,7 @@ function nextArt(accent: string): string {
 export type StudioPage = 'home' | 'work' | 'case' | 'about' | 'contact';
 
 const CHROME_CSS = `
-.mmsx{--mmsx-accent:var(--studio-accent,#ff4d2e);--mmsx-ink:var(--studio-ink,#ffffff);width:100%;background:#f3f0e8;color:#15130f;font:16px/1.5 var(--mm-font-body,system-ui,sans-serif)}
+.mmsx{--mmsx-accent:var(--studio-accent,#ff4d2e);--mmsx-ink:var(--studio-ink,#ffffff);width:100%;background:#f1f0ee;color:#15130f;font:16px/1.5 var(--mm-font-body,system-ui,sans-serif)}
 .mmsx > *{border-radius:0!important}
 .mmsx ::selection{background:var(--mmsx-accent);color:#fff}
 .mmsx__nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 5%;background:rgb(243 240 232/.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
@@ -113,17 +113,17 @@ const CHROME_CSS = `
 .mmsx__links button::after{content:"";position:absolute;left:12px;right:12px;bottom:6px;height:1.5px;background:currentColor;transform:scaleX(0);transform-origin:100% 50%;transition:transform .45s cubic-bezier(.16,1,.3,1)}
 .mmsx__links button:hover::after,.mmsx__links button[aria-current=page]::after{transform:scaleX(1);transform-origin:0 50%}
 .mmsx__links button[aria-current=page]{color:var(--mmsx-accent)}
-.mmsx__cta{height:40px;padding:0 16px;border:0;border-radius:99px;background:#15130f;color:#f3f0e8;font:600 14px/1 inherit;font-family:inherit;cursor:pointer;transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+.mmsx__cta{height:40px;padding:0 16px;border:0;border-radius:99px;background:#15130f;color:#f1f0ee;font:600 14px/1 inherit;font-family:inherit;cursor:pointer;transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
 .mmsx__cta:hover{transform:scale(1.05)}
 .mmsx button:focus-visible{outline:2px solid var(--mmsx-accent);outline-offset:3px}
-.mmsx__foot{background:#15130f;color:#f3f0e8;padding:56px 5% 26px}
+.mmsx__foot{background:#15130f;color:#f1f0ee;padding:56px 5% 26px}
 .mmsx__big{display:block;width:100%;border:0;padding:0;background:none;color:inherit;text-align:left;cursor:pointer;font:500 clamp(40px,8vw,112px)/.92 var(--mm-font-display,system-ui,sans-serif);letter-spacing:-.04em}
 .mmsx__big span{display:inline-block;transition:transform .6s cubic-bezier(.16,1,.3,1),color .3s}
 .mmsx__big:hover span{transform:translateX(18px);color:var(--mmsx-accent)}
 .mmsx__fcols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px;margin-top:44px;padding-top:24px;border-top:1px solid rgb(243 240 232/.16);font-size:14px;color:rgb(243 240 232/.6)}
-.mmsx__fcols b{display:block;margin-bottom:8px;color:#f3f0e8;font-weight:600}
+.mmsx__fcols b{display:block;margin-bottom:8px;color:#f1f0ee;font-weight:600}
 .mmsx__fcols a{display:block;color:inherit;text-decoration:none;padding:2px 0}
-.mmsx__fcols a:hover{color:#f3f0e8}
+.mmsx__fcols a:hover{color:#f1f0ee}
 .mmsx__base{display:flex;justify-content:space-between;gap:16px;margin-top:34px;font-size:13px;color:rgb(243 240 232/.45)}
 @media (max-width:720px){.mmsx__links{display:none}.mmsx__fcols{grid-template-columns:1fr 1fr}}
 @media (prefers-reduced-motion:reduce){.mmsx *{transition:none!important}}
@@ -164,10 +164,10 @@ function studioPage(body: HTMLElement, active: StudioPage, studio: string, onNav
   const foot = document.createElement('footer');
   foot.className = 'mmsx__foot';
   foot.innerHTML = `<button class="mmsx__big" type="button"><span>Have an idea?</span><br><span>Let’s talk →</span></button>
-    <div class="mmsx__fcols"><div><b></b>Independent design studio.<br>Lisbon · Toronto · remote</div>
+    <div class="mmsx__fcols"><div><b></b>Independent design studio.<br>Lisbon, Toronto, remote</div>
     <div><b>Studio</b><a href="#">Work</a><a href="#">About</a><a href="#">Careers</a></div>
     <div><b>Follow</b><a href="#">Newsletter</a><a href="#">Journal</a><a href="#">Dribbble</a></div>
-    <div><b>Say hello</b><a href="#">hello@foldstudio.co</a><a href="#">+351 210 000 000</a></div></div>
+    <div><b>Say hello</b><a href="#">hello@foldstudio.example</a><a href="#">+351 210 000 000</a></div></div>
     <div class="mmsx__base"><span></span><span>Made with care, not templates.</span></div>`;
   foot.querySelector('.mmsx__fcols b')!.textContent = studio;
   foot.querySelector('.mmsx__base span')!.textContent = `© ${new Date().getFullYear()} ${studio}`;
@@ -183,7 +183,7 @@ function studioPage(body: HTMLElement, active: StudioPage, studio: string, onNav
 function jars(accent: string): string {
   // packaging shot: three jars with the new labels
   const jar = (x: number, h: number, c: string) =>
-    `<rect x="${x}" y="${300 - h}" width="90" height="${h}" rx="14" fill="#e7e1d3"/><rect x="${x}" y="${300 - h - 26}" width="90" height="30" rx="8" fill="#15130f"/><rect x="${x + 12}" y="${300 - h + 34}" width="66" height="${h * 0.45}" rx="6" fill="${c}"/><circle cx="${x + 45}" cy="${300 - h + 34 + h * 0.22}" r="14" fill="#15130f"/>`;
+    `<rect x="${x}" y="${300 - h}" width="90" height="${h}" rx="14" fill="#e2e1df"/><rect x="${x}" y="${300 - h - 26}" width="90" height="30" rx="8" fill="#15130f"/><rect x="${x + 12}" y="${300 - h + 34}" width="66" height="${h * 0.45}" rx="6" fill="${c}"/><circle cx="${x + 45}" cy="${300 - h + 34 + h * 0.22}" r="14" fill="#15130f"/>`;
   return `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="300" fill="#2f5d50"/><rect y="262" width="400" height="38" fill="#244a40"/>${jar(50, 150, accent)}${jar(155, 190, '#f2c14e')}${jar(260, 130, accent)}</svg>`;
 }
 
@@ -197,7 +197,7 @@ export function createStudioCase(host: HTMLElement, opts: StudioCaseOptions = {}
       <div class="mmsc__before"></div><span class="mmsc__lbl" style="left:14px">Before</span>
       <div class="mmsc__after"><span class="mmsc__lbl" style="right:14px">After</span></div><div class="mmsc__h"><span aria-hidden="true">‹ ›</span></div></div>
     <div class="mmsc__res"></div><div class="mmsc__gal"><div class="a"></div><div class="b"></div></div>
-    <blockquote class="mmsc__q"><p>“Sales asked for new packaging on Monday. With the new system it was on shelves by Friday.”</p><cite>Jonas Pereira · Brand lead, Harbor &amp; Pine</cite></blockquote>
+    <blockquote class="mmsc__q"><p>“Sales asked for new packaging on Monday. With the new system it was on shelves by Friday.”</p><cite>Jonas Pereira, Brand lead, Harbor &amp; Pine</cite></blockquote>
     <a class="mmsc__next" href="#"><span class="bg"></span><span><small>Next project</small><b></b></span><i aria-hidden="true">→</i></a>`;
   root.querySelector('h2')!.textContent = opts.title ?? 'A 25-year-old brand, rebuilt for the next 25.';
   root.querySelector('.mmsc__row p')!.textContent =

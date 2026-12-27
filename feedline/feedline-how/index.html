@@ -1,0 +1,12 @@
+<!-- Feedline How · Motionmart · Feedline pack · © 2026 Motionmart. MIT License. -->
+<!-- Put feedline-how.js next to this file. Works in any page, no build step. -->
+<div id="feedline-how"></div>
+
+<script type="module">
+  import { createFeedlineHow } from './feedline-how.js';
+
+  const el = document.getElementById('feedline-how');
+  const api = createFeedlineHow(el, { onNavigate: (p) => console.log(p) });
+  // api.destroy() removes it again.
+  // Recolor (default #e60aa8): set --feedline-accent and --feedline-ink on any parent.
+</script>
