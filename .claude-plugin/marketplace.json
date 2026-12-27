@@ -13,14 +13,47 @@
       "source": "./plugins/motionmart",
       "description": "Find animated UI components, landing pages, website kits and app UI kits on Motionmart and add the free ones to your project with the shadcn CLI.",
       "category": "frontend",
-      "keywords": ["ui", "components", "animation", "react", "nextjs", "vue", "tailwind", "shadcn", "ui-kit", "landing-page"]
+      "keywords": [
+        "ui",
+        "components",
+        "animation",
+        "react",
+        "nextjs",
+        "vue",
+        "tailwind",
+        "shadcn",
+        "ui-kit",
+        "landing-page"
+      ]
     },
     {
       "name": "motionmart-connect",
       "source": "./plugins/motionmart-connect",
       "description": "Connect Claude Code to the Motionmart MCP server: search every pack and write any item's code into your project in React, Next.js, Vue, HTML, Tailwind or Motion. Free packs and packs you bought with any Motionmart account, every pack with All-access.",
       "category": "frontend",
-      "keywords": ["mcp", "ui", "components", "animation", "react", "vue", "ui-kit"]
+      "keywords": [
+        "mcp",
+        "ui",
+        "components",
+        "animation",
+        "react",
+        "vue",
+        "ui-kit"
+      ]
+    },
+    {
+      "name": "motion-rules",
+      "source": "./plugins/motion-rules",
+      "description": "Ten rules for interface motion that Claude Code follows while it writes your UI: what to animate, durations, springs, interruption and reduced motion.",
+      "category": "frontend",
+      "keywords": [
+        "animation",
+        "motion",
+        "ui",
+        "springs",
+        "easing",
+        "reduced-motion"
+      ]
     }
   ]
 }

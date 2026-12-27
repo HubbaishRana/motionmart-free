@@ -1,0 +1,10 @@
+{
+  "name": "motion-rules",
+  "version": "1.0.0",
+  "description": "Rules for interface motion that Claude Code follows while it writes your UI: what to animate, how long, which spring, and what to do for reduced motion.",
+  "author": { "name": "Motionmart", "url": "https://motionmart.store" },
+  "homepage": "https://motionmart.store",
+  "repository": "https://github.com/HubbaishRana/motionmart-free",
+  "license": "MIT",
+  "keywords": ["animation", "motion", "ui", "springs", "easing", "accessibility", "reduced-motion"]
+}

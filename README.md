@@ -311,6 +311,10 @@ This repository is also a Claude Code plugin marketplace. Add it once:
 
 The `motionmart` plugin teaches Claude Code to find items in the Motionmart catalogue and add the free ones with the shadcn CLI. `/plugin install motionmart-connect@motionmart` connects the Motionmart MCP server (`https://motionmart.store/mcp`, sign in once in the browser), so Claude Code can search every pack and write items into your project. Guide: https://motionmart.store/guides/claude-code-cursor-codex
 
+### Motion rules for your AI
+
+`/plugin install motion-rules@motionmart` adds ten short rules for interface animation (durations, springs, easing, interruption, reduced motion) that Claude Code follows while it writes your UI. For Cursor and other agents, copy [the Markdown file](plugins/motion-rules/skills/motion-rules/SKILL.md) into your project rules.
+
 ## Licence
 
 MIT, see [LICENSE.md](LICENSE.md). Keep the copyright notice.
