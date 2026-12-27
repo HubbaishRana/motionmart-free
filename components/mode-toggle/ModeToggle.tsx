@@ -1,0 +1,36 @@
+/*! Mode Toggle · Motionmart · Livery pack · © 2026 Motionmart. MIT License. */
+import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
+import { accentStyle, createModeToggle, type ModeToggle as Api, type ModeToggleOptions } from './mode-toggle';
+
+export type ModeToggleProps = Partial<ModeToggleOptions> & {
+  className?: string;
+  /** Component color (hex). Default #c026d3; ink color is picked automatically. */
+  accent?: string;
+};
+
+/**
+ * Mode Toggle. Pass the same options as createModeToggle(); a ref gives you its API.
+ * Changing a (non-function) prop re-creates the component; callbacks always call the latest prop.
+ */
+export const ModeToggle = forwardRef<Api | null, ModeToggleProps>(function ModeToggle({ className, accent, ...options }, ref) {
+  const host = useRef<HTMLDivElement>(null);
+  const api = useRef<Api | null>(null);
+  const latest = useRef(options);
+  latest.current = options;
+  const key = JSON.stringify(options, (_k, v) => (typeof v === 'function' ? undefined : v));
+  useImperativeHandle(ref, () => api.current as Api, [key]);
+
+  useEffect(() => {
+    // callbacks forward to the latest props without re-creating the component
+    const opts: Record<string, unknown> = { ...latest.current };
+    for (const [k, v] of Object.entries(opts)) {
+      if (typeof v === 'function') opts[k] = (...a: unknown[]) => (latest.current as Record<string, (...x: unknown[]) => unknown>)[k]?.(...a);
+    }
+    api.current = createModeToggle(host.current!, opts as unknown as ModeToggleOptions);
+    return () => api.current?.destroy();
+  }, [key]);
+
+  return <div ref={host} className={className} style={accent ? (accentStyle(accent) as React.CSSProperties) : undefined} />;
+});
+
+export default ModeToggle;

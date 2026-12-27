@@ -1,0 +1,12 @@
+<!-- Menu Icon · Motionmart · Fidget pack · © 2026 Motionmart. MIT License. -->
+<!-- Put menu-icon.js next to this file. Works in any page, no build step. -->
+<div id="menu-icon"></div>
+
+<script type="module">
+  import { createMenuIcon } from './menu-icon.js';
+
+  const el = document.getElementById('menu-icon');
+  const api = createMenuIcon(el, { onChange: (open) => console.log(open) });
+  // api.destroy() removes it again.
+  // Recolor (default #ece03c): set --fidget-accent and --fidget-ink on any parent.
+</script>

@@ -1,0 +1,12 @@
+<!-- Spring Select · Motionmart · Unfurl pack · © 2026 Motionmart. MIT License. -->
+<!-- Put spring-select.js next to this file. Works in any page, no build step. -->
+<div id="spring-select"></div>
+
+<script type="module">
+  import { createSpringSelect } from './spring-select.js';
+
+  const el = document.getElementById('spring-select');
+  const api = createSpringSelect(el, { options: ['London (GMT)', 'Berlin (CET)'], onChange: (i) => console.log(i) });
+  // api.destroy() removes it again.
+  // Recolor (default #b34d75): set --unfurl-accent and --unfurl-ink on any parent.
+</script>

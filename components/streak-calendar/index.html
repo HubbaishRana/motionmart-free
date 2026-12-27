@@ -1,0 +1,12 @@
+<!-- Streak Calendar · Motionmart · Questline pack · © 2026 Motionmart. MIT License. -->
+<!-- Put streak-calendar.js next to this file. Works in any page, no build step. -->
+<div id="streak-calendar"></div>
+
+<script type="module">
+  import { createStreakCalendar } from './streak-calendar.js';
+
+  const el = document.getElementById('streak-calendar');
+  const api = createStreakCalendar(el, { onCheckIn: (s) => console.log(s) });
+  // api.destroy() removes it again.
+  // Recolor (default #ffe770): set --questline-accent and --questline-ink on any parent.
+</script>

@@ -1,0 +1,12 @@
+<!-- Slash Menu · Motionmart · Toolbelt pack · © 2026 Motionmart. MIT License. -->
+<!-- Put slash-menu.js next to this file. Works in any page, no build step. -->
+<div id="slash-menu"></div>
+
+<script type="module">
+  import { createSlashMenu } from './slash-menu.js';
+
+  const el = document.getElementById('slash-menu');
+  const api = createSlashMenu(el, { onInsert: (b) => console.log(b) });
+  // api.destroy() removes it again.
+  // Recolor (default #ce67df): set --toolbelt-accent and --toolbelt-ink on any parent.
+</script>

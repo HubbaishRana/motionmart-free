@@ -1,0 +1,12 @@
+<!-- Credit Card Input · Motionmart · Intake pack · © 2026 Motionmart. MIT License. -->
+<!-- Put credit-card-input.js next to this file. Works in any page, no build step. -->
+<div id="credit-card-input"></div>
+
+<script type="module">
+  import { createCreditCardInput } from './credit-card-input.js';
+
+  const el = document.getElementById('credit-card-input');
+  const api = createCreditCardInput(el, { onSubmit: (card) => console.log(card.last4) });
+  // api.destroy() removes it again.
+  // Recolor (default #58b058): set --intake-accent and --intake-ink on any parent.
+</script>

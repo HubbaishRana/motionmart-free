@@ -1,0 +1,12 @@
+<!-- Snap Sheet · Motionmart · Threshold pack · © 2026 Motionmart. MIT License. -->
+<!-- Put snap-sheet.js next to this file. Works in any page, no build step. -->
+<div id="snap-sheet"></div>
+
+<script type="module">
+  import { createSnapSheet } from './snap-sheet.js';
+
+  const el = document.getElementById('snap-sheet');
+  const api = createSnapSheet(el, { onSnap: (s) => console.log(s) });
+  // api.destroy() removes it again.
+  // Recolor (default #06e05d): set --threshold-accent and --threshold-ink on any parent.
+</script>

@@ -1,0 +1,12 @@
+<!-- Toast Stack · Motionmart · Herald pack · © 2026 Motionmart. MIT License. -->
+<!-- Put toast-stack.js next to this file. Works in any page, no build step. -->
+<div id="toast-stack"></div>
+
+<script type="module">
+  import { createToastStack } from './toast-stack.js';
+
+  const el = document.getElementById('toast-stack');
+  const api = createToastStack(el).push({ title: 'Export finished', text: 'Halden brief.pdf' });
+  // api.destroy() removes it again.
+  // Recolor (default #e6065d): set --herald-accent and --herald-ink on any parent.
+</script>

@@ -1,0 +1,12 @@
+<!-- Magnetic Button · Motionmart · Hover FX pack · © 2026 Motionmart. MIT License. -->
+<!-- Put magnetic-button.js next to this file. Works in any page, no build step. -->
+<div id="magnetic-button"></div>
+
+<script type="module">
+  import { createMagneticButton } from './magnetic-button.js';
+
+  const el = document.getElementById('magnetic-button');
+  const api = createMagneticButton(el, { label: 'Get started', onClick: () => {} });
+  // api.destroy() removes it again.
+  // Recolor (default #ff5fa8): set --hover-accent and --hover-ink on any parent.
+</script>

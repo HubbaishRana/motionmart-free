@@ -1,0 +1,12 @@
+<!-- Morph Cursor · Motionmart · Caret pack · © 2026 Motionmart. MIT License. -->
+<!-- Put morph-cursor.js next to this file. Works in any page, no build step. -->
+<div id="morph-cursor"></div>
+
+<script type="module">
+  import { createMorphCursor } from './morph-cursor.js';
+
+  const el = document.getElementById('morph-cursor');
+  const api = createMorphCursor(el, { height: 240 });
+  // api.destroy() removes it again.
+  // Recolor (default #f54c00): set --caret-accent and --caret-ink on any parent.
+</script>

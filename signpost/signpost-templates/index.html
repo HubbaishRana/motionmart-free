@@ -1,0 +1,12 @@
+<!-- Signpost Templates · Motionmart · Signpost pack · © 2026 Motionmart. MIT License. -->
+<!-- Put signpost-templates.js next to this file. Works in any page, no build step. -->
+<div id="signpost-templates"></div>
+
+<script type="module">
+  import { createSignpostTemplates } from './signpost-templates.js';
+
+  const el = document.getElementById('signpost-templates');
+  const api = createSignpostTemplates(el, { onUse: (id) => console.log(id) });
+  // api.destroy() removes it again.
+  // Recolor (default #8800b4): set --signpost-accent and --signpost-ink on any parent.
+</script>

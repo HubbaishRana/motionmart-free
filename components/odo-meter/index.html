@@ -1,0 +1,12 @@
+<!-- Odo Meter · Motionmart · Odo pack · © 2026 Motionmart. MIT License. -->
+<!-- Put odo-meter.js next to this file. Works in any page, no build step. -->
+<div id="odo-meter"></div>
+
+<script type="module">
+  import { createOdoMeter } from './odo-meter.js';
+
+  const el = document.getElementById('odo-meter');
+  const api = createOdoMeter(el, { value: 48213.6, unit: 'km' });
+  // api.destroy() removes it again.
+  // Recolor (default #a21c8e): set --odo-accent and --odo-ink on any parent.
+</script>

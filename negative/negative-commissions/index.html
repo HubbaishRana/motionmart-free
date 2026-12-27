@@ -1,0 +1,16 @@
+<!-- Negative Commissions · Motionmart · Negative pack · © 2026 Motionmart. MIT License. -->
+<!-- Put negative-commissions.js next to this file. Works in any page, no build step. -->
+<div id="negative-commissions"></div>
+
+<script type="importmap">
+  { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/examples/jsm/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
+</script>
+
+<script type="module">
+  import { createNegativeCommissions } from './negative-commissions.js';
+
+  const el = document.getElementById('negative-commissions');
+  const api = createNegativeCommissions(el, { onHold: (q) => console.log(q) });
+  // api.destroy() removes it again.
+  // Recolor (default #e44444): set --negative-accent and --negative-ink on any parent.
+</script>

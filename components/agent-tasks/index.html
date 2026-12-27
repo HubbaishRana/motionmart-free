@@ -1,0 +1,12 @@
+<!-- Agent Tasks · Motionmart · Muse pack · © 2026 Motionmart. MIT License. -->
+<!-- Put agent-tasks.js next to this file. Works in any page, no build step. -->
+<div id="agent-tasks"></div>
+
+<script type="module">
+  import { createAgentTasks } from './agent-tasks.js';
+
+  const el = document.getElementById('agent-tasks');
+  const api = createAgentTasks(el, { steps: [{ label: "Read the files", log: "Read 3 files." }] });
+  // api.destroy() removes it again.
+  // Recolor (default #72ff47): set --muse-accent and --muse-ink on any parent.
+</script>

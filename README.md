@@ -37,10 +37,11 @@ Playing your own audio? Call `orb.current.setLevel(0 to 1)` instead of using the
 
 ## What is in here
 
-42 components, 3 website kits, 1 3D landing page and 4 app UI kits, all under the MIT licence. Use them in personal, commercial and client work.
+72 components, 8 website kits, 1 3D landing page and 4 app UI kits, all under the MIT licence. Use them in personal, commercial and client work.
 
 Every folder holds one item: a framework-free TypeScript core, thin React and Vue wrappers, and an `index.html` with its compiled `.js`. To run a plain HTML version, serve the folder (`npx serve`) and open it. The store also gives each item as Next.js, Tailwind CSS and Motion code.
 
+- [Single components](#single-components)
 - [Synapse](#synapse): The interface pieces every AI product needs.
 - [Seek](#seek): Search and command palette components that show exactly what matched.
 - [Boba](#boba): Components made of bubble tea: a button that pokes the lid, a pearl stepper, a sip progress bar, a shaker loader, a sugar slider, a pearl rating and a flavour picker.
@@ -50,12 +51,52 @@ Every folder holds one item: a framework-free TypeScript core, thin React and Vu
 - [Reckon](#reckon): Calculators and timers that do the maths properly: loan, ROI and compound interest calculators, a password generator and a pomodoro timer.
 - [Feedline](#feedline): A social media agency website with client feeds you can scroll and compare.
 - [Halo](#halo): A portfolio where your name glows behind your head.
+- [Mise](#mise): A restaurant website template where the reservation knows the kitchen: pick a sitting and the room plan shows where you sit.
+- [Morrow](#morrow): A design studio website in five pages, built from liquid bento tiles.
+- [Negative](#negative): A photographer’s portfolio on a contact sheet: move the loupe, circle a frame, and it opens full size.
+- [Signpost](#signpost): A link-in-bio page template with its own live editor: drag blocks, switch themes and watch the page restyle beside you.
 - [Studio](#studio): A complete five-page studio website, with motion on every page.
+- [Vow](#vow): A wedding planner and photographer website whose albums turn like real pages.
 - [Prism](#prism): A 3D landing page where light splits through real glass.
 - [Encore](#encore): A music streaming app where the player is a record drawn from the song.
 - [Fortnight](#fortnight): A calendar you pinch like paper: the day stretches to quarter hours, free time labels itself, and a clash shows before you make it.
 - [Kip](#kip): A sleep and recovery app for a smart ring, where every number comes from one real night.
 - [Sky](#sky): A weather app whose background is the real sky.
+
+## Single components
+
+| Item | What it does | Live demo | Install with shadcn |
+|---|---|---|---|
+| [Morph Cursor](components/morph-cursor) | The dot springs into the exact shape and corner radius of whatever you point at, as a soft highlight behind it, and the element leans toward your hand. | [Open](https://motionmart.store/p/caret/morph-cursor) | `npx shadcn@latest add https://motionmart.store/r/morph-cursor.json` |
+| [Split Flap](components/split-flap) | Letters flip on their own hinges through the alphabet, like an airport departures board, until the word lands. | [Open](https://motionmart.store/p/kinetic-type/split-flap) | `npx shadcn@latest add https://motionmart.store/r/split-flap.json` |
+| [Toast Stack](components/toast-stack) | A new toast drops onto the pile and lands with a bounce; flick one sideways and it is thrown off, turning as it falls, while the rest slide up. | [Open](https://motionmart.store/p/herald/toast-stack) | `npx shadcn@latest add https://motionmart.store/r/toast-stack.json` |
+| [Folder Tabs](components/folder-tabs) | The chosen kraft folder rises out of the stack while the folders in front dip to make room, then drops in at the front. | [Open](https://motionmart.store/p/folio/folder-tabs) | `npx shadcn@latest add https://motionmart.store/r/folder-tabs.json` |
+| [Typing Dots](components/typing-dots) | Every keystroke sends a wave through the dots, so bursts dance and pauses settle into "thinking"; type in the box and they follow your own rhythm. | [Open](https://motionmart.store/p/chatter/typing-dots) | `npx shadcn@latest add https://motionmart.store/r/typing-dots.json` |
+| [Gyroscope Loader](components/gyroscope-loader) | A spinning gyroscope balanced on a tower leans, precesses and nods; every ring is a true 3D circle and its shadow sweeps round the floor. | [Open](https://motionmart.store/p/interlude/gyroscope-loader) | `npx shadcn@latest add https://motionmart.store/r/gyroscope-loader.json` |
+| [Magnetic Button](components/magnetic-button) | The button pulls toward your cursor before you reach it; the label travels further than the body. | [Open](https://motionmart.store/p/hover-fx/magnetic-button) | `npx shadcn@latest add https://motionmart.store/r/magnetic-button.json` |
+| [Menu Icon](components/menu-icon) | The outer bars slide together and only cross once they meet, knocking the middle bar out to the side. | [Open](https://motionmart.store/p/fidget/menu-icon) | `npx shadcn@latest add https://motionmart.store/r/menu-icon.json` |
+| [File Upload](components/file-upload) | Drop files and each one is loaded into a capsule that rides up the glass tube as it uploads: its height is the real progress, and when the upload finishes it lands in the receiver with a bump. | [Open](https://motionmart.store/p/airpost/file-upload) | `npx shadcn@latest add https://motionmart.store/r/file-upload.json` |
+| [Date Picker](components/date-picker) | A date field that opens a calendar: the selected day hops to the next one you pick with a little squash, months slide in from the side you go, and the whole grid works from the keyboard. | [Open](https://motionmart.store/p/daybook/date-picker) | `npx shadcn@latest add https://motionmart.store/r/date-picker.json` |
+| [Goo Menu](components/goo-menu) | Opening squeezes droplets out of the main blob that stretch, separate and settle into action buttons. | [Open](https://motionmart.store/p/goo/goo-menu) | `npx shadcn@latest add https://motionmart.store/r/goo-menu.json` |
+| [Glass Dock](components/glass-dock) | The active tab is a drop of liquid that stretches toward your tap, leaves a trailing drop and wobbles into place. | [Open](https://motionmart.store/p/liquid-glass/glass-dock) | `npx shadcn@latest add https://motionmart.store/r/glass-dock.json` |
+| [Copy Button](components/copy-button) | Press Copy and a slip with the code lifts off the field, arcs over and drops into the clipboard, whose paper fills with lines and a check. | [Open](https://motionmart.store/p/ditto/copy-button) | `npx shadcn@latest add https://motionmart.store/r/copy-button.json` |
+| [Avatar Upload](components/avatar-upload) | The new photo is hooked off the desk, lifted into the round frame and punched into a circle; the old one drops out. | [Open](https://motionmart.store/p/hoist/avatar-upload) | `npx shadcn@latest add https://motionmart.store/r/avatar-upload.json` |
+| [Odometer](components/odo-meter) | Every digit is a wheel that carries like a gear: small changes tick over, a big jump spins the low wheels into a blur and the row settles. | [Open](https://motionmart.store/p/odo/odo-meter) | `npx shadcn@latest add https://motionmart.store/r/odo-meter.json` |
+| [Color Picker](components/color-picker) | Switch to OKLCH and the square becomes lightness against chroma for that hue, drawn pixel by pixel, with the edge of the sRGB gamut as a line; turn the hue and the edge reshapes. | [Open](https://motionmart.store/p/pigment/color-picker) | `npx shadcn@latest add https://motionmart.store/r/color-picker.json` |
+| [Heat Calendar](components/heat-calendar) | Touch any day and a ripple spreads across the grid, every square lifting by its distance from you. | [Open](https://motionmart.store/p/signal/heat-calendar) | `npx shadcn@latest add https://motionmart.store/r/heat-calendar.json` |
+| [Code Block](components/code-block) | Step through a file: the highlight band slides down to each step's lines and stretches to fit them while the note changes underneath. | [Open](https://motionmart.store/p/mono/code-block) | `npx shadcn@latest add https://motionmart.store/r/code-block.json` |
+| [Spring Select](components/spring-select) | The list unrolls up and down at once from the option you have, which stays right over the button; options arrive by distance. | [Open](https://motionmart.store/p/unfurl/spring-select) | `npx shadcn@latest add https://motionmart.store/r/spring-select.json` |
+| [Snap Bottom Sheet](components/snap-sheet) | A sheet that rests at peek, half and full, follows the finger, rubber-bands at the ends and projects your flick to pick a height. | [Open](https://motionmart.store/p/threshold/snap-sheet) | `npx shadcn@latest add https://motionmart.store/r/snap-sheet.json` |
+| [Slash Menu](components/slash-menu) | Type "/" and a block menu opens; the highlight springs between rows and past ones the filter removes. | [Open](https://motionmart.store/p/toolbelt/slash-menu) | `npx shadcn@latest add https://motionmart.store/r/slash-menu.json` |
+| [Live Cursors](components/live-cursors) | Named cursors glide over a shared document on curved, slightly overshooting paths, tap where they land and dim when their owner goes idle. | [Open](https://motionmart.store/p/presence/live-cursors) | `npx shadcn@latest add https://motionmart.store/r/live-cursors.json` |
+| [Agent Task List](components/agent-tasks) | Each step fills a progress line, writes what it did, opens to show its edits and can be undone. | [Open](https://motionmart.store/p/muse/agent-tasks) | `npx shadcn@latest add https://motionmart.store/r/agent-tasks.json` |
+| [Slot OTP](components/slot-otp) | Digits drop into their slots and bounce; paste cascades; a wrong code shakes the row and pops the digits out, a right one closes the gaps so the slots fuse into one pill with a tick. | [Open](https://motionmart.store/p/latch/slot-otp) | `npx shadcn@latest add https://motionmart.store/r/slot-otp.json` |
+| [Credit Card Input](components/credit-card-input) | A card fills in digit by digit as you type, takes the colour and grouping of the brand it reads from the first digits, follows the field you are in with a gliding outline and turns over to show where the security code goes. | [Open](https://motionmart.store/p/intake/credit-card-input) | `npx shadcn@latest add https://motionmart.store/r/credit-card-input.json` |
+| [Streak Calendar](components/streak-calendar) | Days you showed up are linked like a chain; check in and a gem flies into today and a new link grows. | [Open](https://motionmart.store/p/questline/streak-calendar) | `npx shadcn@latest add https://motionmart.store/r/streak-calendar.json` |
+| [Card Assemble](components/card-assemble) | The cover block grows to the cover, bars land on the wrapped title and excerpt, the circle becomes the avatar, then each bar wipes off. | [Open](https://motionmart.store/p/scaffold/card-assemble) | `npx shadcn@latest add https://motionmart.store/r/card-assemble.json` |
+| [Mode Toggle](components/mode-toggle) | The sun’s rays fold in and it becomes a moon while dark mode opens over the page from the toggle. | [Open](https://motionmart.store/p/livery/mode-toggle) | `npx shadcn@latest add https://motionmart.store/r/mode-toggle.json` |
+| [Cookie Consent](components/cookie-consent) | A cookie banner with a real iced cookie on it: accept and the cookie is eaten in three scalloped bites, crumbs falling, bouncing and settling under it; reject and it is put away. | [Open](https://motionmart.store/p/crumb/cookie-consent) | `npx shadcn@latest add https://motionmart.store/r/cookie-consent.json` |
+| [Kanban Board](components/kanban-board) | Pick a card up and it tilts with the swing of your hand while the cards below part to make room; drop it and it settles into its slot. Space, arrows and Space do the same from the keyboard, and every move is announced. | [Open](https://motionmart.store/p/docket/kanban-board) | `npx shadcn@latest add https://motionmart.store/r/kanban-board.json` |
 
 ## Synapse
 
@@ -190,6 +231,63 @@ Website kit. A portfolio where your name glows behind your head.
 | [About](halo/halo-about) | The cut-out portrait stands on a slowly turning disc of colour with skills orbiting behind, and the experience timeline draws itself down the page. | [Open](https://motionmart.store/p/halo/halo-about) | `npx shadcn@latest add https://motionmart.store/r/halo-about.json` |
 | [Contact](halo/halo-contact) | The email is the headline and copies in one click; the budget figure rolls as you drag and availability fills month by month. | [Open](https://motionmart.store/p/halo/halo-contact) | `npx shadcn@latest add https://motionmart.store/r/halo-contact.json` |
 
+## Mise
+
+[![Mise preview](https://motionmart.store/og/mise.jpg)](https://motionmart.store/p/mise)
+
+Website kit. A restaurant website template where the reservation knows the kitchen: pick a sitting and the room plan shows where you sit.
+
+| Item | What it does | Live demo | Install with shadcn |
+|---|---|---|---|
+| [Home](mise/mise-home) | One dish shot from above fills two thirds of the screen beside tonight’s menu; scroll and the photograph cross-fades course by course as each line lights. | [Open](https://motionmart.store/p/mise/mise-home) | `npx shadcn@latest add https://motionmart.store/r/mise-home.json` |
+| [Menu](mise/mise-menu) | Four seasonal menus with producers and pairings, and an allergen tool that marks every course you cannot eat and shows what the kitchen serves instead. | [Open](https://motionmart.store/p/mise/mise-menu) | `npx shadcn@latest add https://motionmart.store/r/mise-menu.json` |
+| [Reserve](mise/mise-reserve) | Guests, night and sitting against 28 real seats: a lit plan of the room seats you, tables slide together when the party needs them, and the bill works out pairing, VAT and the deposit. | [Open](https://motionmart.store/p/mise/mise-reserve) | `npx shadcn@latest add https://motionmart.store/r/mise-reserve.json` |
+| [The room](mise/mise-room) | The room as a lit plan you can explore table by table, the kitchen and the people who run it, and the rate of taking the whole room. | [Open](https://motionmart.store/p/mise/mise-room) | `npx shadcn@latest add https://motionmart.store/r/mise-room.json` |
+| [Visit](mise/mise-visit) | Your booking turned into the evening, timed course by course from the sitting you chose, with how to find the door on the canal. | [Open](https://motionmart.store/p/mise/mise-visit) | `npx shadcn@latest add https://motionmart.store/r/mise-visit.json` |
+
+## Morrow
+
+[![Morrow preview](https://motionmart.store/og/morrow.jpg)](https://motionmart.store/p/morrow)
+
+Website kit. A design studio website in five pages, built from liquid bento tiles.
+
+| Item | What it does | Live demo | Install with shadcn |
+|---|---|---|---|
+| [Studio](morrow/morrow-home) | A pinwheel bento whose tiles are joined by liquid necks: hover a tile and it grows while its neighbours give way; the work tile cycles real project photos and the team tile shows real faces. | [Open](https://motionmart.store/p/morrow/morrow-home) | `npx shadcn@latest add https://motionmart.store/r/morrow-home.json` |
+| [Work](morrow/morrow-work) | Projects on real photos in a liquid bento; filter by discipline and the grid reflows with FLIP while the necks flow into the new layout. | [Open](https://motionmart.store/p/morrow/morrow-work) | `npx shadcn@latest add https://motionmart.store/r/morrow-work.json` |
+| [Case study](morrow/morrow-case) | Facts and results in liquid tiles whose figures count up, the story between real photos, and a client quote with her portrait. | [Open](https://motionmart.store/p/morrow/morrow-case) | `npx shadcn@latest add https://motionmart.store/r/morrow-case.json` |
+| [Services](morrow/morrow-services) | Four disciplines and three ways to work together with real rates, each a liquid tile whose necks stretch toward the one under the pointer. | [Open](https://motionmart.store/p/morrow/morrow-services) | `npx shadcn@latest add https://motionmart.store/r/morrow-services.json` |
+| [Contact](morrow/morrow-contact) | A brief form made of liquid tiles with budget and timeline chips and its own success state, beside the two studios on real photos. | [Open](https://motionmart.store/p/morrow/morrow-contact) | `npx shadcn@latest add https://motionmart.store/r/morrow-contact.json` |
+
+## Negative
+
+[![Negative preview](https://motionmart.store/og/negative.jpg)](https://motionmart.store/p/negative)
+
+Website kit. A photographer’s portfolio on a contact sheet: move the loupe, circle a frame, and it opens full size.
+
+| Item | What it does | Live demo | Install with shadcn |
+|---|---|---|---|
+| [Home](negative/negative-home) | A medium-format camera in 3D whose ground glass shows the frame under the loupe; then the contact sheet, where a china-marker circle opens the full frame. | [Open](https://motionmart.store/p/negative/negative-home) | `npx shadcn@latest add https://motionmart.store/r/negative-home.json` |
+| [Work](negative/negative-work) | Every series as prints or as a list whose photo follows the pointer, filtered with gliding cards. | [Open](https://motionmart.store/p/negative/negative-work) | `npx shadcn@latest add https://motionmart.store/r/negative-work.json` |
+| [Last sailing](negative/negative-series) | One story: the frames slide sideways as a filmstrip while you scroll, then the roll under the loupe and the credits. | [Open](https://motionmart.store/p/negative/negative-series) | `npx shadcn@latest add https://motionmart.store/r/negative-series.json` |
+| [About](negative/negative-about) | The photographer, her darkroom and the camera itself to turn by hand, with how a commission runs on stacking cards. | [Open](https://motionmart.store/p/negative/negative-about) | `npx shadcn@latest add https://motionmart.store/r/negative-about.json` |
+| [Commissions](negative/negative-commissions) | A quote worked out from the shoot, film, rolls, finished images, licence and travel, with a side sheet to hold a date. | [Open](https://motionmart.store/p/negative/negative-commissions) | `npx shadcn@latest add https://motionmart.store/r/negative-commissions.json` |
+| [Contact](negative/negative-contact) | A live studio plate on Glasgow time, a checked enquiry form and the questions people ask. | [Open](https://motionmart.store/p/negative/negative-contact) | `npx shadcn@latest add https://motionmart.store/r/negative-contact.json` |
+
+## Signpost
+
+[![Signpost preview](https://motionmart.store/og/signpost.jpg)](https://motionmart.store/p/signpost)
+
+Website kit. A link-in-bio page template with its own live editor: drag blocks, switch themes and watch the page restyle beside you.
+
+| Item | What it does | Live demo | Install with shadcn |
+|---|---|---|---|
+| [Link-in-bio page](signpost/signpost-page) | The creator’s name rises letter by letter, then one poster block per link; point at a link and its colours invert in a wipe from your side. | [Open](https://motionmart.store/p/signpost/signpost-page) | `npx shadcn@latest add https://motionmart.store/r/signpost-page.json` |
+| [Editor](signpost/signpost-editor) | Drag a block and the live page beside it reorders; pick a theme and the whole page restyles as one coordinated morph. | [Open](https://motionmart.store/p/signpost/signpost-editor) | `npx shadcn@latest add https://motionmart.store/r/signpost-editor.json` |
+| [Analytics](signpost/signpost-analytics) | Views and clicks per block from one data set: a chart that draws itself with a scrubber, and the click share laid over the page. | [Open](https://motionmart.store/p/signpost/signpost-analytics) | `npx shadcn@latest add https://motionmart.store/r/signpost-analytics.json` |
+| [Templates](signpost/signpost-templates) | The same page in six very different themes on live phones; open one into a large preview and use it. | [Open](https://motionmart.store/p/signpost/signpost-templates) | `npx shadcn@latest add https://motionmart.store/r/signpost-templates.json` |
+| [Settings and publish](signpost/signpost-settings) | A custom domain with its DNS record, a search title and description with a live result preview, a share card and publishing. | [Open](https://motionmart.store/p/signpost/signpost-settings) | `npx shadcn@latest add https://motionmart.store/r/signpost-settings.json` |
+
 ## Studio
 
 [![Studio preview](https://motionmart.store/og/studio.jpg)](https://motionmart.store/p/studio)
@@ -203,6 +301,20 @@ Website kit. A complete five-page studio website, with motion on every page.
 | [Case study](studio/studio-case) | Drag the before/after handle and it lags behind your hand on a spring, then results count up below. | [Open](https://motionmart.store/p/studio/studio-case) | `npx shadcn@latest add https://motionmart.store/r/studio-case.json` |
 | [About](studio/studio-about) | The statement lights up word by word, portraits tilt toward you, and the services strip speeds up when you move fast. | [Open](https://motionmart.store/p/studio/studio-about) | `npx shadcn@latest add https://motionmart.store/r/studio-about.json` |
 | [Contact](studio/studio-contact) | The budget highlight stretches as it springs between chips, and sending folds the form away into a self-drawing check. | [Open](https://motionmart.store/p/studio/studio-contact) | `npx shadcn@latest add https://motionmart.store/r/studio-contact.json` |
+
+## Vow
+
+[![Vow preview](https://motionmart.store/og/vow.jpg)](https://motionmart.store/p/vow)
+
+Website kit. A wedding planner and photographer website whose albums turn like real pages.
+
+| Item | What it does | Live demo | Install with shadcn |
+|---|---|---|---|
+| [Home](vow/vow-home) | A stack of real prints fans toward your pointer and reshuffles; free Saturdays bloom open on the season strip. | [Open](https://motionmart.store/p/vow/vow-home) | `npx shadcn@latest add https://motionmart.store/r/vow-home.json` |
+| [Weddings](vow/vow-weddings) | Each wedding is an album: grab the corner and the page follows your finger around the spine. | [Open](https://motionmart.store/p/vow/vow-weddings) | `npx shadcn@latest add https://motionmart.store/r/vow-weddings.json` |
+| [Services](vow/vow-services) | Scrub the year before the wedding and each stage lights up with what we do and what you do. | [Open](https://motionmart.store/p/vow/vow-services) | `npx shadcn@latest add https://motionmart.store/r/vow-services.json` |
+| [Journal](vow/vow-journal) | Photos unveil as they scroll in; a story rises in a reader with a progress line. | [Open](https://motionmart.store/p/vow/vow-journal) | `npx shadcn@latest add https://motionmart.store/r/vow-journal.json` |
+| [Enquire](vow/vow-enquire) | Free dates bloom like small flowers; send and the note slides into an envelope sealed with wax. | [Open](https://motionmart.store/p/vow/vow-enquire) | `npx shadcn@latest add https://motionmart.store/r/vow-enquire.json` |
 
 ## Prism
 

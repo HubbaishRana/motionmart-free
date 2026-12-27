@@ -1,0 +1,12 @@
+<!-- Vow Enquire · Motionmart · Vow pack · © 2026 Motionmart. MIT License. -->
+<!-- Put vow-enquire.js next to this file. Works in any page, no build step. -->
+<div id="vow-enquire"></div>
+
+<script type="module">
+  import { createVowEnquire } from './vow-enquire.js';
+
+  const el = document.getElementById('vow-enquire');
+  const api = createVowEnquire(el, { onSubmit: (d) => console.log(d) });
+  // api.destroy() removes it again.
+  // Recolor (default #9c6b8f): set --vow-accent and --vow-ink on any parent.
+</script>

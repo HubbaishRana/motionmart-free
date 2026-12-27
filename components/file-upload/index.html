@@ -1,0 +1,12 @@
+<!-- File Upload · Motionmart · Airpost pack · © 2026 Motionmart. MIT License. -->
+<!-- Put file-upload.js next to this file. Works in any page, no build step. -->
+<div id="file-upload"></div>
+
+<script type="module">
+  import { createFileUpload } from './file-upload.js';
+
+  const el = document.getElementById('file-upload');
+  const api = createFileUpload(el, { upload: (file, progress) => send(file, progress) });
+  // api.destroy() removes it again.
+  // Recolor (default #08c048): set --airpost-accent and --airpost-ink on any parent.
+</script>

@@ -1,0 +1,12 @@
+<!-- Slot Otp · Motionmart · Latch pack · © 2026 Motionmart. MIT License. -->
+<!-- Put slot-otp.js next to this file. Works in any page, no build step. -->
+<div id="slot-otp"></div>
+
+<script type="module">
+  import { createSlotOtp } from './slot-otp.js';
+
+  const el = document.getElementById('slot-otp');
+  const api = createSlotOtp(el, { verify: async (code) => (await fetch('/verify?c=' + code)).ok });
+  // api.destroy() removes it again.
+  // Recolor (default #6c5cff): set --latch-accent and --latch-ink on any parent.
+</script>

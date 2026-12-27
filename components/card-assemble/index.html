@@ -1,0 +1,12 @@
+<!-- Card Assemble · Motionmart · Scaffold pack · © 2026 Motionmart. MIT License. -->
+<!-- Put card-assemble.js next to this file. Works in any page, no build step. -->
+<div id="card-assemble"></div>
+
+<script type="module">
+  import { createCardAssemble } from './card-assemble.js';
+
+  const el = document.getElementById('card-assemble');
+  const api = createCardAssemble(el, { delay: 900 });
+  // api.destroy() removes it again.
+  // Recolor (default #c084fc): set --scaffold-accent and --scaffold-ink on any parent.
+</script>

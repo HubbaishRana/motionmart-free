@@ -1,0 +1,16 @@
+<!-- Negative Contact · Motionmart · Negative pack · © 2026 Motionmart. MIT License. -->
+<!-- Put negative-contact.js next to this file. Works in any page, no build step. -->
+<div id="negative-contact"></div>
+
+<script type="importmap">
+  { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/examples/jsm/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
+</script>
+
+<script type="module">
+  import { createNegativeContact } from './negative-contact.js';
+
+  const el = document.getElementById('negative-contact');
+  const api = createNegativeContact(el, { onSend: (m) => console.log(m) });
+  // api.destroy() removes it again.
+  // Recolor (default #e44444): set --negative-accent and --negative-ink on any parent.
+</script>

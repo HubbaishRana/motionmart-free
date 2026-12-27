@@ -1,0 +1,12 @@
+<!-- Mise Home · Motionmart · Mise pack · © 2026 Motionmart. MIT License. -->
+<!-- Put mise-home.js next to this file. Works in any page, no build step. -->
+<div id="mise-home"></div>
+
+<script type="module">
+  import { createMiseHome } from './mise-home.js';
+
+  const el = document.getElementById('mise-home');
+  const api = createMiseHome(el, { course: 0, onNavigate: (page) => console.log(page) });
+  // api.destroy() removes it again.
+  // Recolor (default #9e2b3a): set --mise-accent and --mise-ink on any parent.
+</script>

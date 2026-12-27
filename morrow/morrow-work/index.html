@@ -1,0 +1,12 @@
+<!-- Morrow Work · Motionmart · Morrow pack · © 2026 Motionmart. MIT License. -->
+<!-- Put morrow-work.js next to this file. Works in any page, no build step. -->
+<div id="morrow-work"></div>
+
+<script type="module">
+  import { createMorrowWork } from './morrow-work.js';
+
+  const el = document.getElementById('morrow-work');
+  const api = createMorrowWork(el);
+  // api.destroy() removes it again.
+  // Recolor (default #3fd6a0): set --morrow-accent and --morrow-ink on any parent.
+</script>

@@ -1,0 +1,12 @@
+<!-- Vow Journal · Motionmart · Vow pack · © 2026 Motionmart. MIT License. -->
+<!-- Put vow-journal.js next to this file. Works in any page, no build step. -->
+<div id="vow-journal"></div>
+
+<script type="module">
+  import { createVowJournal } from './vow-journal.js';
+
+  const el = document.getElementById('vow-journal');
+  const api = createVowJournal(el, { onNavigate: (p) => console.log(p) });
+  // api.destroy() removes it again.
+  // Recolor (default #9c6b8f): set --vow-accent and --vow-ink on any parent.
+</script>

@@ -1,0 +1,12 @@
+<!-- Copy Button · Motionmart · Ditto pack · © 2026 Motionmart. MIT License. -->
+<!-- Put copy-button.js next to this file. Works in any page, no build step. -->
+<div id="copy-button"></div>
+
+<script type="module">
+  import { createCopyButton } from './copy-button.js';
+
+  const el = document.getElementById('copy-button');
+  const api = createCopyButton(el, { value: "SPRING-2731-OAK" });
+  // api.destroy() removes it again.
+  // Recolor (default #e09403): set --ditto-accent and --ditto-ink on any parent.
+</script>

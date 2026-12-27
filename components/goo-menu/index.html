@@ -1,0 +1,12 @@
+<!-- Goo Menu · Motionmart · Goo pack · © 2026 Motionmart. MIT License. -->
+<!-- Put goo-menu.js next to this file. Works in any page, no build step. -->
+<div id="goo-menu"></div>
+
+<script type="module">
+  import { createGooMenu } from './goo-menu.js';
+
+  const el = document.getElementById('goo-menu');
+  const api = createGooMenu(el, { actions: [{ label: 'Photo', icon: 'camera' }], onAction: (a) => console.log(a.label) });
+  // api.destroy() removes it again.
+  // Recolor (default #b26bff): set --goo-accent and --goo-ink on any parent.
+</script>

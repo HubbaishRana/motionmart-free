@@ -1,0 +1,12 @@
+<!-- Morrow Case · Motionmart · Morrow pack · © 2026 Motionmart. MIT License. -->
+<!-- Put morrow-case.js next to this file. Works in any page, no build step. -->
+<div id="morrow-case"></div>
+
+<script type="module">
+  import { createMorrowCase } from './morrow-case.js';
+
+  const el = document.getElementById('morrow-case');
+  const api = createMorrowCase(el, { client: 'Acme' });
+  // api.destroy() removes it again.
+  // Recolor (default #3fd6a0): set --morrow-accent and --morrow-ink on any parent.
+</script>

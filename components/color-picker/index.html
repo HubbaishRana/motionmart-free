@@ -1,0 +1,12 @@
+<!-- Color Picker · Motionmart · Pigment pack · © 2026 Motionmart. MIT License. -->
+<!-- Put color-picker.js next to this file. Works in any page, no build step. -->
+<div id="color-picker"></div>
+
+<script type="module">
+  import { createColorPicker } from './color-picker.js';
+
+  const el = document.getElementById('color-picker');
+  const api = createColorPicker(el, { value: "#703b9b", onChange: (v) => console.log(v) });
+  // api.destroy() removes it again.
+  // Recolor (default #703b9b): set --pigment-accent and --pigment-ink on any parent.
+</script>

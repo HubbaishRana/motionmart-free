@@ -1,0 +1,12 @@
+<!-- Live Cursors · Motionmart · Presence pack · © 2026 Motionmart. MIT License. -->
+<!-- Put live-cursors.js next to this file. Works in any page, no build step. -->
+<div id="live-cursors"></div>
+
+<script type="module">
+  import { createLiveCursors } from './live-cursors.js';
+
+  const el = document.getElementById('live-cursors');
+  const api = createLiveCursors(el, { simulate: false });
+  // api.destroy() removes it again.
+  // Recolor (default #755de7): set --presence-accent and --presence-ink on any parent.
+</script>

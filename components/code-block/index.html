@@ -1,0 +1,12 @@
+<!-- Code Block · Motionmart · Mono pack · © 2026 Motionmart. MIT License. -->
+<!-- Put code-block.js next to this file. Works in any page, no build step. -->
+<div id="code-block"></div>
+
+<script type="module">
+  import { createCodeBlock } from './code-block.js';
+
+  const el = document.getElementById('code-block');
+  const api = createCodeBlock(el, { onStep: (i) => console.log(i) });
+  // api.destroy() removes it again.
+  // Recolor (default #db9336): set --mono-accent and --mono-ink on any parent.
+</script>

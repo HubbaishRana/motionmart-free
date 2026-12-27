@@ -1,0 +1,12 @@
+<!-- Date Picker · Motionmart · Daybook pack · © 2026 Motionmart. MIT License. -->
+<!-- Put date-picker.js next to this file. Works in any page, no build step. -->
+<div id="date-picker"></div>
+
+<script type="module">
+  import { createDatePicker } from './date-picker.js';
+
+  const el = document.getElementById('date-picker');
+  const api = createDatePicker(el, { onChange: (date, key) => console.log(key) });
+  // api.destroy() removes it again.
+  // Recolor (default #bb8ac7): set --daybook-accent and --daybook-ink on any parent.
+</script>

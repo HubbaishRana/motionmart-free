@@ -1,0 +1,12 @@
+<!-- Cookie Consent · Motionmart · Crumb pack · © 2026 Motionmart. MIT License. -->
+<!-- Put cookie-consent.js next to this file. Works in any page, no build step. -->
+<div id="cookie-consent"></div>
+
+<script type="module">
+  import { createCookieConsent } from './cookie-consent.js';
+
+  const el = document.getElementById('cookie-consent');
+  const api = createCookieConsent(el, { onChoice: (c) => console.log(c) });
+  // api.destroy() removes it again.
+  // Recolor (default #ff00bf): set --crumb-accent and --crumb-ink on any parent.
+</script>

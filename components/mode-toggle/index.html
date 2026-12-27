@@ -1,0 +1,12 @@
+<!-- Mode Toggle · Motionmart · Livery pack · © 2026 Motionmart. MIT License. -->
+<!-- Put mode-toggle.js next to this file. Works in any page, no build step. -->
+<div id="mode-toggle"></div>
+
+<script type="module">
+  import { createModeToggle } from './mode-toggle.js';
+
+  const el = document.getElementById('mode-toggle');
+  const api = createModeToggle(el, { onChange: (m) => console.log(m) });
+  // api.destroy() removes it again.
+  // Recolor (default #c026d3): set --livery-accent and --livery-ink on any parent.
+</script>

@@ -1,0 +1,12 @@
+<!-- Gyroscope Loader · Motionmart · Interlude pack · © 2026 Motionmart. MIT License. -->
+<!-- Put gyroscope-loader.js next to this file. Works in any page, no build step. -->
+<div id="gyroscope-loader"></div>
+
+<script type="module">
+  import { createGyroscopeLoader } from './gyroscope-loader.js';
+
+  const el = document.getElementById('gyroscope-loader');
+  const api = createGyroscopeLoader(el, { lean: 24 });
+  // api.destroy() removes it again.
+  // Recolor (default #e0c306): set --interlude-accent and --interlude-ink on any parent.
+</script>

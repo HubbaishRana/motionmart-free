@@ -1,0 +1,12 @@
+<!-- Avatar Upload · Motionmart · Hoist pack · © 2026 Motionmart. MIT License. -->
+<!-- Put avatar-upload.js next to this file. Works in any page, no build step. -->
+<div id="avatar-upload"></div>
+
+<script type="module">
+  import { createAvatarUpload } from './avatar-upload.js';
+
+  const el = document.getElementById('avatar-upload');
+  const api = createAvatarUpload(el, { onChange: (file) => console.log(file) });
+  // api.destroy() removes it again.
+  // Recolor (default #6cd147): set --hoist-accent and --hoist-ink on any parent.
+</script>

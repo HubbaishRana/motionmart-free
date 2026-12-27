@@ -1,0 +1,16 @@
+<!-- Negative About · Motionmart · Negative pack · © 2026 Motionmart. MIT License. -->
+<!-- Put negative-about.js next to this file. Works in any page, no build step. -->
+<div id="negative-about"></div>
+
+<script type="importmap">
+  { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/examples/jsm/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
+</script>
+
+<script type="module">
+  import { createNegativeAbout } from './negative-about.js';
+
+  const el = document.getElementById('negative-about');
+  const api = createNegativeAbout(el, { onNavigate: (p) => console.log(p) });
+  // api.destroy() removes it again.
+  // Recolor (default #e44444): set --negative-accent and --negative-ink on any parent.
+</script>

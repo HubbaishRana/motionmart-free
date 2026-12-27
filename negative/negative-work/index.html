@@ -1,0 +1,16 @@
+<!-- Negative Work · Motionmart · Negative pack · © 2026 Motionmart. MIT License. -->
+<!-- Put negative-work.js next to this file. Works in any page, no build step. -->
+<div id="negative-work"></div>
+
+<script type="importmap">
+  { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/examples/jsm/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
+</script>
+
+<script type="module">
+  import { createNegativeWork } from './negative-work.js';
+
+  const el = document.getElementById('negative-work');
+  const api = createNegativeWork(el, { onNavigate: (p) => console.log(p) });
+  // api.destroy() removes it again.
+  // Recolor (default #e44444): set --negative-accent and --negative-ink on any parent.
+</script>

@@ -29,7 +29,9 @@ npx shadcn@latest add https://motionmart.store/r/<name>.json
 
 Files land in `components/motionmart/<pack>/`. Free packs today include Seek (search and command palette),
 Synapse (AI chat interface), Prism (3D landing page), Studio (studio website kit), Fortnight (calendar app UI kit),
-Kip (sleep tracker app UI kit), Chassis (app shell parts), Reckon (calculators and timers) and Stanza (text editing);
+Kip (sleep tracker app UI kit), Chassis (app shell parts), Reckon (calculators and timers), Stanza (text editing), Mise (restaurant
+website), Negative (photography portfolio), Vow (wedding website), Signpost (link in bio) and Morrow (design studio
+website), plus 30 single components such as morph-cursor, kanban-board and date-picker;
 check registry.json for the exact list.
 
 ## Any other pack

@@ -1,0 +1,12 @@
+<!-- Morrow Services · Motionmart · Morrow pack · © 2026 Motionmart. MIT License. -->
+<!-- Put morrow-services.js next to this file. Works in any page, no build step. -->
+<div id="morrow-services"></div>
+
+<script type="module">
+  import { createMorrowServices } from './morrow-services.js';
+
+  const el = document.getElementById('morrow-services');
+  const api = createMorrowServices(el, { currency: '€' });
+  // api.destroy() removes it again.
+  // Recolor (default #3fd6a0): set --morrow-accent and --morrow-ink on any parent.
+</script>

@@ -1,0 +1,13 @@
+<!-- Typing Dots · Motionmart · Chatter pack · © 2026 Motionmart. MIT License. -->
+<!-- Put typing-dots.js next to this file. Works in any page, no build step. -->
+<div id="typing-dots"></div>
+
+<script type="module">
+  import { createTypingDots } from './typing-dots.js';
+
+  const el = document.getElementById('typing-dots');
+  const api = createTypingDots(el);
+  // when your chat server says so: socket.on('typing', () => api.key());
+  // api.destroy() removes it again.
+  // Recolor (default #ff6fb5): set --chatter-accent and --chatter-ink on any parent.
+</script>

@@ -1,0 +1,12 @@
+<!-- Heat Calendar · Motionmart · Signal pack · © 2026 Motionmart. MIT License. -->
+<!-- Put heat-calendar.js next to this file. Works in any page, no build step. -->
+<div id="heat-calendar"></div>
+
+<script type="module">
+  import { createHeatCalendar } from './heat-calendar.js';
+
+  const el = document.getElementById('heat-calendar');
+  const api = createHeatCalendar(el, { weeks: 26 });
+  // api.destroy() removes it again.
+  // Recolor (default #12d6c8): set --signal-accent and --signal-ink on any parent.
+</script>

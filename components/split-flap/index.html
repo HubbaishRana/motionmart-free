@@ -1,0 +1,12 @@
+<!-- Split Flap · Motionmart · Kinetic Type pack · © 2026 Motionmart. MIT License. -->
+<!-- Put split-flap.js next to this file. Works in any page, no build step. -->
+<div id="split-flap"></div>
+
+<script type="module">
+  import { createSplitFlap } from './split-flap.js';
+
+  const el = document.getElementById('split-flap');
+  const api = createSplitFlap(el, { prefix: 'Ship', words: ['FASTER', 'BOLDER', 'TODAY'] });
+  // api.destroy() removes it again.
+  // Recolor (default #ffcf5c): set --kinetic-accent and --kinetic-ink on any parent.
+</script>

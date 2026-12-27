@@ -1,0 +1,12 @@
+<!-- Folder Tabs · Motionmart · Folio pack · © 2026 Motionmart. MIT License. -->
+<!-- Put folder-tabs.js next to this file. Works in any page, no build step. -->
+<div id="folder-tabs"></div>
+
+<script type="module">
+  import { createFolderTabs } from './folder-tabs.js';
+
+  const el = document.getElementById('folder-tabs');
+  const api = createFolderTabs(el, { onChange: (i) => console.log(i) });
+  // api.destroy() removes it again.
+  // Recolor (default #e312c0): set --folio-accent and --folio-ink on any parent.
+</script>

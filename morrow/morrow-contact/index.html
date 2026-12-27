@@ -1,0 +1,12 @@
+<!-- Morrow Contact · Motionmart · Morrow pack · © 2026 Motionmart. MIT License. -->
+<!-- Put morrow-contact.js next to this file. Works in any page, no build step. -->
+<div id="morrow-contact"></div>
+
+<script type="module">
+  import { createMorrowContact } from './morrow-contact.js';
+
+  const el = document.getElementById('morrow-contact');
+  const api = createMorrowContact(el, { onSend: (b) => console.log(b) });
+  // api.destroy() removes it again.
+  // Recolor (default #3fd6a0): set --morrow-accent and --morrow-ink on any parent.
+</script>
