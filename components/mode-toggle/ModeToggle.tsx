@@ -1,5 +1,5 @@
 /*! Mode Toggle · Motionmart · Livery pack · © 2026 Motionmart. MIT License. */
-import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
+import { forwardRef, useImperativeHandle, useLayoutEffect, useRef } from 'react';
 import { accentStyle, createModeToggle, type ModeToggle as Api, type ModeToggleOptions } from './mode-toggle';
 
 export type ModeToggleProps = Partial<ModeToggleOptions> & {
@@ -18,9 +18,7 @@ export const ModeToggle = forwardRef<Api | null, ModeToggleProps>(function ModeT
   const latest = useRef(options);
   latest.current = options;
   const key = JSON.stringify(options, (_k, v) => (typeof v === 'function' ? undefined : v));
-  useImperativeHandle(ref, () => api.current as Api, [key]);
-
-  useEffect(() => {
+  useLayoutEffect(() => {
     // callbacks forward to the latest props without re-creating the component
     const opts: Record<string, unknown> = { ...latest.current };
     for (const [k, v] of Object.entries(opts)) {
@@ -29,6 +27,7 @@ export const ModeToggle = forwardRef<Api | null, ModeToggleProps>(function ModeT
     api.current = createModeToggle(host.current!, opts as unknown as ModeToggleOptions);
     return () => api.current?.destroy();
   }, [key]);
+  useImperativeHandle(ref, () => api.current as Api, [key]);
 
   return <div ref={host} className={className} style={accent ? (accentStyle(accent) as React.CSSProperties) : undefined} />;
 });

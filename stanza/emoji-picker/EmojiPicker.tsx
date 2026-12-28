@@ -1,5 +1,5 @@
 /*! Emoji Picker · Motionmart · Stanza pack · © 2026 Motionmart. MIT License. */
-import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
+import { forwardRef, useImperativeHandle, useLayoutEffect, useRef } from 'react';
 import { accentStyle, createEmojiPicker, type EmojiPicker as Api, type EmojiPickerOptions } from './emoji-picker';
 
 export type EmojiPickerProps = Partial<EmojiPickerOptions> & {
@@ -18,9 +18,7 @@ export const EmojiPicker = forwardRef<Api | null, EmojiPickerProps>(function Emo
   const latest = useRef(options);
   latest.current = options;
   const key = JSON.stringify(options, (_k, v) => (typeof v === 'function' ? undefined : v));
-  useImperativeHandle(ref, () => api.current as Api, [key]);
-
-  useEffect(() => {
+  useLayoutEffect(() => {
     // callbacks forward to the latest props without re-creating the component
     const opts: Record<string, unknown> = { ...latest.current };
     for (const [k, v] of Object.entries(opts)) {
@@ -29,6 +27,7 @@ export const EmojiPicker = forwardRef<Api | null, EmojiPickerProps>(function Emo
     api.current = createEmojiPicker(host.current!, opts as unknown as EmojiPickerOptions);
     return () => api.current?.destroy();
   }, [key]);
+  useImperativeHandle(ref, () => api.current as Api, [key]);
 
   return <div ref={host} className={className} style={accent ? (accentStyle(accent) as React.CSSProperties) : undefined} />;
 });

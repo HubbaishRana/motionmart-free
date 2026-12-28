@@ -1,5 +1,5 @@
 /*! Agent Tasks · Motionmart · Muse pack · © 2026 Motionmart. MIT License. */
-import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
+import { forwardRef, useImperativeHandle, useLayoutEffect, useRef } from 'react';
 import { accentStyle, createAgentTasks, type AgentTasks as Api, type AgentTasksOptions } from './agent-tasks';
 
 export type AgentTasksProps = Partial<AgentTasksOptions> & {
@@ -18,9 +18,7 @@ export const AgentTasks = forwardRef<Api | null, AgentTasksProps>(function Agent
   const latest = useRef(options);
   latest.current = options;
   const key = JSON.stringify(options, (_k, v) => (typeof v === 'function' ? undefined : v));
-  useImperativeHandle(ref, () => api.current as Api, [key]);
-
-  useEffect(() => {
+  useLayoutEffect(() => {
     // callbacks forward to the latest props without re-creating the component
     const opts: Record<string, unknown> = { ...latest.current };
     for (const [k, v] of Object.entries(opts)) {
@@ -29,6 +27,7 @@ export const AgentTasks = forwardRef<Api | null, AgentTasksProps>(function Agent
     api.current = createAgentTasks(host.current!, opts as unknown as AgentTasksOptions);
     return () => api.current?.destroy();
   }, [key]);
+  useImperativeHandle(ref, () => api.current as Api, [key]);
 
   return <div ref={host} className={className} style={accent ? (accentStyle(accent) as React.CSSProperties) : undefined} />;
 });

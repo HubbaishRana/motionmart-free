@@ -1,5 +1,5 @@
 /*! Mise Room · Motionmart · Mise pack · © 2026 Motionmart. MIT License. */
-import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
+import { forwardRef, useImperativeHandle, useLayoutEffect, useRef } from 'react';
 import { accentStyle, createMiseRoom, type MiseRoom as Api, type MiseRoomOptions } from './mise-room';
 
 export type MiseRoomProps = Partial<MiseRoomOptions> & {
@@ -18,9 +18,7 @@ export const MiseRoom = forwardRef<Api | null, MiseRoomProps>(function MiseRoom(
   const latest = useRef(options);
   latest.current = options;
   const key = JSON.stringify(options, (_k, v) => (typeof v === 'function' ? undefined : v));
-  useImperativeHandle(ref, () => api.current as Api, [key]);
-
-  useEffect(() => {
+  useLayoutEffect(() => {
     // callbacks forward to the latest props without re-creating the component
     const opts: Record<string, unknown> = { ...latest.current };
     for (const [k, v] of Object.entries(opts)) {
@@ -29,6 +27,7 @@ export const MiseRoom = forwardRef<Api | null, MiseRoomProps>(function MiseRoom(
     api.current = createMiseRoom(host.current!, opts as unknown as MiseRoomOptions);
     return () => api.current?.destroy();
   }, [key]);
+  useImperativeHandle(ref, () => api.current as Api, [key]);
 
   return <div ref={host} className={className} style={accent ? (accentStyle(accent) as React.CSSProperties) : undefined} />;
 });

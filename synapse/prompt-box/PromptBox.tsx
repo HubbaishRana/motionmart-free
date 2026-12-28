@@ -1,5 +1,5 @@
 /*! Prompt Box · Motionmart · Synapse pack · © 2026 Motionmart. MIT License. */
-import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
+import { forwardRef, useImperativeHandle, useLayoutEffect, useRef } from 'react';
 import { accentStyle, createPromptBox, type PromptBox as Api, type PromptBoxOptions } from './prompt-box';
 
 export type PromptBoxProps = PromptBoxOptions & {
@@ -12,14 +12,13 @@ export type PromptBoxProps = PromptBoxOptions & {
 export const PromptBox = forwardRef<Api | null, PromptBoxProps>(function PromptBox({ className, accent, ...props }, ref) {
   const host = useRef<HTMLDivElement>(null);
   const api = useRef<Api | null>(null);
-  useImperativeHandle(ref, () => api.current as Api, []);
-
-  useEffect(() => {
+  useLayoutEffect(() => {
     api.current = createPromptBox(host.current!, props as PromptBoxOptions);
     return () => api.current?.destroy();
     // created once; live props are synced below
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+  useImperativeHandle(ref, () => api.current as Api, []);
 
   return <div ref={host} className={className} style={accent ? (accentStyle(accent) as React.CSSProperties) : undefined} />;
 });

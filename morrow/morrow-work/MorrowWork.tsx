@@ -1,5 +1,5 @@
 /*! Morrow Work · Motionmart · Morrow pack · © 2026 Motionmart. MIT License. */
-import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
+import { forwardRef, useImperativeHandle, useLayoutEffect, useRef } from 'react';
 import { accentStyle, createMorrowWork, type MorrowWork as Api, type MorrowWorkOptions } from './morrow-work';
 
 export type MorrowWorkProps = Partial<MorrowWorkOptions> & {
@@ -18,9 +18,7 @@ export const MorrowWork = forwardRef<Api | null, MorrowWorkProps>(function Morro
   const latest = useRef(options);
   latest.current = options;
   const key = JSON.stringify(options, (_k, v) => (typeof v === 'function' ? undefined : v));
-  useImperativeHandle(ref, () => api.current as Api, [key]);
-
-  useEffect(() => {
+  useLayoutEffect(() => {
     // callbacks forward to the latest props without re-creating the component
     const opts: Record<string, unknown> = { ...latest.current };
     for (const [k, v] of Object.entries(opts)) {
@@ -29,6 +27,7 @@ export const MorrowWork = forwardRef<Api | null, MorrowWorkProps>(function Morro
     api.current = createMorrowWork(host.current!, opts as unknown as MorrowWorkOptions);
     return () => api.current?.destroy();
   }, [key]);
+  useImperativeHandle(ref, () => api.current as Api, [key]);
 
   return <div ref={host} className={className} style={accent ? (accentStyle(accent) as React.CSSProperties) : undefined} />;
 });

@@ -1,5 +1,5 @@
 /*! Live Cursors · Motionmart · Presence pack · © 2026 Motionmart. MIT License. */
-import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
+import { forwardRef, useImperativeHandle, useLayoutEffect, useRef } from 'react';
 import { accentStyle, createLiveCursors, type LiveCursors as Api, type LiveCursorsOptions } from './live-cursors';
 
 export type LiveCursorsProps = Partial<LiveCursorsOptions> & {
@@ -18,9 +18,7 @@ export const LiveCursors = forwardRef<Api | null, LiveCursorsProps>(function Liv
   const latest = useRef(options);
   latest.current = options;
   const key = JSON.stringify(options, (_k, v) => (typeof v === 'function' ? undefined : v));
-  useImperativeHandle(ref, () => api.current as Api, [key]);
-
-  useEffect(() => {
+  useLayoutEffect(() => {
     // callbacks forward to the latest props without re-creating the component
     const opts: Record<string, unknown> = { ...latest.current };
     for (const [k, v] of Object.entries(opts)) {
@@ -29,6 +27,7 @@ export const LiveCursors = forwardRef<Api | null, LiveCursorsProps>(function Liv
     api.current = createLiveCursors(host.current!, opts as unknown as LiveCursorsOptions);
     return () => api.current?.destroy();
   }, [key]);
+  useImperativeHandle(ref, () => api.current as Api, [key]);
 
   return <div ref={host} className={className} style={accent ? (accentStyle(accent) as React.CSSProperties) : undefined} />;
 });

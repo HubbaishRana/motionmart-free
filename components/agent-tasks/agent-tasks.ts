@@ -74,7 +74,7 @@ position:relative;display:inline-block;vertical-align:middle;-webkit-tap-highlig
 :where([data-theme=light]) .mmme,.mmme.mmme--light{--mmme-tx:#18181d;--mmme-soft:rgb(24 24 29/.56);--mmme-line:rgb(20 20 30/.11);--mmme-card:#ffffff;--mmme-card2:#f4f5f7;--mmme-mark:color-mix(in srgb,var(--mmme-a) 58%,#000)}
 :where(.mmme) button{font:inherit;color:inherit;border:0;background:none;padding:0;margin:0;cursor:pointer}
 .mmme :focus-visible{outline:2px solid var(--mmme-tx);outline-offset:3px;border-radius:4px}
-.mmme-card{border-radius:16px;background:var(--mmme-card);box-shadow:inset 0 0 0 1px var(--mmme-line),0 10px 24px rgb(0 0 0/.16)}
+.mmme-card{max-width:100%;border-radius:16px;background:var(--mmme-card);box-shadow:inset 0 0 0 1px var(--mmme-line),0 10px 24px rgb(0 0 0/.16)}
 .mmme-soft{color:var(--mmme-soft)}
 .mmme-btn{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;border-radius:9px;background:var(--mmme-card2);box-shadow:inset 0 0 0 1px var(--mmme-line);font-size:13px;transition:background-color .2s,transform .15s;touch-action:manipulation}
 .mmme-btn:active{transform:scale(.96)}

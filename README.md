@@ -1,4 +1,39 @@
-# Free animated UI from Motionmart
+# Free animated UI components, website templates and app UI kits from Motionmart
+
+72 free components, 9 website and landing page templates and 4 mobile app UI kits in React, Next.js, Vue 3 and plain HTML. MIT licensed, for personal, commercial and client work.
+
+### Free website templates
+
+- [Feedline](https://github.com/HubbaishRana/feedline-social-media-agency-website): social media agency website template. Five complete pages: Agency, Work, Services, How we work and Contact.
+- [Halo](https://github.com/HubbaishRana/halo-portfolio-website-template): portfolio website template. Five complete pages: Home, Work, Case study, About and Contact.
+- [Mise](https://github.com/HubbaishRana/mise-restaurant-website-template): restaurant website template. Five complete pages: Home, Menu, Reserve, The room and Visit.
+- [Morrow](https://github.com/HubbaishRana/morrow-design-studio-website-template): design studio website template. Five complete pages: Studio, Work, Case study, Services and Contact.
+- [Negative](https://github.com/HubbaishRana/negative-photography-portfolio-website): photography portfolio website template. Six complete pages: Home, Work, a series, About, Commissions and Contact.
+- [Signpost](https://github.com/HubbaishRana/signpost-link-in-bio-template): link-in-bio page template. Five complete pages: the public page, Editor, Analytics, Templates, and Settings and publish.
+- [Studio](https://github.com/HubbaishRana/studio-website-template): agency and freelancer website template. Five complete pages: Home, Work, Case study, About and Contact.
+- [Vow](https://github.com/HubbaishRana/vow-wedding-website-template): wedding planner and photographer website template. Five complete pages: Home, Weddings, Services, Journal and Enquire.
+- [Prism](https://github.com/HubbaishRana/prism-3d-landing-page): 3D landing page template. One complete landing page in eight sections.
+
+### Free app UI kits
+
+- [Encore](https://github.com/HubbaishRana/encore-music-streaming-app-ui): music streaming app UI kit. Eleven screens, from the player and synced lyrics to the queue, search, library and a shared listening session.
+- [Fortnight](https://github.com/HubbaishRana/fortnight-calendar-app-ui): calendar app UI kit. Twelve screens, including Day, Week, Month, Schedule, New event, Find a time and Time zones.
+- [Kip](https://github.com/HubbaishRana/kip-sleep-tracker-app-ui): sleep tracker app UI kit. Twelve screens, including Today, Last night, Readiness, Heart, Trends, Bedtime and a lock screen.
+- [Sky](https://github.com/HubbaishRana/sky-weather-app-ui): weather app UI kit. Eight screens: Welcome, Today, Hourly, 10 days, Radar, Places, Sun and moon, and Storm alert.
+
+### Free component packs
+
+- [Synapse](https://github.com/HubbaishRana/synapse-ai-ui-components): AI chat and voice UI components. Six components: Voice Orb, Prompt Box, Stream Text, Model Picker, Usage Meter and Thinking Steps.
+- [Seek](https://github.com/HubbaishRana/seek-command-palette): command palette and search components. Eight components on one fuzzy matcher, including a ⌘K command palette, autocomplete, filter chips and faceted filters.
+- [Boba](https://github.com/HubbaishRana/boba-bubble-tea-ui-components): bubble tea UI components. Seven components: a button, a quantity stepper, a progress bar, a loader, a slider, a rating and a colour picker.
+- [Betta](https://github.com/HubbaishRana/betta-fish-ui-components): betta fish UI components. Six components: a loader, a button, a notification badge, an avatar generator, a progress bar and a toggle.
+- [Stanza](https://github.com/HubbaishRana/stanza-text-editor-components): text editor components. Five components: Rich Text Editor, Markdown Editor, Mention Input, Emoji Picker and Autosize Textarea.
+- [Chassis](https://github.com/HubbaishRana/chassis-app-layout-components): app layout components. Five components: Navbar, Resizable Panels, File Manager, Scroll Progress and Action Sheet.
+- [Reckon](https://github.com/HubbaishRana/reckon-calculator-components): calculator and timer components. Five components: Loan Calculator, ROI Calculator, Compound Interest, Password Generator and Pomodoro Timer.
+
+Each link opens that kit's own repository. The same files are in this one, with 30 single components on top.
+
+## Start with one: Voice Orb
 
 [![Voice Orb moving through idle, listening, thinking and speaking](media/voice-orb.gif)](https://motionmart.store/p/synapse/voice-orb)
 
@@ -426,6 +461,24 @@ The `motionmart` plugin teaches Claude Code to find items in the Motionmart cata
 ### Motion rules for your AI
 
 `/plugin install motion-rules@motionmart` adds ten short rules for interface animation (durations, springs, easing, interruption, reduced motion) that Claude Code follows while it writes your UI. For Cursor and other agents, copy [the Markdown file](plugins/motion-rules/skills/motion-rules/SKILL.md) into your project rules.
+
+## Questions
+
+### Are these templates free for commercial use?
+
+Yes. Everything in this repository is under the MIT licence. Use it in your own products and in client work, and keep the copyright notice.
+
+### Do I need React?
+
+No. Every item has a framework-free core, so there is a Vue 3 version and a plain HTML and JavaScript version next to the React one.
+
+### Do they work with shadcn/ui?
+
+Yes. The shadcn CLI copies any item into your project with one command, shown next to each item below its pack. Styles are included, so nothing has to match your theme.
+
+### Can Claude Code, Cursor or Codex install them?
+
+Yes. Use the plugin or the MCP server above, or give your agent an install command from the tables.
 
 ## Licence
 

@@ -1,5 +1,5 @@
 /*! Voice Orb · Motionmart · Synapse pack · © 2026 Motionmart. MIT License. */
-import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
+import { forwardRef, useEffect, useImperativeHandle, useLayoutEffect, useRef } from 'react';
 import { accentStyle, createVoiceOrb, type VoiceOrb as Api, type VoiceOrbOptions } from './voice-orb';
 
 export type VoiceOrbProps = VoiceOrbOptions & {
@@ -12,14 +12,13 @@ export type VoiceOrbProps = VoiceOrbOptions & {
 export const VoiceOrb = forwardRef<Api | null, VoiceOrbProps>(function VoiceOrb({ className, accent, ...props }, ref) {
   const host = useRef<HTMLDivElement>(null);
   const api = useRef<Api | null>(null);
-  useImperativeHandle(ref, () => api.current as Api, []);
-
-  useEffect(() => {
+  useLayoutEffect(() => {
     api.current = createVoiceOrb(host.current!, props as VoiceOrbOptions);
     return () => api.current?.destroy();
     // created once; live props are synced below
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+  useImperativeHandle(ref, () => api.current as Api, []);
   useEffect(() => {
     if (props.state) api.current?.setState(props.state);
   }, [props.state]);

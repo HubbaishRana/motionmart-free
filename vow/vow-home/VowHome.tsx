@@ -1,5 +1,5 @@
 /*! Vow Home · Motionmart · Vow pack · © 2026 Motionmart. MIT License. */
-import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
+import { forwardRef, useImperativeHandle, useLayoutEffect, useRef } from 'react';
 import { accentStyle, createVowHome, type VowHome as Api, type VowHomeOptions } from './vow-home';
 
 export type VowHomeProps = Partial<VowHomeOptions> & {
@@ -18,9 +18,7 @@ export const VowHome = forwardRef<Api | null, VowHomeProps>(function VowHome({ c
   const latest = useRef(options);
   latest.current = options;
   const key = JSON.stringify(options, (_k, v) => (typeof v === 'function' ? undefined : v));
-  useImperativeHandle(ref, () => api.current as Api, [key]);
-
-  useEffect(() => {
+  useLayoutEffect(() => {
     // callbacks forward to the latest props without re-creating the component
     const opts: Record<string, unknown> = { ...latest.current };
     for (const [k, v] of Object.entries(opts)) {
@@ -29,6 +27,7 @@ export const VowHome = forwardRef<Api | null, VowHomeProps>(function VowHome({ c
     api.current = createVowHome(host.current!, opts as unknown as VowHomeOptions);
     return () => api.current?.destroy();
   }, [key]);
+  useImperativeHandle(ref, () => api.current as Api, [key]);
 
   return <div ref={host} className={className} style={accent ? (accentStyle(accent) as React.CSSProperties) : undefined} />;
 });

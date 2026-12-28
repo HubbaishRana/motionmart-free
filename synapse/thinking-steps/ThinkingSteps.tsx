@@ -1,5 +1,5 @@
 /*! Thinking Steps · Motionmart · Synapse pack · © 2026 Motionmart. MIT License. */
-import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
+import { forwardRef, useEffect, useImperativeHandle, useLayoutEffect, useRef } from 'react';
 import { accentStyle, createThinkingSteps, type ThinkingSteps as Api, type ThinkingStepsOptions } from './thinking-steps';
 
 export type ThinkingStepsProps = ThinkingStepsOptions & {
@@ -12,14 +12,13 @@ export type ThinkingStepsProps = ThinkingStepsOptions & {
 export const ThinkingSteps = forwardRef<Api | null, ThinkingStepsProps>(function ThinkingSteps({ className, accent, ...props }, ref) {
   const host = useRef<HTMLDivElement>(null);
   const api = useRef<Api | null>(null);
-  useImperativeHandle(ref, () => api.current as Api, []);
-
-  useEffect(() => {
+  useLayoutEffect(() => {
     api.current = createThinkingSteps(host.current!, props as ThinkingStepsOptions);
     return () => api.current?.destroy();
     // created once; live props are synced below
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+  useImperativeHandle(ref, () => api.current as Api, []);
   useEffect(() => {
     if (props.current !== undefined) api.current?.setCurrent(props.current);
   }, [props.current]);

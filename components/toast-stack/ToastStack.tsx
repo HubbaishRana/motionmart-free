@@ -1,5 +1,5 @@
 /*! Toast Stack · Motionmart · Herald pack · © 2026 Motionmart. MIT License. */
-import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
+import { forwardRef, useImperativeHandle, useLayoutEffect, useRef } from 'react';
 import { accentStyle, createToastStack, type ToastStack as Api, type ToastStackOptions } from './toast-stack';
 
 export type ToastStackProps = Partial<ToastStackOptions> & {
@@ -18,9 +18,7 @@ export const ToastStack = forwardRef<Api | null, ToastStackProps>(function Toast
   const latest = useRef(options);
   latest.current = options;
   const key = JSON.stringify(options, (_k, v) => (typeof v === 'function' ? undefined : v));
-  useImperativeHandle(ref, () => api.current as Api, [key]);
-
-  useEffect(() => {
+  useLayoutEffect(() => {
     // callbacks forward to the latest props without re-creating the component
     const opts: Record<string, unknown> = { ...latest.current };
     for (const [k, v] of Object.entries(opts)) {
@@ -29,6 +27,7 @@ export const ToastStack = forwardRef<Api | null, ToastStackProps>(function Toast
     api.current = createToastStack(host.current!, opts as unknown as ToastStackOptions);
     return () => api.current?.destroy();
   }, [key]);
+  useImperativeHandle(ref, () => api.current as Api, [key]);
 
   return <div ref={host} className={className} style={accent ? (accentStyle(accent) as React.CSSProperties) : undefined} />;
 });
